@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-28T17:49:54Z",
+    "at": "2026-11-28T23:38:15Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 3,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 250,
+  "runs": 251,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -93,6 +93,11 @@
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kwant"
+    },
+    "01fcebd386af17fb37213148": {
+      "first_seen": "2026-11-28T23:38:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     "0206483d9c649ba8189e5e82": {
       "first_seen": "2026-10-05T18:53:47Z",
@@ -3727,6 +3732,11 @@
       "first_seen": "2026-10-21T11:41:37Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/iglass"
+    },
+    "4abe2ef1ca730dc65cddf599": {
+      "first_seen": "2026-11-28T23:38:11Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-f8d60e29833b7800456f"
     },
     "4ac5ca436e5b6549e98581c7": {
       "first_seen": "2026-10-22T07:30:04Z",
@@ -10843,6 +10853,11 @@
       "first_seen": "2026-10-03T00:46:04Z",
       "status": "queued",
       "url": "https://sakana.ai/inside-product-team/"
+    },
+    "dd05f6b63cb654859afd2830": {
+      "first_seen": "2026-11-28T23:38:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     "dd1b1741699e6f6f23cf94eb": {
       "first_seen": "2026-10-10T11:25:14Z",

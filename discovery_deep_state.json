@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-28T09:29:33Z",
+    "at": "2026-11-28T17:49:54Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 5,
-    "queued": 3,
+    "prefiltered": 0,
+    "queued": 1,
     "sources_ok": 15,
-    "too_old": 12,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 249,
+  "runs": 250,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -4361,6 +4361,11 @@
       "first_seen": "2026-10-20T15:17:21Z",
       "status": "queued",
       "url": "https://sakana.ai/qd-rec/"
+    },
+    "5725e6f78c0888836593a597": {
+      "first_seen": "2026-11-28T17:49:50Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-890dc21a7e056c7418ff"
     },
     "573619c5eac5583810b68de7": {
       "first_seen": "2026-10-29T23:29:40Z",

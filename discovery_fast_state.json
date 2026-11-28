@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-28T04:14:03Z",
+    "at": "2026-11-28T13:15:32Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 7,
+    "queued": 5,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 251,
+  "runs": 252,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3017,6 +3017,11 @@
       "first_seen": "2026-11-10T04:47:37Z",
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc0"
+    },
+    "3012e65786ca17acd38bf462": {
+      "first_seen": "2026-11-28T13:15:13Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12827"
     },
     "302a957140f0715792b6425e": {
       "first_seen": "2026-11-03T10:03:35Z",
@@ -9210,6 +9215,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.2"
     },
+    "95ba2e621180dabfe3ac7608": {
+      "first_seen": "2026-11-28T13:15:13Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830"
+    },
     "95de753e037a62ea21b5ca64": {
       "first_seen": "2026-10-20T19:23:00Z",
       "status": "queued",
@@ -9510,6 +9520,11 @@
       "first_seen": "2026-11-21T19:46:40Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12613"
+    },
+    "9a2d3c87e0218f17808b8dd8": {
+      "first_seen": "2026-11-28T13:15:13Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831"
     },
     "9a36558982efec557aded5ce": {
       "first_seen": "2026-11-19T10:08:59Z",
@@ -11520,6 +11535,11 @@
       "first_seen": "2026-10-26T05:16:26Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.31831"
+    },
+    "bb377d4da862deebbaa30323": {
+      "first_seen": "2026-11-28T13:15:13Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12826"
     },
     "bb4deecac7ca31683d3e8c8d": {
       "first_seen": "2026-11-13T15:30:22Z",
@@ -15205,6 +15225,11 @@
       "first_seen": "2026-10-13T21:32:31Z",
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.40.0"
+    },
+    "f69caa651940129c9b59bc10": {
+      "first_seen": "2026-11-28T13:15:13Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828"
     },
     "f6a069c556ce55716795d0a7": {
       "first_seen": "2026-10-31T08:54:21Z",

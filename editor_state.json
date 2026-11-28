@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-11-28T04:19:03Z",
-    "eligible": 55,
-    "evaluated": 2,
+    "at": "2026-11-28T13:26:59Z",
+    "eligible": 56,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 1,
     "publish_actions": 2,
@@ -890,6 +890,11 @@
       "at": "2026-10-06T09:19:44Z",
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00002"
+    },
+    "101285170393b46e4da58e66": {
+      "at": "2026-11-28T13:26:47Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12716"
     },
     "1040f15dec51655d9da5e598": {
       "at": "2026-10-10T18:31:39Z",
@@ -5150,6 +5155,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/figmamcp"
     },
+    "60ba88fff17fdbe4bded4f90": {
+      "at": "2026-11-28T13:26:47Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/magi-1"
+    },
     "60cdd6b596008249bf482a06": {
       "at": "2026-10-24T19:28:01Z",
       "status": "expired",
@@ -5784,6 +5794,20 @@
       },
       "url": "https://www.anthropic.com/news/public-benefit-fund?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "6abee68d4583323998f97d7f": {
+      "at": "2026-11-28T13:26:59Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "nous-research-hermes-agent-obsidian-connector",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Nous Research Announcements"
+      },
+      "url": "https://x.com/NousResearch/status/2125989568721637578"
+    },
     "6aeb8b84935c1b408afa9ba3": {
       "at": "2026-10-11T22:31:31Z",
       "status": "expired",
@@ -6050,6 +6074,11 @@
         "source": "Black Forest Labs Blog"
       },
       "url": "https://bfl.ai/commercial-weights"
+    },
+    "71138b68466008dec48562e3": {
+      "at": "2026-11-28T13:26:47Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/openeight"
     },
     "715394e40e54708f10445529": {
       "at": "2026-11-20T10:19:23Z",
@@ -11198,6 +11227,14 @@
       "status": "expired",
       "url": "https://newsletter.futurepedia.io/p/chatgpt-just-learned-to-use-your-computer-09-11-2026"
     },
+    "d71a7193dc8d06d814175447": {
+      "at": "2026-11-28T13:26:55Z",
+      "bootstrap": false,
+      "score": 35,
+      "status": "ignored",
+      "story_key": "nous-research-black-friday-discount-portal",
+      "url": "https://x.com/NousResearch/status/2126416631572119588"
+    },
     "d73ba1c5ca7dc0b3316d87f0": {
       "at": "2026-10-10T18:31:36Z",
       "status": "expired",
@@ -12401,6 +12438,20 @@
       "at": "2026-10-11T22:31:31Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/8/carson-gross/"
+    },
+    "ed5761015c4f4978bcda4430": {
+      "at": "2026-11-28T13:26:54Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-november-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-b70e43ea205811dc3fda"
     },
     "ed59254a0e36ad070ae8979e": {
       "at": "2026-10-04T15:54:47Z",
@@ -17182,6 +17233,27 @@
         "source": "Nous Research Announcements"
       }
     },
+    "nous-research-hermes-agent-obsidian-connector": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/nous-research-hermes-agent-obsidian-connector.jpg",
+      "last_updated": "2026-11-28T13:26:59Z",
+      "post_id": "3846599864959570440",
+      "post_url": "https://edgeainews.blogspot.com/2026/11/nous-research-releases-official-hermes.html",
+      "score": 82,
+      "source_image_source": "Nous Research Announcements",
+      "source_image_url": "https://pbs.twimg.com/card_img/2125950383881363456/X9q6NXov?format=jpg&name=medium",
+      "source_urls": [
+        "https://x.com/NousResearch/status/2125989568721637578"
+      ],
+      "status": "CONFIRMED",
+      "title": "Nous Research Releases Official Hermes Agent Connector for Obsidian Vaults",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Nous Research Announcements"
+      }
+    },
     "nous-research-hermes-agent-release": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/nous-research-hermes-agent-release.png",
@@ -19563,7 +19635,7 @@
     "openrouter-rankings-november-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-november-2026.jpg",
-      "last_updated": "2026-11-28T04:18:56Z",
+      "last_updated": "2026-11-28T13:26:54Z",
       "post_id": "5675369024103222766",
       "post_url": "https://edgeainews.blogspot.com/2026/11/openrouter-usage-data-show-deepseek-v41.html",
       "score": 82,
@@ -19574,10 +19646,11 @@
         "https://openrouter.ai/rankings#edgeai-47e20019821ce9899e02",
         "https://openrouter.ai/rankings#edgeai-4dd63975216f1fcc96db",
         "https://openrouter.ai/rankings#edgeai-71bafae3523d596f240e",
-        "https://openrouter.ai/rankings#edgeai-9c3c7400bf520cc505b5"
+        "https://openrouter.ai/rankings#edgeai-9c3c7400bf520cc505b5",
+        "https://openrouter.ai/rankings#edgeai-b70e43ea205811dc3fda"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Telemetry Update: DeepSeek V4.1 Flash Crosses 83T Weekly Tokens as Developer Adoption Shifts",
+      "title": "OpenRouter Telemetry Refinement: DeepSeek V4.1 Flash Dominates Weekly Token Volume as Agentic Workloads Expand",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

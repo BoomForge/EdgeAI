@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-28T13:15:32Z",
+    "at": "2026-11-28T21:03:26Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 5,
+    "queued": 6,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 252,
+  "runs": 253,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2982,6 +2982,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/products/photos/halloween-tricks-2026/"
+    },
+    "2fa369193149020af07dc868": {
+      "first_seen": "2026-11-28T21:03:02Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836"
     },
     "2fbafa8be8d3a6c95283bc9c": {
       "first_seen": "2026-10-14T00:36:37Z",
@@ -10349,6 +10354,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.28673"
     },
+    "a7b1cb3e2024e4bf96377a22": {
+      "first_seen": "2026-11-28T21:03:02Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835"
+    },
     "a7cb68e3a4062c49dd0299de": {
       "first_seen": "2026-10-07T09:14:06Z",
       "status": "queued",
@@ -10499,6 +10509,11 @@
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0rc4"
+    },
+    "aa441d49c2f36d9a36ed680d": {
+      "first_seen": "2026-11-28T21:03:02Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832"
     },
     "aa57d2318fbd9f8e73212751": {
       "first_seen": "2026-11-17T21:54:12Z",
@@ -10846,6 +10861,11 @@
       "first_seen": "2026-11-11T07:35:50Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.13406"
+    },
+    "af809f7b109cffb72077b6e4": {
+      "first_seen": "2026-11-28T21:03:02Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833"
     },
     "afb163af2fa2f8879f790d5d": {
       "first_seen": "2026-10-23T04:34:34Z",
@@ -11991,6 +12011,11 @@
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.0"
     },
+    "c2ea83863dbd3dfd2fe6c990": {
+      "first_seen": "2026-11-28T21:03:02Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839"
+    },
     "c2fb38ee8177687467b1ea82": {
       "first_seen": "2026-11-03T23:00:50Z",
       "status": "queued",
@@ -12517,6 +12542,11 @@
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11346"
+    },
+    "cb3fb54babdf0b69792e816b": {
+      "first_seen": "2026-11-28T21:03:16Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2"
     },
     "cb4758c6f0704aed47f81bd6": {
       "first_seen": "2026-11-04T10:39:20Z",

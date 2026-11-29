@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-11-28T21:11:27Z",
-    "eligible": 43,
+    "at": "2026-11-29T02:02:24Z",
+    "eligible": 40,
     "evaluated": 2,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2321,6 +2321,11 @@
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-a0c09f5347414eb98d74"
     },
+    "2ada6bc927bcede3f5a7c48d": {
+      "at": "2026-11-29T02:02:13Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+    },
     "2b7cd53c26380bca28073f5e": {
       "at": "2026-11-13T02:48:14Z",
       "status": "expired",
@@ -4108,6 +4113,20 @@
         "source": "Artificial Analysis Changelog"
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-d1703deb31d3c6677c0d"
+    },
+    "4abe2ef1ca730dc65cddf599": {
+      "at": "2026-11-29T02:02:24Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-nov-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-f8d60e29833b7800456f"
     },
     "4b22d7e89d4e656fa2874416": {
       "at": "2026-10-03T14:57:16Z",
@@ -10607,6 +10626,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/crystl-multitasking-terminal"
     },
+    "c95d57f8182f4a9618a3a588": {
+      "at": "2026-11-29T02:02:13Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12734"
+    },
     "c95ddbc579654aa65129e4e7": {
       "at": "2026-10-24T21:44:53Z",
       "status": "expired",
@@ -11565,6 +11589,11 @@
       "status": "expired",
       "url": "https://openai.com/index/introducing-shirudo/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "db24565b234f36f751dcb988": {
+      "at": "2026-11-29T02:02:13Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12738"
+    },
     "db71bb0ca35a812059311a36": {
       "at": "2026-10-29T16:27:11Z",
       "status": "expired",
@@ -11638,6 +11667,20 @@
       "status": "ignored",
       "story_key": "sakana-ai-product-team-culture-2026",
       "url": "https://sakana.ai/inside-product-team/"
+    },
+    "dd05f6b63cb654859afd2830": {
+      "at": "2026-11-29T02:02:17Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "code-driven-ai-illustrations-simon-willison",
+      "trust": {
+        "label": "Verified",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 91,
+        "source": "Simon Willison Everything"
+      },
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
     },
     "dd1266c7ee42e16d36eb8cb0": {
       "at": "2026-11-10T02:43:14Z",
@@ -12121,6 +12164,11 @@
         "source": "FutureTools AI News"
       },
       "url": "https://www.axios.com/2026/10/09/ai-companies-day-after-major-attack?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "e5323f1163ca56097b2c6b1d": {
+      "at": "2026-11-29T02:02:13Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/whipdesk"
     },
     "e55265af33923ffb0e86d403": {
       "at": "2026-10-31T22:41:57Z",
@@ -15316,6 +15364,27 @@
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
         "score": 88,
         "source": "Cline Releases"
+      }
+    },
+    "code-driven-ai-illustrations-simon-willison": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/code-driven-ai-illustrations-simon-willison.jpg",
+      "last_updated": "2026-11-29T02:02:17Z",
+      "post_id": "3870000232928015558",
+      "post_url": "https://edgeainews.blogspot.com/2026/11/code-driven-ai-illustrations-outpace.html",
+      "score": 82,
+      "source_image_source": "Simon Willison Everything",
+      "source_image_url": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "source_urls": [
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+      ],
+      "status": "CONFIRMED",
+      "title": "Code-Driven AI Illustrations Outpace Direct Image Models for Editable Design Workflows",
+      "trust": {
+        "label": "Verified",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 91,
+        "source": "Simon Willison Everything"
       }
     },
     "cogent-openai-cyber-defense-factories": {
@@ -19689,7 +19758,7 @@
     "openrouter-rankings-nov-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-nov-2026.jpg",
-      "last_updated": "2026-11-23T11:21:07Z",
+      "last_updated": "2026-11-29T02:02:24Z",
       "post_id": "1656617069732955586",
       "post_url": "https://edgeainews.blogspot.com/2026/11/openrouter-usage-data-shows-deepseek.html",
       "score": 82,
@@ -19704,10 +19773,11 @@
         "https://openrouter.ai/rankings#edgeai-7f7f7675833034706899",
         "https://openrouter.ai/rankings#edgeai-45612fc689bdb495a0f1",
         "https://openrouter.ai/rankings#edgeai-4106ab1d93b0f55c8478",
-        "https://openrouter.ai/rankings#edgeai-8e129703b8492e92dc4d"
+        "https://openrouter.ai/rankings#edgeai-8e129703b8492e92dc4d",
+        "https://openrouter.ai/rankings#edgeai-f8d60e29833b7800456f"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Usage Data Updates: DeepSeek V4.1 Flash and New Agentic Tooling Dominate Late November 2026 Traffic",
+      "title": "OpenRouter Usage Data Updates: DeepSeek V4.1 Flash Maintains Dominance as Agentic App Traffic Surges",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

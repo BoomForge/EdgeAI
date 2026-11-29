@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-29T10:00:11Z",
+    "at": "2026-11-29T18:38:43Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 4,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 255,
+  "runs": 256,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2956,6 +2956,11 @@
       "first_seen": "2026-11-09T05:25:55Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.08561"
+    },
+    "2ee05bae403473ae910d6481": {
+      "first_seen": "2026-11-29T18:38:16Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847"
     },
     "2ef307988fb32cfb263c56fc": {
       "first_seen": "2026-11-26T03:05:36Z",
@@ -8750,6 +8755,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11602"
     },
+    "8da829c2f020810fab829740": {
+      "first_seen": "2026-11-29T18:38:16Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849"
+    },
     "8dc64c47b3bfb07291e7b7ce": {
       "first_seen": "2026-10-19T04:18:14Z",
       "status": "queued",
@@ -11117,6 +11127,11 @@
       "first_seen": "2026-11-06T16:15:30Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12176"
+    },
+    "b31ceead976d559fd3756a2a": {
+      "first_seen": "2026-11-29T18:38:16Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846"
     },
     "b3643525470dc0d8db53f957": {
       "first_seen": "2026-11-16T21:47:31Z",
@@ -14293,6 +14308,11 @@
       "first_seen": "2026-10-24T04:26:42Z",
       "status": "queued",
       "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.30"
+    },
+    "e637d1ab8634d3b52cf0ab62": {
+      "first_seen": "2026-11-29T18:38:16Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845"
     },
     "e66e14c1a1f61c332c35f1be": {
       "first_seen": "2026-10-21T11:25:13Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-29T13:16:03Z",
+    "at": "2026-11-29T21:25:10Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
+    "prefiltered": 0,
     "queued": 1,
     "sources_ok": 15,
-    "too_old": 15,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 253,
+  "runs": 254,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -3016,6 +3016,11 @@
       "first_seen": "2026-10-29T13:31:54Z",
       "status": "queued",
       "url": "https://sakana.ai/us-midterms-analysis/"
+    },
+    "3c72cfa90734b22c1ae9f02b": {
+      "first_seen": "2026-11-29T21:25:08Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-79fdefb646daabcc08ad"
     },
     "3c89e2e323a44324f8a7d00c": {
       "first_seen": "2026-10-22T07:30:04Z",

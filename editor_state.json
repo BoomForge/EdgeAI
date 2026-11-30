@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-11-30T00:53:39Z",
-    "eligible": 26,
+    "at": "2026-11-30T09:48:29Z",
+    "eligible": 33,
     "evaluated": 2,
     "mode": "live",
-    "new_posts": 1,
+    "new_posts": 2,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2968,6 +2968,11 @@
       "status": "expired",
       "url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "36513a475006887d413d7900": {
+      "at": "2026-11-30T09:48:23Z",
+      "status": "expired",
+      "url": "https://www.wsj.com/tech/nvidia-tells-partners-to-pause-shipments-to-southeast-asia-5b791cb0?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "368236d8ae253c6f1b6d1bc5": {
       "at": "2026-10-17T00:25:18Z",
       "bootstrap": false,
@@ -4446,6 +4451,20 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11539"
     },
+    "512b351b917a3786cd7f7683": {
+      "at": "2026-11-30T09:48:26Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-step-5-benchmark-evaluation-nov-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-f1431e5407e58a2c76ba"
+    },
     "514d4c4e7609081ae6a69bff": {
       "at": "2026-11-18T23:10:15Z",
       "bootstrap": false,
@@ -5552,6 +5571,11 @@
       "at": "2026-10-07T13:59:34Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11386"
+    },
+    "64a0e78fb4ccff21ce9230da": {
+      "at": "2026-11-30T09:48:23Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/depost-ai"
     },
     "64ddfb139fec8a1cb4597ec2": {
       "at": "2026-10-21T18:59:13Z",
@@ -8692,6 +8716,11 @@
       },
       "url": "https://openai.com/index/partnering-with-hacktron"
     },
+    "a0aa67ede09099363155aa61": {
+      "at": "2026-11-30T09:48:23Z",
+      "status": "expired",
+      "url": "https://x.com/NousResearch/status/2126209386712531138"
+    },
     "a0fc53049f812f1dd1c7f6cb": {
       "at": "2026-10-06T02:32:14Z",
       "status": "expired",
@@ -9659,6 +9688,11 @@
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
       "url": "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "b21e617c56a9826658a2498f": {
+      "at": "2026-11-30T09:48:23Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12807"
     },
     "b23a71d2dca41cfabb3715eb": {
       "at": "2026-10-06T02:32:14Z",
@@ -11137,6 +11171,20 @@
       "at": "2026-10-30T23:17:50Z",
       "status": "expired",
       "url": "https://www.alibabacloud.com/blog/qwen-image-2-1-pro-and-turbo-apis-are-live-one-7b-model-to-generate-edit-and-cut-out_603679?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "d2af4934ecaebc7666ce78c8": {
+      "at": "2026-11-30T09:48:29Z",
+      "bootstrap": false,
+      "score": 85,
+      "status": "published",
+      "story_key": "sakana-defense-subsidiary-launch",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      },
+      "url": "https://sakana.ai/sakana-defense/"
     },
     "d2b5b29b4c815525619915dc": {
       "at": "2026-10-05T22:35:34Z",
@@ -14895,6 +14943,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Launches Performance Benchmarking v3.0.0 and Intelligence Index v5.0",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-step-5-benchmark-evaluation-nov-2026": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-step-5-benchmark-evaluation-nov-2026.jpg",
+      "last_updated": "2026-11-30T09:48:26Z",
+      "post_id": "6484074100374117607",
+      "post_url": "https://edgeainews.blogspot.com/2026/11/artificial-analysis-adds-step-5.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-f1431e5407e58a2c76ba"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Adds Step 5 Evaluation to Language Model Leaderboard",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -20964,6 +21033,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Sakana AI Updates Sakana Chat with Fugu Max Model and New Memory Capabilities",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      }
+    },
+    "sakana-defense-subsidiary-launch": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/sakana-defense-subsidiary-launch.jpg",
+      "last_updated": "2026-11-30T09:48:29Z",
+      "post_id": "4599905295104099090",
+      "post_url": "https://edgeainews.blogspot.com/2026/11/sakana-ai-launches-dedicated-defense.html",
+      "score": 85,
+      "source_image_source": "Sakana AI Blog",
+      "source_image_url": "https://sakana.ai/assets/home/sakana_ogp.png",
+      "source_urls": [
+        "https://sakana.ai/sakana-defense/"
+      ],
+      "status": "CONFIRMED",
+      "title": "Sakana AI Launches Dedicated Defense and Intelligence Subsidiary, Sakana Defense",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

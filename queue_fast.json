@@ -1976,6 +1976,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "ed36a6f663ddfbb00cf66c5e",
+      "discovered_at": "2026-11-30T22:53:48Z",
+      "kind": "official",
+      "lane": "fast",
+      "priority": 1,
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "search_score": 4,
+      "source_name": "OpenAI News",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "89a905d5eae9fa3ef5a8af6c",
       "discovered_at": "2026-11-25T02:01:40Z",
       "kind": "official",
@@ -2060,17 +2074,17 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "2d7a5d6b20fff3cd431e56c6",
-      "discovered_at": "2026-11-16T21:47:31Z",
+      "candidate_id": "c342853d324ffd162b14ad2e",
+      "discovered_at": "2026-11-30T22:53:48Z",
       "kind": "official",
       "lane": "fast",
       "priority": 1,
-      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "search_score": 4,
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "search_score": 3,
       "source_name": "OpenAI News",
-      "summary": "We\u2019re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
+      "summary": "Netomi\u2019s Agentic Digital Experience Studio uses OpenAI\u2019s frontier intelligence to shape a brand\u2019s digital world as each customer explores it.",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
     },
     {
       "bootstrap": false,
@@ -2127,6 +2141,20 @@
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "a435f3dde9cf1dba2e55951e",
+      "discovered_at": "2026-11-30T22:53:48Z",
+      "kind": "official",
+      "lane": "fast",
+      "priority": 1,
+      "published": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "search_score": 0,
+      "source_name": "OpenAI News",
+      "summary": "Founder Shawn Thornton\u2019s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
     },
     {
       "bootstrap": false,
@@ -2253,34 +2281,6 @@
       "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
       "title": "How Sumitomo Life\u2019s leaders helped teams adopt ChatGPT Enterprise",
       "url": "https://openai.com/business/customer-stories/sumitomo-life"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "dd659f011024f04f24b0b918",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "url": "https://openai.com/index/strengthening-online-child-safety"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "d91fd06de7b8771ee8ad78bb",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 12:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "url": "https://openai.com/index/science-at-the-frontier"
     },
     {
       "bootstrap": false,
@@ -2466,6 +2466,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "fdea6a1c0e59a3c40b488ccf",
+      "discovered_at": "2026-11-30T22:53:55Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T18:09:20Z",
+      "search_score": 14,
+      "source_name": "llama.cpp Releases",
+      "summary": "fix crash while loading clef model on arm cpu Add has_lm_head() judgement in qwen35 for clef models add comment for LLM_TENSOR_OUTPUT_LEXICAL tensor type Update src/llama-arch.cpp Co-authored-by: Xuan-Son Nguyen thichthat@gmail.com",
+      "title": "b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12879"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "2cac280b2b558849c11d4a62",
       "discovered_at": "2026-11-27T14:00:26Z",
       "kind": "local-ai",
@@ -2561,6 +2575,20 @@
       "summary": "pip install 'browser-use==1.0.8' The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included ( #6457 ). No API key over SSH or on a headless machine: the run prints a link and a code to approve on any device, then continues ( #6427 ). DeepSeek and Qwen in thinking mode: when the model refuses the forced final call at the step limit, the agent asks again without forcing, so the run returns its answer ( #6453 ). bu.type never prints a password field's value ( #6455 ). Browser(cdp_url=...) attaches the one page already open instead of a new blank tab ( #6456 ). Browser Use gateway calls reserve credit for 16,384 output tokens instead of 32,768, so small balances are not refused mid-run ( #6461 ). PRs: #6489 , #6504",
       "title": "browser-use 1.0.8",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.8"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "7d6c3a1045eb03d9bb49c7e7",
+      "discovered_at": "2026-11-30T22:54:03Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T19:50:34Z",
+      "search_score": 12,
+      "source_name": "LocalAI Releases",
+      "summary": "What's Changed Other Changes chore: \u2b06\ufe0f Update ggml-org/llama.cpp to 115deee8ecfbbacb1ab8a6137b62aac1f2f0724d by @localai-update-bot[bot] in #13557 chore: \u2b06\ufe0f Update 0xShug0/audio.cpp to 4404062fdd5ba6adaac2a3c54d527c35dc974533 by @localai-update-bot[bot] in #13547 fix(ci): separate backend builds by full ref by @mudler-agent in #13564 feat(trl): add a ROCm 10.1 build of the fine-tuning backend by @walcz-de in #13566 fix(android): publish experimental APKs on release tags by @mudler-agent in #13565 feat(i18n): add LOCALAI_DEFAULT_LANGUAGE (--default-language) option by @AnythingLinux in #13561 fix(ui): show when the wizard checks model fit by @mudler-agent in #13569 docs: \u2b06\ufe0f update docs version mudler/LocalAI by @localai-update-bot[bot] in #13571 fix(config): restore the model operation limit by @mudler-agent in #13574 fix(launcher): allow add-on grants on loopback by @mudler-agent in #13575 fix(ui): restore search and scrolling in All chats by @mudler-agent in #13576 chore: \u2b06\ufe0f Update 0xShug0/audio.cpp to 1cffad9909ca6fe81472d2755fe09a0bd57255c7 by @localai-update-bot[bot] in #13573 chore: \u2b06\ufe0f Update ggml-org/llama.cpp to f6d944f6d5d3fd08e21414811d592a68d1f2c558 by @localai-update-bot[bot] in #13572 chore(model-gallery): \u2b06\ufe0f update checksum by @localai-update-bot[bot] in #13578 feat(swagger): update swagger by @localai-update-bot[bot] in #13570 fix(chat): do not append the evidence source line to an empty answer by @walcz-de in #13545 chore(website): refresh the counters by @localai-update-bot[bot] in #13583 chore: \u2b06\ufe0f Update leejet/stable-diffusion.cpp to b3319c02f7a7cd724fb17aa4463f03ce981aa886 by @localai-update-bot[bot] in #13474 feat(gallery): add Inkling 2 Mini APEX tiers by @mudler-agent in #13584 Full Changelog : v5.1.0...v5.1.1",
+      "title": "v5.1.1",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.1"
     },
     {
       "bootstrap": false,
@@ -2883,20 +2911,6 @@
       "summary": "What's Changed Improve ChatGPT CLI restore and graceful restart by @hoyyeva in #19583 cmd/launch: use thinking metadata for OpenCode settings by @hoyyeva in #19409 llm: use mmap for Vulkan integrated GPUs by @dhiltgen in #19640 rpreslar4765/Ollama by @rpreslar4765 in #17163 mlx: support concurrent generation by @dhiltgen in #19197 llama.cpp: version bump b12257 by @dhiltgen in #19646 MLX, MLX-C: version bump by @dhiltgen in #19647 New Contributors @rpreslar4765 made their first contribution in #17163 Full Changelog : v0.40.16...v0.40.17-rc0",
       "title": "v0.40.17",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc2"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "66c26f89d499749cc55b21a0",
-      "discovered_at": "2026-11-16T21:47:38Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-16T19:02:48Z",
-      "search_score": 9,
-      "source_name": "Ollama Releases",
-      "summary": "What's Changed Improve ChatGPT CLI restore and graceful restart by @hoyyeva in #19583 cmd/launch: use thinking metadata for OpenCode settings by @hoyyeva in #19409 llm: use mmap for Vulkan integrated GPUs by @dhiltgen in #19640 rpreslar4765/Ollama by @rpreslar4765 in #17163 mlx: support concurrent generation by @dhiltgen in #19197 llama.cpp: version bump b12257 by @dhiltgen in #19646 MLX, MLX-C: version bump by @dhiltgen in #19647 New Contributors @rpreslar4765 made their first contribution in #17163 Full Changelog : v0.40.16...v0.40.17-rc0",
-      "title": "v0.40.17",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1"
     },
     {
       "bootstrap": false,
@@ -3404,6 +3418,34 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "941d7000a1c7f833c322c145",
+      "discovered_at": "2026-11-30T22:53:55Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T21:30:14Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "hexagon: add support for online FWHT-32 and  Quant Scales ( #33347 ) hexagon : add online FWHT-32 rotation for HMX W8A8 matmul hexagon : add quant scale tensor support and fuse weight scales into matmul hexagon : add support for F8_E4M3 hexagon : fuse rms_norm into mul_mat hexagon : split matmul-ops.c into separate HMX-F16, HMX-W8A8, and HVX files hexagon : refactor fusion, lowering, and kparams solver Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/74296852 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12870",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "94a4709532ba6ba7dcba058d",
+      "discovered_at": "2026-11-30T22:53:55Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T15:30:43Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "gguf: reject keys and tensor names containing NUL bytes Keys and tensor names are compared as full strings when checking for duplicates, but looked up as C strings by gguf_find_key and ggml_set_name. A key such as tokenizer.chat_template0x therefore shadows the real key for llama.cpp while other readers still see the original value, and two tensor names differing only after a NUL collapse to the same name. gguf-py: reject keys and tensor names containing NUL bytes Match the C parser, so that tools built on GGUFReader such as model scanners flag these files instead of showing a value that llama.cpp does not use.",
+      "title": "b12873: gguf: reject keys and tensor names containing NUL bytes (#33355)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12873"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "b3e9b9e75f2d6d4b5d9b814d",
       "discovered_at": "2026-11-30T09:35:47Z",
       "kind": "local-ai",
@@ -3457,51 +3499,9 @@
       "summary": "ggml-cuda: Add GCN HIP sparse fattn ( #30370 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73817435 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12852",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "b31ceead976d559fd3756a2a",
-      "discovered_at": "2026-11-29T18:38:16Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-29T17:19:20Z",
-      "search_score": 5,
-      "source_name": "llama.cpp Releases",
-      "summary": "webgpu: speed up prefill for flash_attn ( #33192 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73738835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12846",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "78cd93dca491421f0f99cb94",
-      "discovered_at": "2026-11-30T09:36:00Z",
-      "kind": "agents",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-30T07:21:54Z",
-      "search_score": 0,
-      "source_name": "browser-use Releases",
-      "summary": "pip install 'browser-use==1.0.10' Security: pillow==13.0.0 (was 12.3.0). It fixes the open Pillow advisories. browser-harness==0.1.13.1 (was 0.1.13): the same code with the pillow==13.0.0 pin. No source change.",
-      "title": "browser-use 1.0.10",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "f655b64b697575e1f1fcc59f",
-      "discovered_at": "2026-11-30T00:46:28Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-29T18:54:32Z",
-      "search_score": 0,
-      "source_name": "llama.cpp Releases",
-      "summary": "fix: qwen3omni deepstack allow audio and video fix: mmproj audio broken/zero-width audio gets its own error line",
-      "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-11-30T09:36:07Z",
+  "updated_at": "2026-11-30T22:54:16Z",
   "version": 2
 }

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-30T09:36:07Z",
+    "at": "2026-11-30T22:54:16Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 6,
+    "prefiltered": 1,
+    "queued": 17,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 258,
+  "runs": 259,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2736,6 +2736,12 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.10597"
     },
+    "2b09db3b9a06284176fe6aee": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+    },
     "2b0f3e1d89ebc85a3bf9cafd": {
       "first_seen": "2026-10-28T19:52:37Z",
       "search_score": 0,
@@ -3815,6 +3821,11 @@
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0"
     },
+    "3d3404cbac263a43d237949a": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12877"
+    },
     "3d4aeac88b69acfaa9cd944c": {
       "first_seen": "2026-11-16T21:47:31Z",
       "status": "queued",
@@ -4123,6 +4134,11 @@
       "first_seen": "2026-11-03T10:03:41Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12064"
+    },
+    "41a88b530347620e35cecbf7": {
+      "first_seen": "2026-11-30T22:54:09Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta"
     },
     "41ba1ce2339fc3afad478eac": {
       "first_seen": "2026-10-22T13:02:17Z",
@@ -5023,6 +5039,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12728"
     },
+    "4fa80021a48c66145771947d": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
     "4fb313bfef004f15abdc72c1": {
       "first_seen": "2026-10-13T16:26:21Z",
       "status": "queued",
@@ -5515,6 +5536,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12385"
     },
+    "580185ea424b46580e14c023": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12872"
+    },
     "5808d465124b29362afd1b2f": {
       "first_seen": "2026-11-11T07:35:50Z",
       "status": "queued",
@@ -5986,6 +6012,11 @@
       "first_seen": "2026-11-20T23:11:15Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12599"
+    },
+    "60324b27054300d49daf9b83": {
+      "first_seen": "2026-11-30T22:54:14Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.47"
     },
     "6058573167da2c6de2ff82f4": {
       "first_seen": "2026-10-27T06:24:39Z",
@@ -7731,6 +7762,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12588"
     },
+    "7d6c3a1045eb03d9bb49c7e7": {
+      "first_seen": "2026-11-30T22:54:03Z",
+      "status": "queued",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.1"
+    },
     "7d9107db34bbdf3cef14fc74": {
       "first_seen": "2026-11-04T10:39:13Z",
       "status": "queued",
@@ -9184,6 +9220,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.24963"
     },
+    "941d7000a1c7f833c322c145": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870"
+    },
     "943ca40ff192b1b0534122cd": {
       "first_seen": "2026-11-23T01:50:14Z",
       "status": "queued",
@@ -9228,6 +9269,11 @@
       "first_seen": "2026-11-19T10:08:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.23507"
+    },
+    "94a4709532ba6ba7dcba058d": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12873"
     },
     "94bd19d048ee866b06ef5242": {
       "first_seen": "2026-10-03T00:46:14Z",
@@ -9324,6 +9370,11 @@
       "first_seen": "2026-10-17T00:13:04Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.6-rc1"
+    },
+    "962d6de64043f6404f25cab3": {
+      "first_seen": "2026-11-30T22:54:14Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.46"
     },
     "963bbe19ff67ab4441c4be69": {
       "first_seen": "2026-11-16T11:43:50Z",
@@ -10268,6 +10319,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.30293"
     },
+    "a435f3dde9cf1dba2e55951e": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "status": "queued",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+    },
     "a4c280613bf190a62e8668c8": {
       "first_seen": "2026-11-16T11:43:50Z",
       "status": "queued",
@@ -10308,6 +10364,11 @@
       "first_seen": "2026-10-19T04:18:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22655"
+    },
+    "a5b261eb143af56bd6486344": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     },
     "a5b28c19f65da116ade81ac3": {
       "first_seen": "2026-11-20T23:11:31Z",
@@ -11799,6 +11860,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.36205"
     },
+    "be5cf19ed2ce0252f2c56215": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12869"
+    },
     "be5dbf8399484e1effbc39f2": {
       "first_seen": "2026-10-20T00:28:13Z",
       "status": "queued",
@@ -12115,6 +12181,11 @@
       "first_seen": "2026-11-11T22:16:07Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.0"
+    },
+    "c342853d324ffd162b14ad2e": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "status": "queued",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
     },
     "c34c1c12b0b44125ca6e6274": {
       "first_seen": "2026-11-03T02:38:44Z",
@@ -13357,6 +13428,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26903"
     },
+    "d6d5f3aecb6e3847bf91c16e": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12871"
+    },
     "d6ebdb5374f4aeeed8ccf68c": {
       "first_seen": "2026-10-09T23:20:46Z",
       "status": "queued",
@@ -13991,6 +14067,11 @@
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.26809"
+    },
+    "e04182acbd0e86ab4057d055": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12878"
     },
     "e04bf53c4a731ffd33a87b3b": {
       "first_seen": "2026-10-27T01:17:39Z",
@@ -14788,6 +14869,11 @@
       "first_seen": "2026-10-21T11:25:13Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11786"
+    },
+    "ed36a6f663ddfbb00cf66c5e": {
+      "first_seen": "2026-11-30T22:53:48Z",
+      "status": "queued",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
     },
     "ed5742fc4eb3eaea20f57591": {
       "first_seen": "2026-10-05T09:14:07Z",
@@ -15813,6 +15899,11 @@
       "first_seen": "2026-10-19T04:18:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22433"
+    },
+    "fdea6a1c0e59a3c40b488ccf": {
+      "first_seen": "2026-11-30T22:53:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12879"
     },
     "fe1be7ec8610d5b5d20c0bfd": {
       "first_seen": "2026-10-26T00:30:19Z",

@@ -1892,20 +1892,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "ff7833693fa2a06713dc923a",
-      "discovered_at": "2026-11-16T11:43:49Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 09:00:00 GMT",
-      "search_score": 7,
-      "source_name": "OpenAI News",
-      "summary": "LVMH\u2019s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-      "title": "LVMH\u2019s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "ac2f786b30f6d45772c42167",
       "discovered_at": "2026-11-25T02:01:40Z",
       "kind": "official",
@@ -1987,34 +1973,6 @@
       "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
       "title": "Strengthening NATO and allied cyber defenses with AI",
       "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "b82b64ef90f76e66fb0003e7",
-      "discovered_at": "2026-11-17T13:40:30Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 09:30:00 GMT",
-      "search_score": 5,
-      "source_name": "OpenAI News",
-      "summary": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30\u201360%, scale financial crime investigations, and innovate without compromising security.",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "url": "https://openai.com/business/customer-stories/revolut"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "9fe6d2ae73e55f52b8078f18",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "search_score": 5,
-      "source_name": "OpenAI News",
-      "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-      "title": "Our first phase of embedded assessments",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments"
     },
     {
       "bootstrap": false,
@@ -2116,20 +2074,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "21b4758ab52123ac78ffa3db",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 06:00:00 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "1259b534687dd8b3171199ff",
       "discovered_at": "2026-11-23T22:13:28Z",
       "kind": "official",
@@ -2155,20 +2099,6 @@
       "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "21e886491b30cfff0403f0b9",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 06:00:00 GMT",
-      "search_score": 3,
-      "source_name": "OpenAI News",
-      "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-      "title": "More ways to move care forward with ChatGPT for Healthcare",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
     },
     {
       "bootstrap": false,
@@ -2634,6 +2564,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "f3e8694da0986bb0a49cac88",
+      "discovered_at": "2026-11-30T09:35:47Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T07:39:56Z",
+      "search_score": 12,
+      "source_name": "llama.cpp Releases",
+      "summary": "ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kernel-selection check. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : rename FA indexed bias to bias_indexed Add internal ggml_flash_attn_ext_has_bias() and ggml_flash_attn_ext_bias_is_indexed() helpers and derive the bias state from src[6]/src[7] instead of op_params[5]. Rename ggml_flash_attn_ext_add_indexed_bias() to ggml_flash_attn_ext_add_bias_indexed() and keep the old public names as deprecated wrappers. Rename the remaining indexed_bias identifiers to bias_indexed, including the CUDA kernel templates and the HIP metrics script. Reject non-indexed bias in the CPU, CUDA and Vulkan backends; backends without bias support reject any bias. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : rename FA indexed bias validator Name the static validator after the function it validates: ggml_flash_attn_ext_add_bias_indexed_validate(). Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : keep src order in FA bias validation Reorder the src tensor declarations in the indexed-bias validator to follow the src index order. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : mark FA bias wrappers as deprecated Add the deprecated marker above the old indexed-bias wrapper implementations. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : generalize FA bias API Rename ggml_flash_attn_ext_add_bias_indexed() to ggml_flash_attn_ext_add_bias() and rename its arguments to bias and bias_idxs. When bias_idxs is NULL, the bias is validated as a dense K*Q tensor with shape [n_kv, n_batch, n_head_kv, n_stream]; otherwise it remains an indexed bias table. Update the deprecated wrapper to stay indexed-only, and align the table/indices naming in llama-graph, CPU, CUDA, Vulkan and the tests. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : move FA bias args after kv_rows Reorder the bias and bias_idxs arguments of build_attn_mha() to follow kv_rows, and update all call sites. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : deduplicate FA kq_b and bias Remove the kq_b argument from build_attn_mha() and build_attn_iswa_impl() and pass the dense KQ bias through bias with bias_idxs == nullptr. The FA path now rejects a dense bias and adds an indexed bias without backend checks. The non-FA path adds a dense bias directly to kq. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : inline dense bias mask Inline the dense_bias_mask lambda into the non-FA path, now its only use. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : add FA bias to mask in non-FA path Add both indexed and dense FA biases to the mask in the non-FA path so they are scaled by the ALiBi slope, matching the FA path. Remove the kq-side addition for dense bias. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : remove redundant non-FA mask cast The non-FA path already implies soft_max_ext can consume an F32 mask, so drop the cparams.flash_attn check and the F16 cast. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : cast FA bias to mask type Compute the non-FA bias in F32 and cast it to the mask type before adding, instead of casting the mask to F32. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : remove FA bias TODO Remove the TODO after confirming that adding the bias to the mask is correct. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : guard FA dense bias in validation Add a CPU compute assert for the indexed-bias assumption, reject the dense bias in ggml_flash_attn_ext_add_bias_validate with a TODO, and update the backend comments to say bias. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : document FA bias scaling Note that the bias is added after the KQ scaling. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml : rename FA add sinks/bias to set Rename ggml_flash_attn_ext_add_sinks to set_sinks and deprecate the old name. Rename ggml_flash_attn_ext_add_bias to set_bias. Allow set_sinks to override existing sinks. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) llama : set FA bias unconditionally Call ggml_flash_attn_ext_set_bias() unconditionally and move it before ggml_flash_attn_ext_set_sinks(). Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) ggml-cuda : fix sparse bias template names Rename the remaining indexed_bias references in the sparse FA code added by master. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB)",
+      "title": "b12859: ggml : clean up FA bias API (#33178)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "95ba2e621180dabfe3ac7608",
       "discovered_at": "2026-11-28T13:15:13Z",
       "kind": "local-ai",
@@ -2704,6 +2648,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "debc47dd447371794f4d5efc",
+      "discovered_at": "2026-11-30T09:35:47Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T02:07:00Z",
+      "search_score": 11,
+      "source_name": "llama.cpp Releases",
+      "summary": "server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Update test_compat_anthropic.py to expect timings there; message_stop still carries none. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73847276 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12855",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "52bc13fa42eb98a3356fdf61",
       "discovered_at": "2026-11-24T06:09:18Z",
       "kind": "local-ai",
@@ -2729,20 +2687,6 @@
       "summary": "llama : keep the k-pool layout prefix on sequence edits ( #32137 ) llama : keep the k-pool layout prefix on sequence edits Assisted-by: Claude Code llama : address review of the k-pool layout update Append and edit share one branch, using stale > sq.pos_min. LLAMA_KPOOL_VERIFY=1 checks every update against a full rebuild. The scan moved into kpool_scan() so the check can reuse it. The test turns the check on for its rollback context, skips -sm tensor, and drops kimi-k31. Two comments that were no longer true are fixed. Assisted-by: Claude Code llama : check the k-pool layout update in debug builds instead of LLAMA_KPOOL_VERIFY llama : remove the k-pool layout verification llama : inline the k-pool scan again remove dangling new line do not search twice Co-authored-by: Aman Gupta amangupta052@gmail.com Co-authored-by: Alexey Kopytko alexey@kopytko.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/68794603 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12483",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12483"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "244bc6a7baca1b2fec964c28",
-      "discovered_at": "2026-11-16T03:06:35Z",
-      "kind": "agents",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-16T00:51:24Z",
-      "search_score": 11,
-      "source_name": "browser-use Releases",
-      "summary": "pip install 'browser-use==1.0.6' BU 4.0 is the default model. Agent(task) and ChatBrowserUse() now run bu-4.0 on the Browser Use gateway instead of bu-fast . Pass llm='bu-4.0-mini' for simple tasks at the lowest cost, or llm='bu-4.0-pro' for the hardest tasks ( #6430 ). This costs more if you pass no llm . BU 4.0 tokens cost 15 times as much as bu-fast ($1.80 / $9.00 per 1M input / output tokens, against $0.12 / $0.60), and it runs at high instead of medium reasoning in the default mode. A short test task cost $0.022 instead of $0.0014. To keep the previous model and price, pass llm='bu-fast' . Prices: https://docs.browser-use.com/open-source/models The first run without a key opens Browser Use login and continues after approval; cloud browsers print their live-view link ( #6425 ). Judge gotchas stay grounded in what the run observed ( #6418 ). PRs: #6430 , #6425 , #6418 , #6431",
-      "title": "browser-use 1.0.6",
-      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.6"
     },
     {
       "bootstrap": false,
@@ -2953,6 +2897,20 @@
       "summary": "What's Changed Improve ChatGPT CLI restore and graceful restart by @hoyyeva in #19583 cmd/launch: use thinking metadata for OpenCode settings by @hoyyeva in #19409 llm: use mmap for Vulkan integrated GPUs by @dhiltgen in #19640 rpreslar4765/Ollama by @rpreslar4765 in #17163 mlx: support concurrent generation by @dhiltgen in #19197 llama.cpp: version bump b12257 by @dhiltgen in #19646 MLX, MLX-C: version bump by @dhiltgen in #19647 New Contributors @rpreslar4765 made their first contribution in #17163 Full Changelog : v0.40.16...v0.40.17-rc0",
       "title": "v0.40.17",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc1"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "214d07e4a940f9d13f8393c7",
+      "discovered_at": "2026-11-30T09:35:47Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T07:25:00Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "metal : avoid a second pipeline cache lookup ( #32977 ) Assisted-by: Claude Opus 5.5 Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73926856 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12856",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856"
     },
     {
       "bootstrap": false,
@@ -3446,6 +3404,34 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "b3e9b9e75f2d6d4b5d9b814d",
+      "discovered_at": "2026-11-30T09:35:47Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T08:30:53Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "sycl: convert f32 to f8_e4m3 without frexpf in device code ( #33035 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73952209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12858",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "49de58cadf62454957b5b464",
+      "discovered_at": "2026-11-30T09:35:47Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T07:54:01Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile ( #30190 ) vulkan: fold verify tokens and GQA heads into one flash-attention row tile vulkan: enable shape-gated query-token folding vulkan: port folding to CM2 fa shader Update scaling of accumulator in flash_attn.comp Enhance ggml_vk_flash_attn function with scalar shared memory support and add new VARS_TO_STR macros for extended variable representation in tests tests : remove .DS_Store Update test cases in test-backend-ops.cpp Refactor test cases for GQA with query tokens and folded tiles. Removed Whitespace Co-authored-by: Jeff Bolz jbolz@nvidia.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73936660 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12857",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "798bc96a95b5a75b8ca392d9",
       "discovered_at": "2026-11-30T00:46:28Z",
       "kind": "local-ai",
@@ -3488,6 +3474,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "78cd93dca491421f0f99cb94",
+      "discovered_at": "2026-11-30T09:36:00Z",
+      "kind": "agents",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T07:21:54Z",
+      "search_score": 0,
+      "source_name": "browser-use Releases",
+      "summary": "pip install 'browser-use==1.0.10' Security: pillow==13.0.0 (was 12.3.0). It fixes the open Pillow advisories. browser-harness==0.1.13.1 (was 0.1.13): the same code with the pillow==13.0.0 pin. No source change.",
+      "title": "browser-use 1.0.10",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "f655b64b697575e1f1fcc59f",
       "discovered_at": "2026-11-30T00:46:28Z",
       "kind": "local-ai",
@@ -3502,6 +3502,6 @@
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-11-30T00:46:49Z",
+  "updated_at": "2026-11-30T09:36:07Z",
   "version": 2
 }

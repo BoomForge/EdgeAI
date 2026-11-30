@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-30T00:46:49Z",
+    "at": "2026-11-30T09:36:07Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 4,
+    "queued": 6,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 257,
+  "runs": 258,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2119,6 +2119,11 @@
       "first_seen": "2026-11-23T22:13:51Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.2.0"
+    },
+    "214d07e4a940f9d13f8393c7": {
+      "first_seen": "2026-11-30T09:35:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856"
     },
     "215d7b2106130be3c7015db6": {
       "first_seen": "2026-11-04T10:39:20Z",
@@ -4654,6 +4659,11 @@
       "first_seen": "2026-10-04T00:30:29Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.104.0"
+    },
+    "49de58cadf62454957b5b464": {
+      "first_seen": "2026-11-30T09:35:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857"
     },
     "49dfd8f6ca5283a1711fcd29": {
       "first_seen": "2026-11-03T10:03:35Z",
@@ -7478,6 +7488,11 @@
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.26807"
+    },
+    "78cd93dca491421f0f99cb94": {
+      "first_seen": "2026-11-30T09:36:00Z",
+      "status": "queued",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.10"
     },
     "78fe7ddd1deb3c596c6f223e": {
       "first_seen": "2026-10-21T05:49:00Z",
@@ -11164,6 +11179,11 @@
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0"
     },
+    "b3e9b9e75f2d6d4b5d9b814d": {
+      "first_seen": "2026-11-30T09:35:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858"
+    },
     "b3fc674c3d84fc157dac03b3": {
       "first_seen": "2026-11-16T11:43:56Z",
       "status": "queued",
@@ -13838,6 +13858,11 @@
       "status": "queued",
       "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities"
     },
+    "debc47dd447371794f4d5efc": {
+      "first_seen": "2026-11-30T09:35:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855"
+    },
     "dec28e7e21f35774df84f099": {
       "first_seen": "2026-11-15T13:40:57Z",
       "status": "queued",
@@ -15135,6 +15160,11 @@
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.06974"
+    },
+    "f3e8694da0986bb0a49cac88": {
+      "first_seen": "2026-11-30T09:35:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859"
     },
     "f3efcf0ea3fc4042dd23c77c": {
       "first_seen": "2026-11-18T12:14:29Z",

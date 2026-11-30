@@ -1864,20 +1864,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "60f3c7381bc61eae5e3d002a",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "search_score": 9,
-      "source_name": "OpenAI News",
-      "summary": "The King\u2019s Trust and OpenAI launch a \u00a31m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
-      "title": "The King\u2019s Trust and OpenAI launch \u00a31m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "b0689cf87ab570a441c88635",
       "discovered_at": "2026-11-24T06:09:12Z",
       "kind": "official",
@@ -2144,34 +2130,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "2e8f421d2ee2a3dfd36bfcc5",
-      "discovered_at": "2026-11-15T23:30:46Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Sun, 15 Nov 2026 22:00:01 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof.",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "33b95c2112c46efd09554302",
-      "discovered_at": "2026-11-15T23:30:46Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Sun, 15 Nov 2026 22:00:00 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery.",
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "1259b534687dd8b3171199ff",
       "discovered_at": "2026-11-23T22:13:28Z",
       "kind": "official",
@@ -2239,20 +2197,6 @@
       "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
       "title": "Astra for Law leads in legal intelligence",
       "url": "https://openai.com/index/astra-law-6-2"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "3d4aeac88b69acfaa9cd944c",
-      "discovered_at": "2026-11-16T21:47:31Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "search_score": 1,
-      "source_name": "OpenAI News",
-      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots"
     },
     {
       "bootstrap": false,
@@ -3418,6 +3362,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "1d1b862fb23882b74a083c8f",
+      "discovered_at": "2026-11-30T00:46:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T00:31:06Z",
+      "search_score": 6,
+      "source_name": "llama.cpp Releases",
+      "summary": "Assisted-by: Codex",
+      "title": "b12854: common : share the kv arg parser with llama-bench (#32831)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "e637d1ab8634d3b52cf0ab62",
       "discovered_at": "2026-11-29T18:38:16Z",
       "kind": "local-ai",
@@ -3488,6 +3446,34 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "798bc96a95b5a75b8ca392d9",
+      "discovered_at": "2026-11-30T00:46:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T00:24:57Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "server : pass in --json-schema to chat parsing ( #31862 ) server : apply --json-schema through the chat template server : update comment cont : move field Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73822449 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12853",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "ffac40122d237e785f12c5ad",
+      "discovered_at": "2026-11-30T00:46:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-30T00:04:43Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "ggml-cuda: Add GCN HIP sparse fattn ( #30370 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73817435 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b12852",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "b31ceead976d559fd3756a2a",
       "discovered_at": "2026-11-29T18:38:16Z",
       "kind": "local-ai",
@@ -3499,9 +3485,23 @@
       "summary": "webgpu: speed up prefill for flash_attn ( #33192 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73738835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12846",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "f655b64b697575e1f1fcc59f",
+      "discovered_at": "2026-11-30T00:46:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-11-29T18:54:32Z",
+      "search_score": 0,
+      "source_name": "llama.cpp Releases",
+      "summary": "fix: qwen3omni deepstack allow audio and video fix: mmproj audio broken/zero-width audio gets its own error line",
+      "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-11-29T18:38:43Z",
+  "updated_at": "2026-11-30T00:46:49Z",
   "version": 2
 }

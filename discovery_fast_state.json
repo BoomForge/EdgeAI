@@ -1,6 +1,6 @@
 {
   "last_run": {
-    "at": "2026-11-29T18:38:43Z",
+    "at": "2026-11-30T00:46:49Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
@@ -9,7 +9,7 @@
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 256,
+  "runs": 257,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1913,6 +1913,11 @@
       "first_seen": "2026-10-09T13:48:02Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11523"
+    },
+    "1d1b862fb23882b74a083c8f": {
+      "first_seen": "2026-11-30T00:46:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854"
     },
     "1d2320510d10b3681238c060": {
       "first_seen": "2026-10-14T05:22:42Z",
@@ -7529,6 +7534,11 @@
       "first_seen": "2026-10-03T00:46:07Z",
       "status": "too_old",
       "url": "https://github.com/ml-explore/mlx/releases/tag/v0.31.1"
+    },
+    "798bc96a95b5a75b8ca392d9": {
+      "first_seen": "2026-11-30T00:46:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853"
     },
     "798dd4e62a4a54034c8a7342": {
       "first_seen": "2026-10-15T05:40:28Z",
@@ -15311,6 +15321,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11594"
     },
+    "f655b64b697575e1f1fcc59f": {
+      "first_seen": "2026-11-30T00:46:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851"
+    },
     "f67a6e730922fbb9302a7398": {
       "first_seen": "2026-10-13T21:32:31Z",
       "status": "queued",
@@ -15871,6 +15886,11 @@
       "first_seen": "2026-10-03T00:46:21Z",
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.50.0"
+    },
+    "ffac40122d237e785f12c5ad": {
+      "first_seen": "2026-11-30T00:46:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852"
     },
     "ffb21679c900a5eaf797c303": {
       "first_seen": "2026-11-13T00:34:06Z",

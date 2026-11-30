@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-30T02:53:29Z",
+    "at": "2026-11-30T13:26:06Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 7,
+    "prefiltered": 8,
+    "queued": 3,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 9,
     "warnings": 0
   },
-  "runs": 255,
+  "runs": 256,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -164,6 +164,11 @@
       "first_seen": "2026-11-15T14:13:58Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/frevana-2"
+    },
+    "03a0196de925f8cfed2b906b": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/fastn-ai"
     },
     "03b091af131380f6e68c787f": {
       "first_seen": "2026-11-22T08:54:10Z",
@@ -1100,6 +1105,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/tulvo"
     },
+    "150b57505c74534d7d7d7fb8": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma"
+    },
     "155c7b54b4cbd80e144fcf46": {
       "first_seen": "2026-10-15T14:58:06Z",
       "status": "queued",
@@ -1567,6 +1577,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/foley"
     },
+    "1db31820903e8eb690f8f950": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/episode-2"
+    },
     "1dee3ad71d1bf8c3cc1140e9": {
       "first_seen": "2026-11-13T21:40:47Z",
       "status": "queued",
@@ -1937,6 +1952,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/composio"
     },
+    "266b63d3e94e575afa458207": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/sigship"
+    },
     "266c7df492a7fab1f8208802": {
       "first_seen": "2026-11-21T08:14:21Z",
       "status": "too_old",
@@ -2030,6 +2050,12 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/3way-social"
+    },
+    "2892b4fd456504e45506e301": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/august-cyber"
     },
     "28949f9df8748f824efa1c9d": {
       "first_seen": "2026-11-07T18:43:16Z",
@@ -3852,6 +3878,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/iq-code"
     },
+    "4cb5023c07b7f074f5b16035": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/parallel-4"
+    },
     "4cb58a6ed2a63999aea770e1": {
       "first_seen": "2026-11-14T01:51:53Z",
       "status": "queued",
@@ -4091,6 +4122,12 @@
       "first_seen": "2026-10-06T14:08:51Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/brnch"
+    },
+    "50efbeca5ee187b9575cfe74": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/nullfar"
     },
     "51192354fb71acd3df82a498": {
       "first_seen": "2026-11-10T20:02:33Z",
@@ -4727,6 +4764,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/fedora-linux-45"
     },
+    "5e05760743ff08ea0aa35394": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/afterbuzz"
+    },
     "5e4b58556368ff151236a2bd": {
       "first_seen": "2026-10-23T15:23:24Z",
       "status": "queued",
@@ -5147,6 +5190,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/rankthesearch"
     },
+    "644d9e1a637e6b35b180435c": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/not24get"
+    },
     "64a0e78fb4ccff21ce9230da": {
       "first_seen": "2026-11-27T18:22:17Z",
       "status": "queued",
@@ -5245,6 +5294,12 @@
       "first_seen": "2026-10-08T08:53:54Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/clippo-2"
+    },
+    "66895e1347c8d6ffbbb24016": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/kogvio"
     },
     "668c5161d4a920a8e2d1a69a": {
       "first_seen": "2026-10-12T15:14:38Z",
@@ -5691,6 +5746,11 @@
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/machinemail"
+    },
+    "6fc8eedcdf3fe3dc45fc65f4": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/deskfit"
     },
     "6fca76cd16ee82423d82d844": {
       "first_seen": "2026-10-27T22:30:09Z",
@@ -6549,6 +6609,12 @@
       "first_seen": "2026-10-06T14:08:51Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/rill-3"
+    },
+    "7fb77ec2184e310abee2b46f": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/heydot"
     },
     "7fe65c42e48399b4c91f4f41": {
       "first_seen": "2026-11-25T14:13:49Z",
@@ -8061,6 +8127,12 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-c096975e07b208c5be2a"
     },
+    "9ff5729a7cf4ebe3c25eaf31": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/heyarlo"
+    },
     "a000a761e1c361c70f66f6de": {
       "first_seen": "2026-10-19T10:44:24Z",
       "status": "queued",
@@ -8900,6 +8972,11 @@
       "first_seen": "2026-10-05T18:53:48Z",
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Oct/1/pwasm/"
+    },
+    "b1544874ef82bd06f56dacd1": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/stackpulse-2"
     },
     "b15450a002b60d578692c037": {
       "first_seen": "2026-11-09T11:23:00Z",
@@ -10108,6 +10185,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2115798012840579154"
     },
+    "cb9d15c9e8bdda931ac73ead": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-1eb1003d18c12a6d6658"
+    },
     "cbab95fe5c9c40846fbb116f": {
       "first_seen": "2026-11-23T12:22:03Z",
       "status": "too_old",
@@ -10153,6 +10235,11 @@
       "first_seen": "2026-10-04T12:47:33Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/rival-workshop"
+    },
+    "ccb777ad1f6d1033bb93e1f4": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/cadyam"
     },
     "ccc7821bd40c1cf6d972eff9": {
       "first_seen": "2026-10-27T12:46:49Z",
@@ -10202,6 +10289,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/"
     },
+    "ce14bebd0a3ea8c0b4e917af": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/adctrl"
+    },
     "ce381b568ffc4621db7fca15": {
       "first_seen": "2026-10-30T09:55:37Z",
       "search_score": 0,
@@ -10245,6 +10337,12 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/zethos"
+    },
+    "cf26e269d92a5994ef29ebb0": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/velocity-cms"
     },
     "cf3314df5d7b6a8ec423cd91": {
       "first_seen": "2026-10-16T18:46:59Z",
@@ -10311,6 +10409,11 @@
       "first_seen": "2026-10-31T00:48:07Z",
       "status": "queued",
       "url": "https://openai.com/index/fair-use-benefits-everyone/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "d020c4321753fd01cb379808": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-87446e39e4eb3a3b569e"
     },
     "d023656e70424d3512a24ca2": {
       "first_seen": "2026-11-17T08:20:02Z",
@@ -10499,6 +10602,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/chain-exchange"
+    },
+    "d3e743f9d3f3c1c1d1df3ab5": {
+      "first_seen": "2026-11-30T13:26:02Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/aeosome"
     },
     "d43019accfd19e1ed1c4ed4b": {
       "first_seen": "2026-10-06T00:46:21Z",

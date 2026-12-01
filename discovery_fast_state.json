@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-30T22:54:16Z",
+    "at": "2026-12-01T11:36:29Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 17,
+    "prefiltered": 0,
+    "queued": 18,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 259,
+  "runs": 260,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -813,6 +813,11 @@
       "first_seen": "2026-10-26T05:16:55Z",
       "status": "queued",
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.0"
+    },
+    "0dc3584db4f1b3a2b61af074": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35187"
     },
     "0dcbf7b6eefd1947e977236e": {
       "first_seen": "2026-11-26T12:52:14Z",
@@ -2180,6 +2185,11 @@
       "status": "queued",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
     },
+    "21f3f978aa0b80ebe4f605d8": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12890"
+    },
     "222f5929fe32403709284bc1": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -2199,6 +2209,11 @@
       "first_seen": "2026-10-19T04:18:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22511"
+    },
+    "228d47fefc5ce2e141b19562": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12893"
     },
     "229eade2de90165cbfe18dcf": {
       "first_seen": "2026-11-24T06:09:18Z",
@@ -3565,6 +3580,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842"
     },
+    "391e6e9820c9455a85ee0032": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35183"
+    },
     "39321820961e2367a377b226": {
       "first_seen": "2026-10-16T14:55:30Z",
       "status": "queued",
@@ -4048,6 +4068,11 @@
       "first_seen": "2026-10-03T00:45:51Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2609.38190"
+    },
+    "403c9c0e1bd8ac4704ab726c": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12891"
     },
     "404444f15a7043fbf673d5c1": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -5817,6 +5842,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.12981"
     },
+    "5cd90f5c8332e945f2941028": {
+      "first_seen": "2026-12-01T11:36:07Z",
+      "status": "queued",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0"
+    },
     "5cdbb0432c2d7f9c119479f2": {
       "first_seen": "2026-11-16T21:47:31Z",
       "status": "queued",
@@ -6204,6 +6234,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.6"
     },
+    "630d32bd71199b42dd8c296e": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12889"
+    },
     "6310bf6c29de991cf5a7d1a8": {
       "first_seen": "2026-11-28T04:13:43Z",
       "status": "queued",
@@ -6269,6 +6304,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/company-news/inside-google/around-the-globe/google-latin-america/google-for-mexico-2026-november/"
+    },
+    "63ffb64f35fceaa87a586f36": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12896"
     },
     "6400feb681472530a689e8c5": {
       "first_seen": "2026-10-22T17:55:59Z",
@@ -6416,6 +6456,11 @@
       "first_seen": "2026-11-24T06:09:36Z",
       "status": "queued",
       "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.45"
+    },
+    "663d0ec77e28426df4efde78": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12894"
     },
     "664553e7007c199f396852d8": {
       "first_seen": "2026-10-24T16:57:11Z",
@@ -7439,6 +7484,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12604"
     },
+    "76f2184c65c8e6844c4e29bf": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35158"
+    },
     "76ff5abfdfc45f0df903bb1d": {
       "first_seen": "2026-10-07T21:34:37Z",
       "status": "queued",
@@ -7620,6 +7670,11 @@
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.02425"
+    },
+    "7aa7b9d643d15ca56435f7e6": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35062"
     },
     "7ad44f990f0c53ef2e2a5377": {
       "first_seen": "2026-11-20T23:11:07Z",
@@ -8265,6 +8320,11 @@
       "first_seen": "2026-11-26T12:52:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.33232"
+    },
+    "84d1ef091ee37f773c86e773": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35156"
     },
     "84df5c1f19d3ea1579225c94": {
       "first_seen": "2026-11-12T19:07:38Z",
@@ -9330,6 +9390,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-edge-design/"
+    },
+    "95906daec5e1d3b16f3d17c9": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12892"
     },
     "95a9395903c9db5363c82a9f": {
       "first_seen": "2026-10-03T00:46:18Z",
@@ -10847,6 +10912,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.12495"
     },
+    "add8b916ddb00172f3290bb1": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35150"
+    },
     "adfecc92b51ffe6bf370f51a": {
       "first_seen": "2026-10-28T14:30:29Z",
       "status": "queued",
@@ -11365,6 +11435,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05528"
+    },
+    "b59a2425fbb34d325e52d4da": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35160"
     },
     "b59dab6824688f36820558e6": {
       "first_seen": "2026-10-22T17:56:24Z",
@@ -14395,6 +14470,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11655"
     },
+    "e5eeb751cf5317b79ea5e3b9": {
+      "first_seen": "2026-12-01T11:36:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12895"
+    },
     "e5f8df0d727db32b0276a182": {
       "first_seen": "2026-10-07T16:39:04Z",
       "status": "queued",
@@ -14624,6 +14704,11 @@
       "first_seen": "2026-11-14T08:45:17Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12376"
+    },
+    "e9798cb35e471d3aba8e1fcc": {
+      "first_seen": "2026-12-01T11:36:02Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2611.35069"
     },
     "e97d3364d49d82fd48215544": {
       "first_seen": "2026-10-28T07:28:01Z",
@@ -15889,6 +15974,11 @@
       "first_seen": "2026-11-26T12:52:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.33255"
+    },
+    "fd9f9562ecf164b968996f35": {
+      "first_seen": "2026-12-01T11:36:13Z",
+      "status": "queued",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
     },
     "fdd613686a9a59886466a90d": {
       "first_seen": "2026-11-18T20:41:53Z",

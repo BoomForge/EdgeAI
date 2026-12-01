@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-11-30T22:56:50Z",
-    "eligible": 31,
+    "at": "2026-12-01T11:43:35Z",
+    "eligible": 44,
     "evaluated": 2,
     "mode": "live",
     "new_posts": 2,
@@ -226,6 +226,11 @@
       "status": "ignored",
       "story_key": "openai-appoints-jill-hazelbaker-chief-corporate-affairs-officer",
       "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer"
+    },
+    "01fcebd386af17fb37213148": {
+      "at": "2026-12-01T11:43:27Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/"
     },
     "0206483d9c649ba8189e5e82": {
       "at": "2026-10-08T23:51:05Z",
@@ -1916,6 +1921,20 @@
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/backlane-2"
+    },
+    "21184220e7a09719fadc5392": {
+      "at": "2026-12-01T11:43:30Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-step5-nemotron-nov-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-08d6a0a2379123400356"
     },
     "215d5e6ee0fa4f77b5ab55fe": {
       "at": "2026-11-02T02:26:12Z",
@@ -4305,6 +4324,11 @@
       "story_key": "llamacpp-b11812-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11812"
     },
+    "4daaf12faf959d5353bbf40c": {
+      "at": "2026-12-01T11:43:27Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/"
+    },
     "4db8b31e131d49040e5c6003": {
       "at": "2026-10-13T11:42:29Z",
       "bootstrap": false,
@@ -5489,6 +5513,11 @@
         "source": "FutureTools AI News"
       },
       "url": "https://claude.com/resources/articles/building-always-on-agents?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "6310bf6c29de991cf5a7d1a8": {
+      "at": "2026-12-01T11:43:27Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12823"
     },
     "6376692708a589e10b25236a": {
       "at": "2026-10-12T01:40:22Z",
@@ -10258,6 +10287,20 @@
       "story_key": "llamacpp-b11747-routine-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11747"
     },
+    "be604e1d0cad996f913a776c": {
+      "at": "2026-12-01T11:43:35Z",
+      "bootstrap": false,
+      "score": 85,
+      "status": "published",
+      "story_key": "minimax-h3-family-multimodal-models",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "MiniMax Research"
+      },
+      "url": "https://www.minimax.io/h3-family"
+    },
     "be773f113ad6fd84eed160c0": {
       "at": "2026-10-25T19:19:18Z",
       "bootstrap": false,
@@ -10297,6 +10340,11 @@
       "at": "2026-11-14T03:08:34Z",
       "status": "expired",
       "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "bedee2e9acb0a56aa2615801": {
+      "at": "2026-12-01T11:43:27Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     "bf1a189b85c837584069025f": {
       "at": "2026-10-03T05:49:31Z",
@@ -14672,6 +14720,27 @@
         "source": "Artificial Analysis Changelog"
       }
     },
+    "artificial-analysis-changelog-step5-nemotron-nov-2026": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-step5-nemotron-nov-2026.jpg",
+      "last_updated": "2026-12-01T11:43:30Z",
+      "post_id": "8715552125809865420",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-adds-step-5-and.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-08d6a0a2379123400356"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Adds Step 5 and Nemotron 3.5 Bolt Evaluations to Benchmark Leaderboard",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
     "artificial-analysis-changelog-update-nov-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-update-nov-2026.jpg",
@@ -17229,6 +17298,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 96,
+        "source": "MiniMax Research"
+      }
+    },
+    "minimax-h3-family-multimodal-models": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/minimax-h3-family-multimodal-models.png",
+      "last_updated": "2026-12-01T11:43:35Z",
+      "post_id": "8000698106473135925",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/minimax-details-h3-family-ecosystem.html",
+      "score": 85,
+      "source_image_source": "MiniMax Research",
+      "source_image_url": "https://file.cdn.minimax.io/public/h3-family-20261116/hero-poster.jpg?x-oss-process=image/format,webp",
+      "source_urls": [
+        "https://www.minimax.io/h3-family"
+      ],
+      "status": "CONFIRMED",
+      "title": "MiniMax Details H3 Family Ecosystem with Flagship Video, Image, and Extended Third-Party Models",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
         "source": "MiniMax Research"
       }
     },

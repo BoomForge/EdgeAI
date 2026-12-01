@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-11-30T13:26:06Z",
+    "at": "2026-12-01T04:07:59Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 8,
-    "queued": 3,
+    "prefiltered": 0,
+    "queued": 12,
     "sources_ok": 15,
-    "too_old": 9,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 256,
+  "runs": 257,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -1754,6 +1754,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/backlane-2"
     },
+    "21184220e7a09719fadc5392": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-08d6a0a2379123400356"
+    },
     "211b9a958972347a159f5846": {
       "first_seen": "2026-11-07T00:52:28Z",
       "search_score": 0,
@@ -2184,6 +2189,11 @@
       "first_seen": "2026-11-26T05:18:58Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/"
+    },
+    "2ae4b2baec97933ade015f6e": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "2af8f71f756556cba7b5e194": {
       "first_seen": "2026-11-11T00:37:31Z",
@@ -4443,6 +4453,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-eae193c6d89e4568c45d"
     },
+    "56ecc1ba72558b124676a6d8": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/fere-ai"
+    },
     "56f159df158cbe330e304305": {
       "first_seen": "2026-10-22T07:30:04Z",
       "search_score": 1,
@@ -4548,6 +4563,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-ee87714c63f079e807e9"
     },
+    "58cacbea92d686c370a5d37d": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
     "58e842b94387adf939b0a1c0": {
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "too_old",
@@ -4595,6 +4615,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/pickfit"
     },
+    "5a3483aa389065f77cd3f060": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "5a6224417127badb83133732": {
       "first_seen": "2026-10-04T12:47:33Z",
       "search_score": 0,
@@ -4620,6 +4645,11 @@
       "first_seen": "2026-10-10T05:44:59Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/10/the-new-york-times/"
+    },
+    "5b0af995f3562ad64d92384a": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs?utm_source=futuretools.io&utm_medium=newspage"
     },
     "5b27a13503c7e7574446a966": {
       "first_seen": "2026-10-13T18:14:15Z",
@@ -6458,6 +6488,11 @@
       "first_seen": "2026-11-06T00:11:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/okapi-2"
+    },
+    "7d16dc22086d887d7ddda802": {
+      "first_seen": "2026-12-01T04:07:56Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-133104ef29c2434a5200"
     },
     "7d1b4e1a3317aaf61d434bba": {
       "first_seen": "2026-11-18T00:02:21Z",
@@ -9572,6 +9607,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tend-5"
     },
+    "be604e1d0cad996f913a776c": {
+      "first_seen": "2026-12-01T04:07:58Z",
+      "status": "queued",
+      "url": "https://www.minimax.io/h3-family"
+    },
     "be65296db4560cb9ef358ffe": {
       "first_seen": "2026-10-15T09:50:31Z",
       "search_score": 0,
@@ -10283,6 +10323,11 @@
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/n8n-io"
+    },
+    "cdddbda01c6b596345a21ee1": {
+      "first_seen": "2026-12-01T04:07:58Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2127581367953420404"
     },
     "cde2e4331c947b3b8676571e": {
       "first_seen": "2026-11-24T10:15:53Z",
@@ -11409,6 +11454,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-ae5db2b0087b973b6903"
     },
+    "e468a828d045793a68ca2374": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "e47b399eb3be487eb6702724": {
       "first_seen": "2026-10-20T15:17:17Z",
       "status": "queued",
@@ -12274,6 +12324,11 @@
       "status": "queued",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1020410/meta-launched-ai-pet-journal-app-waddle-world?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "f531cf62a6a92a1273e89e35": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "f598a18e8a0c86865be4ac76": {
       "first_seen": "2026-10-09T07:47:51Z",
       "search_score": 1,
@@ -12331,6 +12386,11 @@
       "status": "queued",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "f6d7ce2404e388a5e526645b": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "f6f13f9bcd8bf3b2ccfa5717": {
       "first_seen": "2026-11-26T15:36:45Z",
       "search_score": 0,
@@ -12352,6 +12412,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tellpip"
+    },
+    "f735ca1923452eb39287640a": {
+      "first_seen": "2026-12-01T04:07:55Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/dekho-ui-models"
     },
     "f7595b9269d08c84dbe392da": {
       "first_seen": "2026-10-20T00:43:52Z",

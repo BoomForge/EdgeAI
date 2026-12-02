@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-01T11:43:35Z",
-    "eligible": 44,
+    "at": "2026-12-02T09:30:10Z",
+    "eligible": 71,
     "evaluated": 2,
     "mode": "live",
     "new_posts": 2,
@@ -408,6 +408,20 @@
       "at": "2026-11-29T18:48:56Z",
       "status": "expired",
       "url": "https://cognition.com/blog/swe-2-1?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "0578a492dd719d53474689d4": {
+      "at": "2026-12-02T09:30:10Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "openai-aws-reinvent-partnership-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "OpenAI News"
+      },
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
     },
     "058f1d37f378336cfe6debf0": {
       "at": "2026-10-04T19:33:52Z",
@@ -5396,6 +5410,11 @@
       "story_key": "artificial-analysis-changelog-snapshot",
       "url": "https://artificialanalysis.ai/changelog#edgeai-cc7d476dd571b24438a8"
     },
+    "61dd00201fe85b074c6cfea6": {
+      "at": "2026-12-02T09:30:02Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/skillland"
+    },
     "61dfb167a321c72f918e7bb9": {
       "at": "2026-10-17T17:58:30Z",
       "bootstrap": false,
@@ -8069,6 +8088,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"
     },
+    "93aeea16dff0f1024992e261": {
+      "at": "2026-12-02T09:30:02Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840"
+    },
     "93d159491c27c347995ff66f": {
       "at": "2026-10-12T01:40:20Z",
       "bootstrap": false,
@@ -8161,6 +8185,11 @@
         "source": "OpenRouter Rankings"
       },
       "url": "https://openrouter.ai/rankings#edgeai-268bd4d32477e62ffe5f"
+    },
+    "95ba2e621180dabfe3ac7608": {
+      "at": "2026-12-02T09:30:02Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830"
     },
     "95cafd4597e819bbe57ba74c": {
       "at": "2026-11-01T15:01:55Z",
@@ -12812,6 +12841,20 @@
       "story_key": "openai-jump-trading-case-study",
       "url": "https://openai.com/index/jump-trading"
     },
+    "ec0ebb2edc165851fb8cbad1": {
+      "at": "2026-12-02T09:30:06Z",
+      "bootstrap": false,
+      "score": 85,
+      "status": "published",
+      "story_key": "artificial-analysis-safety-index-and-dec-2026-evals",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-dd5eaa81847525eb6f10"
+    },
     "ec478c07e5258496c497ee0f": {
       "at": "2026-10-07T19:56:51Z",
       "status": "expired",
@@ -13402,6 +13445,11 @@
       "at": "2026-10-10T21:56:54Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/termaxa"
+    },
+    "f69caa651940129c9b59bc10": {
+      "at": "2026-12-02T09:30:02Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828"
     },
     "f6bc592ff27b32b6d2d41326": {
       "at": "2026-11-21T00:19:41Z",
@@ -15096,6 +15144,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Launches Performance Benchmarking v3.0.0 and Intelligence Index v5.0",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-safety-index-and-dec-2026-evals": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-safety-index-and-dec-2026-evals.jpg",
+      "last_updated": "2026-12-02T09:30:06Z",
+      "post_id": "5679998317213618042",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-launches-safety.html",
+      "score": 85,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-dd5eaa81847525eb6f10"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Launches Safety Index and Adds New Evaluations for Amazon Ergo and Step 5",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -18537,6 +18606,27 @@
         "reason": "There is a credible signal, but the available evidence is not yet complete enough for high confidence. This item originated from a discovery source, which lowers confidence until primary evidence is available.",
         "score": 46,
         "source": "FutureTools AI News"
+      }
+    },
+    "openai-aws-reinvent-partnership-2026": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openai-aws-reinvent-partnership-2026.jpg",
+      "last_updated": "2026-12-02T09:30:10Z",
+      "post_id": "3160044278557248159",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/openai-and-aws-expand-partnership-at.html",
+      "score": 92,
+      "source_image_source": "OpenAI News",
+      "source_image_url": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "source_urls": [
+        "https://openai.com/index/openai-aws-reinvent-2026"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenAI and AWS Expand Partnership at re:Invent With Cyber Models and Enterprise Credits",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "OpenAI News"
       }
     },
     "openai-azure-cosmos-db-scaling-chatgpt": {

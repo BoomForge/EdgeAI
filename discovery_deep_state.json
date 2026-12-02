@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-01T22:39:08Z",
+    "at": "2026-12-02T17:53:08Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 18,
+    "prefiltered": 9,
+    "queued": 16,
     "sources_ok": 15,
-    "too_old": 13,
+    "too_old": 7,
     "warnings": 0
   },
-  "runs": 258,
+  "runs": 259,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -103,6 +103,12 @@
       "first_seen": "2026-10-05T18:53:47Z",
       "status": "queued",
       "url": "https://truthsocial.com/@realDonaldTrump/posts/117382616783706638?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "021aa447afece26530bb6ec6": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/rebound-3"
     },
     "023d364db8b33fc2047dcacf": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -628,6 +634,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "0bcfaadf155774fbd15eb900": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/wellows-3"
+    },
     "0be1420e615f4ec965d2d70a": {
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "too_old",
@@ -1029,6 +1040,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/gotemail"
     },
+    "13833d51a95fc1aa6b4ad125": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/rea-cloud"
+    },
     "139c57fb737ea881353402ce": {
       "first_seen": "2026-10-09T07:47:51Z",
       "status": "too_old",
@@ -1371,6 +1388,12 @@
       "first_seen": "2026-10-06T00:46:20Z",
       "status": "queued",
       "url": "https://www.thedeepview.com/articles/runway-ceo-sees-a-much-bigger-future-for-video-ai?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "198d3da43d0e8fa705bb9c7c": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/snuggly"
     },
     "199edccf21e1dcd4af638048": {
       "first_seen": "2026-10-14T07:31:56Z",
@@ -2888,6 +2911,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/calenteri"
     },
+    "380241be3ebbc71212056f55": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/macrelay"
+    },
     "3834fa6fdfdbd723964c9138": {
       "first_seen": "2026-11-18T23:10:00Z",
       "status": "queued",
@@ -3197,6 +3226,12 @@
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/rodeo-7"
+    },
+    "3e3b5c57b400cb4de6b71ab6": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/ritemark"
     },
     "3e566c6aa464d492c7e8f123": {
       "first_seen": "2026-10-14T13:07:10Z",
@@ -3914,6 +3949,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/gemini-6"
     },
+    "4c29f4ec851ad5433c989e97": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "4c30b4b05fcb88bec2dc3e39": {
       "first_seen": "2026-10-07T16:48:32Z",
       "status": "queued",
@@ -4126,6 +4166,18 @@
       "first_seen": "2026-11-21T00:54:29Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/tensorviz"
+    },
+    "5004e702f8ab60ebccedbcde": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tailwing"
+    },
+    "501f09568859599f47d950dc": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/better-stack"
     },
     "50276045265b20cf6760328d": {
       "first_seen": "2026-11-23T12:22:03Z",
@@ -4845,6 +4897,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/ideogram"
     },
+    "5d7d569a229a19e52c161ac4": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/"
+    },
     "5db9ed4d8d0e1704c4859b53": {
       "first_seen": "2026-10-08T21:27:35Z",
       "search_score": 1,
@@ -4961,6 +5018,11 @@
       "first_seen": "2026-11-07T13:56:47Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/livereview"
+    },
+    "5f9af5391c89ef8c8efe5fdb": {
+      "first_seen": "2026-12-02T17:53:07Z",
+      "status": "queued",
+      "url": "https://sakana.ai/startup-program/"
     },
     "5fa35c3ea57cc876c21df92f": {
       "first_seen": "2026-10-10T16:21:13Z",
@@ -6998,6 +7060,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/iland"
     },
+    "857f7306b220f7ec160e5b96": {
+      "first_seen": "2026-12-02T17:53:05Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-4b6111d80a0f660e0a48"
+    },
     "85aa24163c1d7e9a59e61b68": {
       "first_seen": "2026-10-06T23:21:30Z",
       "status": "queued",
@@ -7520,6 +7587,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/seam-2"
     },
+    "8fdf28f61edc302e531dab4a": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/"
+    },
     "8fec8cb58680ebd297ae6766": {
       "first_seen": "2026-10-28T15:20:01Z",
       "status": "too_old",
@@ -7785,6 +7857,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/meilisearch-cloud"
     },
+    "9557ed24158de9bddede3883": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/keynod"
+    },
     "9561e0b2102ff5b96763a074": {
       "first_seen": "2026-10-14T07:31:56Z",
       "search_score": 0,
@@ -7977,6 +8054,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/snowly-2"
     },
+    "991b85e93e5e07248f18487e": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "992103baab869f7b32d66923": {
       "first_seen": "2026-10-16T14:48:14Z",
       "search_score": 0,
@@ -8006,6 +8088,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/subscriptrack"
     },
+    "99ddf0caa85e6ccc69689dd4": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "99e74f87b61c8898bb22f086": {
       "first_seen": "2026-11-24T10:15:53Z",
       "status": "queued",
@@ -8020,6 +8107,11 @@
       "first_seen": "2026-10-06T23:21:34Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2107592263887147077"
+    },
+    "9a07e4e8480c0b48a7071165": {
+      "first_seen": "2026-12-02T17:53:08Z",
+      "status": "queued",
+      "url": "https://bfl.ai/blog/textur1-graswald"
     },
     "9a14c7ad35dbf128544a4399": {
       "first_seen": "2026-10-20T00:43:52Z",
@@ -8318,6 +8410,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kilo"
     },
+    "a093fd6ae7cfd47de7b70c80": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/phanera"
+    },
     "a0aa67ede09099363155aa61": {
       "first_seen": "2026-11-27T08:18:35Z",
       "status": "queued",
@@ -8469,6 +8566,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/rhem-labs"
+    },
+    "a3afb3b912cba433551b4f1f": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/offreel"
     },
     "a3c350550088af99d69885f2": {
       "first_seen": "2026-11-03T09:27:30Z",
@@ -9072,6 +9175,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2113638609794293773"
     },
+    "b01ec54d6c0ca1056604acea": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "b03654259335514b10c3de96": {
       "first_seen": "2026-11-18T07:17:48Z",
       "status": "queued",
@@ -9658,6 +9766,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/engineering/redesigning-source-control?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "bd1da16e84e680a2b935de2a": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/drippy-beta"
+    },
     "bd215f87afc1a3e6ebb89613": {
       "first_seen": "2026-10-29T23:29:40Z",
       "status": "queued",
@@ -9820,6 +9933,11 @@
       "status": "queued",
       "url": "https://about.fb.com/news/2026/10/debunking-the-biggest-data-center-myths/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "bfdc204263a05165f415432b": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/thrivea"
+    },
     "bfe26c486afd130cfca54011": {
       "first_seen": "2026-10-06T23:21:29Z",
       "status": "queued",
@@ -9844,6 +9962,11 @@
       "first_seen": "2026-10-09T14:44:12Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/busabase"
+    },
+    "c02bfb2aa63f778d6c6a940c": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "c053bb346e1775139295732d": {
       "first_seen": "2026-11-06T15:17:29Z",
@@ -10393,6 +10516,11 @@
       "first_seen": "2026-10-18T05:50:47Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/17/document-currentscript/"
+    },
+    "cc5f25cf3bf3fbac9cb62cfd": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs?utm_source=futuretools.io&utm_medium=newspage"
     },
     "cc730ee1c2a7fd07b6a4e86c": {
       "first_seen": "2026-11-07T07:03:43Z",
@@ -11185,6 +11313,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/zigzag-3"
     },
+    "daf531b818e2fd4066384406": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "db07c637b176ba55485b3298": {
       "first_seen": "2026-11-24T10:15:52Z",
       "status": "queued",
@@ -11273,6 +11406,12 @@
       "first_seen": "2026-10-26T11:34:46Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/minimax-4"
+    },
+    "dceae6d73e85f8310f2b6c5f": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/hobcrew"
     },
     "dcf65f4aed7f78c16de0aee4": {
       "first_seen": "2026-11-03T09:27:30Z",
@@ -11540,6 +11679,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/fompi"
     },
+    "e1b5e5cc541573377a45cc88": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/landbase"
+    },
     "e1d1690b462a275fe49d5bd1": {
       "first_seen": "2026-10-05T18:53:47Z",
       "status": "too_old",
@@ -11777,6 +11921,11 @@
       "first_seen": "2026-11-29T13:15:59Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/mellow-9"
+    },
+    "e6daacff6eca21333bb13e71": {
+      "first_seen": "2026-12-02T17:53:07Z",
+      "status": "queued",
+      "url": "https://sakana.ai/sakana-ai-app/"
     },
     "e70bc32f2eb563dd5c6c7e59": {
       "first_seen": "2026-10-20T15:17:17Z",
@@ -12106,10 +12255,20 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/opencouncil"
     },
+    "eec1288d105d2abf789c20fa": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/keyclash-2"
+    },
     "eed9413221e9a4e221be128c": {
       "first_seen": "2026-11-04T09:57:41Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/prelulu"
+    },
+    "eee0e74c1b3591e496f6f5e9": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/jager-social"
     },
     "eef4d318a704a567a93440f1": {
       "first_seen": "2026-10-03T00:45:59Z",
@@ -12142,6 +12301,11 @@
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/vygr"
+    },
+    "ef283da784cadc0e6aabd722": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock?utm_source=futuretools.io&utm_medium=newspage"
     },
     "ef3b85f79100b92e24e403cc": {
       "first_seen": "2026-10-27T22:30:09Z",
@@ -12430,6 +12594,11 @@
       "first_seen": "2026-11-23T12:22:03Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/open-source-solana-wallet"
+    },
+    "f39c9aca009b5edbbd7b4baa": {
+      "first_seen": "2026-12-02T17:53:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/atelier-social-mcp"
     },
     "f39d26586a9bbbb17ae8bee8": {
       "first_seen": "2026-10-07T21:57:50Z",

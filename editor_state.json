@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-02T09:30:10Z",
-    "eligible": 71,
-    "evaluated": 2,
+    "at": "2026-12-03T11:56:32Z",
+    "eligible": 68,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 2,
     "publish_actions": 2,
@@ -1367,6 +1367,11 @@
       },
       "url": "https://www.minimax.io/models/text"
     },
+    "17b57b272351bf3be6c5b62e": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+    },
     "17b7a2b39f098895a2208f48": {
       "at": "2026-11-20T18:43:17Z",
       "bootstrap": false,
@@ -1757,6 +1762,11 @@
       "story_key": "llamacpp-b11523-webgpu-fix",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11523"
     },
+    "1d1b862fb23882b74a083c8f": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854"
+    },
     "1d5fd2024caedd1b40098511": {
       "at": "2026-10-12T23:48:45Z",
       "status": "expired",
@@ -1949,6 +1959,11 @@
         "source": "Artificial Analysis Changelog"
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-08d6a0a2379123400356"
+    },
+    "214d07e4a940f9d13f8393c7": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856"
     },
     "215d5e6ee0fa4f77b5ab55fe": {
       "at": "2026-11-02T02:26:12Z",
@@ -2649,6 +2664,11 @@
       "status": "ignored",
       "story_key": "simon-willison-quoting-armin-ronacher-ai-software",
       "url": "https://simonwillison.net/2026/Oct/22/armin-ronacher/"
+    },
+    "2ee05bae403473ae910d6481": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847"
     },
     "2f17fd2b33cc8f7d8ca2a7a4": {
       "at": "2026-11-22T08:36:00Z",
@@ -4168,6 +4188,11 @@
       },
       "url": "https://simonwillison.net/2026/Oct/29/api-credits/"
     },
+    "49de58cadf62454957b5b464": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857"
+    },
     "49e2291f6b91d9b746fa5949": {
       "at": "2026-11-06T00:09:40Z",
       "status": "expired",
@@ -4270,6 +4295,11 @@
       "at": "2026-10-10T18:31:36Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/7/anti-patterns-in-software-blogging/"
+    },
+    "4cb5023c07b7f074f5b16035": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/parallel-4"
     },
     "4cb58a6ed2a63999aea770e1": {
       "at": "2026-11-17T23:59:47Z",
@@ -5297,6 +5327,20 @@
       "at": "2026-11-21T21:14:02Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
+    },
+    "5f9af5391c89ef8c8efe5fdb": {
+      "at": "2026-12-03T11:56:32Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "sakana-ai-startup-program-antler-partnership",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      },
+      "url": "https://sakana.ai/startup-program/"
     },
     "5fa5077c586be6aa58321c41": {
       "at": "2026-10-24T13:39:34Z",
@@ -6709,6 +6753,11 @@
       "at": "2026-10-08T23:51:05Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/devally"
+    },
+    "798bc96a95b5a75b8ca392d9": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853"
     },
     "79e6dbdf917e9f8f37b2b77d": {
       "at": "2026-10-21T04:40:39Z",
@@ -8363,6 +8412,14 @@
       },
       "url": "https://x.com/NousResearch/status/2107592263887147077"
     },
+    "9a07e4e8480c0b48a7071165": {
+      "at": "2026-12-03T11:56:29Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "black-forest-labs-textur-1-graswald-ai",
+      "url": "https://bfl.ai/blog/textur1-graswald"
+    },
     "9a08319930f205b1eef726ec": {
       "at": "2026-10-08T23:51:05Z",
       "status": "expired",
@@ -9021,6 +9078,11 @@
       "at": "2026-10-08T13:20:55Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/heygen"
+    },
+    "a435f3dde9cf1dba2e55951e": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
     },
     "a43771cc30e1e43f31d5d055": {
       "at": "2026-11-16T00:11:11Z",
@@ -9853,6 +9915,11 @@
       "story_key": "kimi-ai-business-plans",
       "url": "https://www.kimi.com/membership/pricing?from=header_nav&tab=business"
     },
+    "b3e9b9e75f2d6d4b5d9b814d": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858"
+    },
     "b43ef08ac3ed4f7af6f4fa4f": {
       "at": "2026-11-19T21:27:15Z",
       "bootstrap": false,
@@ -10528,6 +10595,11 @@
       "at": "2026-10-22T22:37:23Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/harness-104"
+    },
+    "c342853d324ffd162b14ad2e": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/netomi-2026"
     },
     "c34c1c12b0b44125ca6e6274": {
       "at": "2026-11-06T00:09:40Z",
@@ -12089,6 +12161,11 @@
       },
       "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities"
     },
+    "debc47dd447371794f4d5efc": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855"
+    },
     "dec620cb7225d2434a9b02e6": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -12199,6 +12276,11 @@
       "at": "2026-10-30T14:35:29Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11926"
+    },
+    "e0b1cbdf48f65b3334a572d6": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-c682234caf8ba3b8a7d8"
     },
     "e0b38b50cec4ec2837c7ea54": {
       "at": "2026-11-24T06:30:44Z",
@@ -12516,6 +12598,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12552"
     },
+    "e637d1ab8634d3b52cf0ab62": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845"
+    },
     "e63967d63f593546648659eb": {
       "at": "2026-11-18T23:10:11Z",
       "bootstrap": false,
@@ -12548,6 +12635,20 @@
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12302"
+    },
+    "e6daacff6eca21333bb13e71": {
+      "at": "2026-12-03T11:56:27Z",
+      "bootstrap": false,
+      "score": 85,
+      "status": "published",
+      "story_key": "sakana-ai-mobile-app-release",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      },
+      "url": "https://sakana.ai/sakana-ai-app/"
     },
     "e70bc32f2eb563dd5c6c7e59": {
       "at": "2026-10-22T19:22:03Z",
@@ -12603,6 +12704,11 @@
       "at": "2026-11-14T20:58:01Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/leasewire"
+    },
+    "e7e8cb3d14ff0aaf1fc5ea38": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
     },
     "e7f1c23cf7eb37255791b5bd": {
       "at": "2026-11-29T18:48:56Z",
@@ -13259,6 +13365,11 @@
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-664b99d8d1508d59e241"
     },
+    "f3e8694da0986bb0a49cac88": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859"
+    },
     "f3f828852141af98a5731144": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -13487,6 +13598,11 @@
       "status": "ignored",
       "story_key": "nous-research-nouscon-2026",
       "url": "https://x.com/NousResearch/status/2116152083145482670"
+    },
+    "f735ca1923452eb39287640a": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/dekho-ui-models"
     },
     "f7595b9269d08c84dbe392da": {
       "at": "2026-10-20T07:30:12Z",
@@ -13835,6 +13951,11 @@
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.50.0"
+    },
+    "ffac40122d237e785f12c5ad": {
+      "at": "2026-12-03T11:56:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852"
     },
     "ffbada98cace5f62be30cc7a": {
       "at": "2026-10-11T18:49:43Z",
@@ -21094,6 +21215,27 @@
         "source": "Sakana AI Blog"
       }
     },
+    "sakana-ai-mobile-app-release": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/sakana-ai-mobile-app-release.png",
+      "last_updated": "2026-12-03T11:56:27Z",
+      "post_id": "5370544431997343639",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/sakana-ai-launches-official-mobile-app.html",
+      "score": 85,
+      "source_image_source": "Sakana AI Blog",
+      "source_image_url": "https://sakana.ai/assets/home/sakana_ogp.png",
+      "source_urls": [
+        "https://sakana.ai/sakana-ai-app/"
+      ],
+      "status": "CONFIRMED",
+      "title": "Sakana AI Launches Official Mobile App for iOS and Android",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      }
+    },
     "sakana-ai-my-fish-chat-memory-feature": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/sakana-ai-my-fish-chat-memory-feature.jpg",
@@ -21250,6 +21392,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Sakana AI Launches Security Research Group to Focus on AI-Driven Cyber Defense",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Sakana AI Blog"
+      }
+    },
+    "sakana-ai-startup-program-antler-partnership": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/sakana-ai-startup-program-antler-partnership.jpg",
+      "last_updated": "2026-12-03T11:56:32Z",
+      "post_id": "6453191212303480709",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/sakana-ai-launches-startup-program.html",
+      "score": 82,
+      "source_image_source": "Sakana AI Blog",
+      "source_image_url": "https://sakana.ai/assets/home/sakana_ogp.png",
+      "source_urls": [
+        "https://sakana.ai/startup-program/"
+      ],
+      "status": "CONFIRMED",
+      "title": "Sakana AI Launches Startup Program Offering API Credits for Fugu Max and Namazu",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-04T07:47:41Z",
+    "at": "2026-12-04T16:43:33Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 31,
-    "sources_ok": 25,
+    "prefiltered": 0,
+    "queued": 24,
+    "sources_ok": 27,
     "too_old": 0,
-    "warnings": 6
+    "warnings": 4
   },
-  "runs": 263,
+  "runs": 264,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -489,6 +489,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11871"
     },
+    "087df1c4a874ab49fb675d08": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04441"
+    },
     "08948083f4afbf0736738c1d": {
       "first_seen": "2026-10-21T05:49:00Z",
       "status": "queued",
@@ -498,6 +503,11 @@
       "first_seen": "2026-10-27T06:24:40Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.33045"
+    },
+    "08d6680b639425727d75a04b": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04435"
     },
     "08d6ee7f7a96b8a9fbcb4346": {
       "first_seen": "2026-10-15T05:40:20Z",
@@ -1477,6 +1487,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12002"
     },
+    "16969e748526260de63b30c0": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.05402"
+    },
     "16ce5eb07728264c2c5f202e": {
       "first_seen": "2026-10-16T18:41:03Z",
       "status": "queued",
@@ -1820,6 +1835,11 @@
       "first_seen": "2026-10-28T01:42:26Z",
       "status": "queued",
       "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.32"
+    },
+    "1b56cdecb384b4affc6808f9": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12980"
     },
     "1b58d2050fdcf6869f7f55c4": {
       "first_seen": "2026-11-29T01:58:21Z",
@@ -3679,6 +3699,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.19020"
     },
+    "38b931a3e4ab1cf838809cc1": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04450"
+    },
     "38bd0a3233bd07bfe21a4e76": {
       "first_seen": "2026-10-27T22:24:44Z",
       "status": "queued",
@@ -3708,6 +3733,11 @@
       "first_seen": "2026-11-03T10:03:35Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40798"
+    },
+    "396ef690b603fb050c03517f": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04420"
     },
     "39780435607cc50173b1aa3e": {
       "first_seen": "2026-11-20T01:12:09Z",
@@ -4855,6 +4885,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.104.0"
     },
+    "49d62c0505e52245e3c522b8": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04473"
+    },
     "49de58cadf62454957b5b464": {
       "first_seen": "2026-11-30T09:35:47Z",
       "status": "queued",
@@ -5355,6 +5390,16 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11555"
     },
+    "520e7e436351b47c6403a7ac": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04985"
+    },
+    "52142e77b878dee970a9b815": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04464"
+    },
     "522ecd0555faf08baa6efa78": {
       "first_seen": "2026-11-05T05:50:00Z",
       "status": "queued",
@@ -5595,6 +5640,16 @@
       "first_seen": "2026-12-03T12:02:38Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.02632"
+    },
+    "55d304878d8d152da0987b01": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992"
+    },
+    "55e84edd094e89220d983804": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12986"
     },
     "55eba6e3aa4a444597d27ad4": {
       "first_seen": "2026-11-19T10:08:59Z",
@@ -6109,6 +6164,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
     },
+    "5d402b3fb47b3a69963c26d3": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12991"
+    },
     "5d5404cef74e92304a29d638": {
       "first_seen": "2026-10-27T06:24:40Z",
       "status": "queued",
@@ -6519,6 +6579,11 @@
       "first_seen": "2026-10-22T07:18:24Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.28810"
+    },
+    "63eb1708354fb216d9285df8": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04545"
     },
     "63f8f522e5630737064b83c8": {
       "first_seen": "2026-11-18T20:41:26Z",
@@ -8132,6 +8197,11 @@
       "first_seen": "2026-10-27T06:24:39Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.33105"
+    },
+    "7dd96501f27b5a89d487bc23": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     "7deafdaefb224d33bdc914ec": {
       "first_seen": "2026-11-13T21:36:38Z",
@@ -11705,6 +11775,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11598"
     },
+    "b311bd5eaa2dd7230d1d7624": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04372"
+    },
     "b313e079c92ff6736cd4168f": {
       "first_seen": "2026-11-06T16:15:30Z",
       "status": "queued",
@@ -11973,6 +12048,11 @@
       "first_seen": "2026-10-03T00:46:20Z",
       "status": "queued",
       "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.4.0"
+    },
+    "b77bc2ea7047be646ec8c76f": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
     },
     "b78df57f70863e5070834376": {
       "first_seen": "2026-10-27T06:24:39Z",
@@ -12269,6 +12349,11 @@
       "first_seen": "2026-12-02T09:25:07Z",
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.1"
+    },
+    "bbed4490fa78c577c425e62d": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12988"
     },
     "bc04e68ea0738a77a4404dd8": {
       "first_seen": "2026-10-08T20:34:17Z",
@@ -13287,6 +13372,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40917"
     },
+    "cbb4832ec83d57a1c90d96c5": {
+      "first_seen": "2026-12-04T16:43:10Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04772"
+    },
     "cbc7205436091f5445b55df1": {
       "first_seen": "2026-11-08T15:51:35Z",
       "status": "queued",
@@ -13708,6 +13798,11 @@
       "first_seen": "2026-10-05T18:34:46Z",
       "status": "queued",
       "url": "https://openai.com/index/eu-text-provenance"
+    },
+    "d2ca632a8f50e1c9c8968138": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04538"
     },
     "d2cb458382e2b59123ed538f": {
       "first_seen": "2026-11-10T20:29:49Z",
@@ -14316,6 +14411,11 @@
       "status": "queued",
       "url": "https://openai.com/index/merge-builds-with-openai"
     },
+    "dbab11aa3b84565610db2d87": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04470"
+    },
     "dbe76cd2643cea628620f51d": {
       "first_seen": "2026-10-24T04:26:18Z",
       "status": "queued",
@@ -14656,6 +14756,11 @@
       "first_seen": "2026-10-15T05:40:20Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.19007"
+    },
+    "e04eeddcc8f5d952a7eb6664": {
+      "first_seen": "2026-12-04T16:43:16Z",
+      "status": "queued",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"
     },
     "e06c35c47b24413c7cd65f55": {
       "first_seen": "2026-11-02T10:42:43Z",
@@ -15203,6 +15308,11 @@
       "first_seen": "2026-11-14T08:45:17Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12376"
+    },
+    "e963b96b155357dbef8df4c5": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12981"
     },
     "e9798cb35e471d3aba8e1fcc": {
       "first_seen": "2026-12-01T11:36:02Z",
@@ -16590,10 +16700,20 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12211"
     },
+    "fee89b625c39aa5fe28a95b4": {
+      "first_seen": "2026-12-04T16:43:15Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12987"
+    },
     "ff045850a73945a39f4dc371": {
       "first_seen": "2026-10-03T00:46:18Z",
       "status": "too_old",
       "url": "https://github.com/microsoft/autogen/releases/tag/python-v0.7.1"
+    },
+    "ff42dd441fa0d2e8ced82bd2": {
+      "first_seen": "2026-12-04T16:43:09Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.04571"
     },
     "ff479ec2b2cda02d75e4277d": {
       "first_seen": "2026-10-30T01:50:22Z",

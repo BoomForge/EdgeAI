@@ -310,6 +310,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "30862674575f571e65cecd41",
+      "discovered_at": "2026-12-04T18:59:57Z",
+      "kind": "independent",
+      "lane": "deep",
+      "priority": 1,
+      "published": "2026-12-04T18:59:57Z",
+      "search_score": 40,
+      "source_name": "Artificial Analysis Changelog",
+      "summary": "Artificial Analysis K Artificial Analysis Models Coding Agents Image, Speech, Video Inference Leaderboards About AI Trends K Changelog Track the latest AI model benchmarks, performance evaluations, and platform updates. Features & Announcements Language Image Video Speech Music Clear Hide API Endpoints Changelog begins 24 Dec 2025 for image, video, and speech entries 04 Dec 2026 New language model evaluation results available MiniMax-M4 Intelligence Index: 47 03 Dec 2026 New language model evaluation results available GLM-5.4 (Max) Intelligence Index: 42 New language model evaluation results available Qwen4 35B A3B (Xhigh) Intelligence Index: 25 New language model evaluation results available MiniCPM5-15B-A2.5B Intelligence Index: 11 New language model evaluation results available Tencent Hy4 Flash Intelligence Index: 24 Zai performance results now available GLM-5.4 (Max) Alibaba Cloud performance results now available Qwen4 35B A3B (Xhigh) OpenBMB performance results now available MiniCPM5-15B-A2.5B MiniCPM5-15B-A2.5B Tencent performance results now available Tencent Hy4 Flash 02 Dec 2026 \ud83d\udd14 New article published MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters OpenBMB\u2019s MiniCPM5-15B-A2.5B scores 11 on the Artificial Analysis Intelligence Index, the highest of any open weights model with under 4B active parameters Databricks performance results now available Kimi K3.1 Pro 01 Dec 2026 \ud83d\udd14 New article published Toward a safer future: the Artificial Analysis Safety Index The Artificial Analysis Safety Index measures how well models balance refusing harmful requests with answering harmless ones. It combines four public evaluations with AA-Safety-Adversarial, an evaluation developed by Artificial Analysis that tests whether models\u2019 refusals hold under common adversarial techniques. New language model evaluation results available Amazon Ergo Intelligence Index: 38 Amazon Bedrock performance results now available Amazon Ergo 30 Nov 2026 New language model evaluation results available Step 5 Intelligence Index: 40 StepFun performance results now available Step 5 29 Nov 2026 New language model evaluation results available Mi:dm K 3.0 Pro Intelligence Index: 11 27 Nov 2026 New language model evaluation results available Quasar 1.2 358B (Max, Based on GLM-5.3) Intelligence Index: 23 Multiverse Computing performance results now available Quasar 1.2 358B (Max, Based on GLM-5.3) 26 Nov 2026 New language model evaluation results available ERNIE 5.5 Flash Preview Intelligence Index: 31 Baidu performance results now available ERNIE 5.5 Flash Preview 25 Nov 2026 Amazon Bedrock performance results now available NVIDIA Nemotron Nano 9B V2 (Reasoning) Together AI performance results now available DeepSeek V4.1 Flash 1017 (Max) Fireworks performance results now available Inkling 2 Small 24 Nov 2026 Artificial Analysis Intelligence Index methodology Artificial Analysis Intelligence Index v5.0.2 Updated Terminal-Bench to version 4.1, the same 66 tasks but with updated verifiers, and upgraded to the latest trajectory scanner for FrontierCode 2.0 DeepInfra performance results now available Inkling 2 Mini Modular performance results now available Nemotron 3.5 Lightning Muse Glimmer (High) Verda performance results now available DeepSeek V4.1 Flash 1017 (Non-reasoning) DeepSeek V4.1 Flash 1017 (Max) Kimi K3.1 Pro Nebius performance results now available DeepSeek V4.1 Flash 1017 (Max) OpenAI performance results now available GPT-6.2 Astra (Max) GPT-6.2 Astra (Max) GPT-6.2 Sol (Max) GPT-6.2 Sol (Max) 23 Nov 2026 New language model evaluation results available Ling-3.2-air Intelligence Index: 23 Thinking Machines performance results now available Inkling 2 Mini 22 Nov 2026 New language model evaluation results available LingSante-3.1-flash Makora performance results now available Kimi K3.1 Pro Databricks performance results now available DeepSeek V4.1 Flash 1017 (Non-reasoning) DeepSeek V4.1 Flash 1017 (Max) 20 Nov 2026 \ud83d\udd14 New article published Thinking Machines has released Inkling 2 Mini, an open weights looped transformer Thinking Machines has released Inkling 2 Mini at 20 on the Artificial Analysis Intelligence Index, an open weights looped transformer on the Pareto frontier for Intelligence vs. Active Parameters New language model evaluation results available Inkling 2 Mini Intelligence Index: 20 18 Nov 2026 \ud83d\udd14 New article published Google continues to accelerate its release cadence with Gemini 4 Neon Google continues to accelerate its release cadence with Gemini 4 Neon, delivering a small Intelligence gain over Gemini 4 Carbon at a ~17% lower Cost per Task New language model evaluation results available Gemini 4 Neon (Low) Intelligence Index: 44 New language model evaluation results available Gemini 4 Neon (Medium) Intelligence Index: 55 New language model evaluation results available Gemini 4 Neon (High) Intelligence Index: 60 New language model evaluation results available Gemini 4 Neon (Xhigh) ",
+      "title": "Artificial Analysis benchmark changelog changed",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-da82a9348380bac3bd24"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "bdd2bd8397a994fbb8143fe9",
       "discovered_at": "2026-11-26T05:18:58Z",
       "kind": "independent",
@@ -702,6 +716,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "bd77e5313d98519106925e12",
+      "discovered_at": "2026-12-04T18:59:57Z",
+      "kind": "independent-signal",
+      "lane": "deep",
+      "priority": 2,
+      "published": "2026-12-04T18:59:57Z",
+      "search_score": 38,
+      "source_name": "OpenRouter Rankings",
+      "summary": "Top Models Leaderboard Top models by task Cost per session Market Share Open / Closed Benchmarks Fastest models Languages Programming Domain Context Length Tool Calls Images Top Apps Top Models AI Model Rankings Live LLM rankings by real-world usage. Models are ranked by tokens processed through the OpenRouter API by millions of developers. View all text models Usage data through Dec 3, 2026 Top Models Weekly usage of models across OpenRouter Model rankings by tokens processed Rank Model Author tokens processed Change 1 DeepSeek V4.1 Flash 1017 deepseek 111T tokens +44% 2 Hy4 flash * tencent 16.1T tokens -55% 3 DeepSeek V4.1 Flash deepseek 13.3T tokens -7% 4 GLM 5.3 Flash z-ai 11.7T tokens -14% 5 Claude Opus 5.5 anthropic 7.83T tokens +22% 6 GPT-6 Luna openai 7.16T tokens -4% 7 MiniMax M3.1 Flash minimax 4.86T tokens +2% 8 Gemini 4 Neon google 4.54T tokens +197% 9 Kimi K3.1 Pro moonshotai 4.49T tokens -4% 10 Nemotron 3 Ultra (free) nvidia 4.43T tokens +3% 1 . DeepSeek V4.1 Flash 1017 by deepseek 111T tokens 44% 2 . Hy4 flash * by tencent 16.1T tokens 55% 3 . DeepSeek V4.1 Flash by deepseek 13.3T tokens 7% 4 . GLM 5.3 Flash by z-ai 11.7T tokens 14% 5 . Claude Opus 5.5 by anthropic 7.83T tokens 22% 6 . GPT-6 Luna by openai 7.16T tokens 4% 7 . MiniMax M3.1 Flash by minimax 4.86T tokens 2% 8 . Gemini 4 Neon by google 4.54T tokens 197% 9 . Kimi K3.1 Pro by moonshotai 4.49T tokens 4% 10 . Nemotron 3 Ultra (free) by nvidia 4.43T tokens 3% Show more Top models today, as text Text summary of the Today tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the last 24 complete hours, with the change measured against the 24 hours before them. Models ranked by tokens processed on OpenRouter over the last 24 complete hours Rank Model Author Tokens Change 1 DeepSeek V4.1 Flash 1017 deepseek 11.8T -19% 2 GLM 5.3 Flash z-ai 2.03T -14% 3 DeepSeek V4.1 Flash deepseek 1.89T -5% 4 Claude Opus 5.5 anthropic 1.33T -12% 5 GPT-6 Luna openai 1.21T -1% 6 Hy4 flash tencent 1.16T -7% 7 Kimi K3.1 Pro moonshotai 925B +9% 8 Nemotron 3 Ultra (free) nvidia 658B -7% 9 MiniMax M3.1 Flash minimax 624B -6% 10 Jev 1.13 typesafe 598B +50% Top models this month, as text Text summary of the This Month tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the trailing thirty days, with the change measured against the thirty days before them. Models ranked by tokens processed on OpenRouter over the trailing thirty days Rank Model Author Tokens Change 1 DeepSeek V4.1 Flash 1017 deepseek 323T +212% 2 DeepSeek V4.1 Flash deepseek 65T -42% 3 Hy4 flash tencent 52.5T new 4 GLM 5.3 Flash z-ai 51.5T -12% 5 GPT-6 Luna openai 33.1T -1% 6 Claude Opus 5.5 anthropic 30.8T +9% 7 MiniMax M3.1 Flash minimax 18.5T +110% 8 Kimi K3.1 Pro moonshotai 18.1T +345% 9 GLM 5.3 z-ai 16.7T -13% 10 Nemotron 3 Ultra (free) nvidia 16.1T -25% New and trending models this week, as text Text summary of the New & Trending tab of the leaderboard above. Models are ranked by the percentage change in tokens processed over the trailing seven days against the seven days before, among models with at least one million tokens in the current week. A model with no prior week is marked new. Models with the largest week-over-week change in tokens processed on OpenRouter Rank Model Author Tokens Change 1 Amazon Ergo amazon 866B new 2 GLM 5.4 z-ai 356B new 3 Toolcall (free) scaledown 229B new 4 MiniMax M4 minimax 67.8B new 5 Flint 1.1 (free) recursive 34.2B new 6 Mistral Large 3 2512 (batch) mistralai 52M >999% 7 Mistral Small 4 (batch) mistralai 45.8M >999% 8 Ministral 3 8B 2512 (batch) mistralai 12.5M >999% 9 GPT-5.6 Luna Pro (batch) openai 1.57B >999% 10 Claude Opus 4.6 (batch) anthropic 7.9M >999% Top models by task Each task\u2019s leading models, ranked by share of spend on OpenRouter Share of spend Software 39.1% Data 24.2% Information 13.5% Writing 7.0% Assistance 6.0% Creative 5.5% Media 4.1% Retrieval 0.1% Implementation 16.2% of all spend 1 Claude Opus 5.5 by anthropic 19.7% -5.2 2 Gemini 4 Neon by google 12.4% +12.4 3 Kimi K3.1 Pro by moonshotai 9.5% +8.0 4 Deepseek V4.1 Flash by deepseek 6.4% +5.1 5 Claude Fable 5.2 by anthropic 5.9% +5.9 6 Gemini 4 Carbon by google 4.8% +4.8 7 Claude Sonnet 5.5 by anthropic 3.8% -2.3 8 GLM 5.3 by z-ai 3.6% -1.3 9 GPT-6.2-Astra by openai 2.8% +2.8 10 GPT-6.1-Sol by openai 2.8% -0.3 Cost per session What one coding-agent session typically costs (paid usage), by session length Market share by model author, as text Text summary of the Market Share chart above. Share of text requests made on OpenRouter in the week beginning Nov 23, 2026, with the change in each author's requests against the week before it. DeepSeek leads at 29.5% of the week's requests. Authors the chart groups as others are listed last, so the rows match the series the chart plots. Model authors ranked by their share of text requests on OpenRouter in the most recent complete week Rank Author Share of requests Change in requests 1",
+      "title": "OpenRouter real-world model rankings changed",
+      "url": "https://openrouter.ai/rankings#edgeai-67b9be9b95d058f25821"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "d4da5cfea577ea0c816aba57",
       "discovered_at": "2026-12-04T10:00:12Z",
       "kind": "independent-signal",
@@ -993,20 +1021,6 @@
       "summary": "Top Models Leaderboard Top models by task Cost per session Market Share Open / Closed Benchmarks Fastest models Languages Programming Domain Context Length Tool Calls Images Top Apps Top Models AI Model Rankings Live LLM rankings by real-world usage. Models are ranked by tokens processed through the OpenRouter API by millions of developers. View all text models Usage data through Nov 19, 2026 Top Models Weekly usage of models across OpenRouter Model rankings by tokens processed Rank Model Author tokens processed Change 1 Hy4 flash tencent 69.3T tokens new 2 DeepSeek V4.1 Flash 1017 deepseek 62.2T tokens +12% 3 DeepSeek V4.1 Flash deepseek 16T tokens +0% 4 Hy4 tencent 11.7T tokens -42% 5 GLM 5.3 Flash z-ai 10.7T tokens -11% 6 GPT-6 Luna openai 8.86T tokens +19% 7 Claude Opus 5.5 anthropic 7.53T tokens +11% 8 Step 5 Preview stepfun 5.75T tokens -15% 9 MiMo-V2.6-Flash xiaomi 4.01T tokens +11% 10 MiniMax M3.1 Flash minimax 3.92T tokens +9% 1 . Hy4 flash by tencent 69.3T tokens new 2 . DeepSeek V4.1 Flash 1017 by deepseek 62.2T tokens 12% 3 . DeepSeek V4.1 Flash by deepseek 16T tokens 0% 4 . Hy4 by tencent 11.7T tokens 42% 5 . GLM 5.3 Flash by z-ai 10.7T tokens 11% 6 . GPT-6 Luna by openai 8.86T tokens 19% 7 . Claude Opus 5.5 by anthropic 7.53T tokens 11% 8 . Step 5 Preview by stepfun 5.75T tokens 15% 9 . MiMo-V2.6-Flash by xiaomi 4.01T tokens 11% 10 . MiniMax M3.1 Flash by minimax 3.92T tokens 9% Show more Top models today, as text Text summary of the Today tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the most recent complete day, with the change measured against the day before it. Models ranked by tokens processed on OpenRouter over the most recent complete day Rank Model Author Tokens Change 1 Hy4 flash tencent 22.6T -5% 2 DeepSeek V4.1 Flash 1017 deepseek 9.58T -2% 3 DeepSeek V4.1 Flash deepseek 2.19T -12% 4 GPT-6 Luna openai 1.59T +7% 5 GLM 5.3 Flash z-ai 1.47T -24% 6 Hy4 tencent 1.44T +7% 7 Claude Opus 5.5 anthropic 1.08T -6% 8 MiniMax M3.1 Flash minimax 671B +20% 9 MiMo-V2.6-Flash xiaomi 604B -1% 10 Nemotron 3 Ultra (free) nvidia 542B +2% Top models this month, as text Text summary of the This Month tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the trailing thirty days, with the change measured against the thirty days before them. Models ranked by tokens processed on OpenRouter over the trailing thirty days Rank Model Author Tokens Change 1 DeepSeek V4.1 Flash 1017 deepseek 227T >999% 2 DeepSeek V4.1 Flash deepseek 70.1T -44% 3 Hy4 flash tencent 69.3T new 4 GLM 5.3 Flash z-ai 56.7T +6% 5 GPT-6 Luna openai 36.8T +52% 6 Hy4 tencent 35.9T new 7 Claude Opus 5.5 anthropic 31.2T +83% 8 Step 5 Preview stepfun 25.9T +24% 9 Hy4 preview tencent 19T -45% 10 MiniMax M3.1 Flash minimax 17.7T >999% New and trending models this week, as text Text summary of the New & Trending tab of the leaderboard above. Models are ranked by the percentage change in tokens processed over the trailing seven days against the seven days before, among models with at least one million tokens in the current week. A model with no prior week is marked new. Models with the largest week-over-week change in tokens processed on OpenRouter Rank Model Author Tokens Change 1 Hy4 flash tencent 69.3T new 2 Qwen4 Max qwen 793B new 3 GPT-6.2 Sol openai 286B new 4 Ling 3.2 Flash (free) inclusionai 284B new 5 Gemini 4 Neon google 138B new 6 GLM 5.2 (batch) z-ai 4.03M >999% 7 Particle-1 (free) particle-ai 947B >999% 8 Inkling 2 Small thinkingmachines 690B >999% 9 Decider V1.3 (free) perplexity 216B >999% 10 Claude Sonnet 4.6 (batch) anthropic 8.07M >999% Top models by task Each task\u2019s leading models, ranked by share of spend on OpenRouter Share of spend Software 41.0% Data 18.8% Information 15.8% Writing 6.8% Assistance 6.7% Creative 6.1% Media 4.0% Retrieval 0.2% Implementation 15.9% of all spend 1 Claude Opus 5.5 by anthropic 23.7% +1.3 2 Kimi K3.1 Pro by moonshotai 8.6% +8.6 3 Claude Sonnet 5.5 by anthropic 6.4% +1.7 4 GPT-6.1-Sol by openai 5.8% +3.5 5 Deepseek V4.1 Flash by deepseek 4.8% +4.6 6 GPT-6-Astra by openai 4.5% -2.7 7 GLM 5.3 by z-ai 4.2% -1.3 8 Kimi K3 by moonshotai 3.6% -2.3 9 Gemini 4 Carbon by google 3.3% +3.3 10 Claude Fable 5.2 by anthropic 2.8% +2.8 Cost per session What one coding-agent session typically costs (paid usage), by session length Market share by model author, as text Text summary of the Market Share chart above. Share of text requests made on OpenRouter in the week beginning Nov 9, 2026, with the change in each author's requests against the week before it. DeepSeek leads at 31.8% of the week's requests. Authors the chart groups as others are listed last, so the rows match the series the chart plots. Model authors ranked by their share of text requests on OpenRouter in the most recent complete week Rank Author Share of requests Change in requests 1 DeepSeek 31.8% +3% 2 OpenAI 19.0% +1% 3 Google 15.1% +14% 4 Z.ai 7.0% -3% 5 Anthropic 6.3% +11% ",
       "title": "OpenRouter real-world model rankings changed",
       "url": "https://openrouter.ai/rankings#edgeai-618e893d9df740638477"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "0979040f4ea2e25de36f6ad5",
-      "discovered_at": "2026-11-20T11:34:00Z",
-      "kind": "independent-signal",
-      "lane": "deep",
-      "priority": 2,
-      "published": "2026-11-20T11:34:00Z",
-      "search_score": 38,
-      "source_name": "OpenRouter Rankings",
-      "summary": "Top Models Leaderboard Top models by task Cost per session Market Share Open / Closed Benchmarks Fastest models Languages Programming Domain Context Length Tool Calls Images Top Apps Top Models AI Model Rankings Live LLM rankings by real-world usage. Models are ranked by tokens processed through the OpenRouter API by millions of developers. View all text models Usage data through Nov 19, 2026 Top Models Weekly usage of models across OpenRouter Model rankings by tokens processed Rank Model Author tokens processed Change 1 Hy4 flash tencent 69.3T tokens new 2 DeepSeek V4.1 Flash 1017 deepseek 62.2T tokens +12% 3 DeepSeek V4.1 Flash deepseek 16T tokens +0% 4 Hy4 tencent 11.7T tokens -42% 5 GLM 5.3 Flash z-ai 10.7T tokens -11% 6 GPT-6 Luna openai 8.86T tokens +19% 7 Claude Opus 5.5 anthropic 7.53T tokens +11% 8 Step 5 Preview stepfun 5.75T tokens -15% 9 MiMo-V2.6-Flash xiaomi 4.01T tokens +11% 10 MiniMax M3.1 Flash minimax 3.92T tokens +9% 1 . Hy4 flash by tencent 69.3T tokens new 2 . DeepSeek V4.1 Flash 1017 by deepseek 62.2T tokens 12% 3 . DeepSeek V4.1 Flash by deepseek 16T tokens 0% 4 . Hy4 by tencent 11.7T tokens 42% 5 . GLM 5.3 Flash by z-ai 10.7T tokens 11% 6 . GPT-6 Luna by openai 8.86T tokens 19% 7 . Claude Opus 5.5 by anthropic 7.53T tokens 11% 8 . Step 5 Preview by stepfun 5.75T tokens 15% 9 . MiMo-V2.6-Flash by xiaomi 4.01T tokens 11% 10 . MiniMax M3.1 Flash by minimax 3.92T tokens 9% Show more Top models today, as text Text summary of the Today tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the most recent complete day, with the change measured against the day before it. Models ranked by tokens processed on OpenRouter over the most recent complete day Rank Model Author Tokens Change 1 Hy4 flash tencent 22.6T -5% 2 DeepSeek V4.1 Flash 1017 deepseek 9.58T -2% 3 DeepSeek V4.1 Flash deepseek 2.19T -12% 4 GPT-6 Luna openai 1.59T +7% 5 GLM 5.3 Flash z-ai 1.47T -24% 6 Hy4 tencent 1.44T +7% 7 Claude Opus 5.5 anthropic 1.08T -6% 8 MiniMax M3.1 Flash minimax 671B +20% 9 MiMo-V2.6-Flash xiaomi 604B -1% 10 Nemotron 3 Ultra (free) nvidia 542B +2% Top models this month, as text Text summary of the This Month tab of the leaderboard above. Models are ranked by tokens processed on OpenRouter over the trailing thirty days, with the change measured against the thirty days before them. Models ranked by tokens processed on OpenRouter over the trailing thirty days Rank Model Author Tokens Change 1 DeepSeek V4.1 Flash 1017 deepseek 227T >999% 2 DeepSeek V4.1 Flash deepseek 70.1T -44% 3 Hy4 flash tencent 69.3T new 4 GLM 5.3 Flash z-ai 56.7T +6% 5 GPT-6 Luna openai 36.8T +52% 6 Hy4 tencent 35.9T new 7 Claude Opus 5.5 anthropic 31.2T +83% 8 Step 5 Preview stepfun 25.9T +24% 9 Hy4 preview tencent 19T -45% 10 MiniMax M3.1 Flash minimax 17.7T >999% New and trending models this week, as text Text summary of the New & Trending tab of the leaderboard above. Models are ranked by the percentage change in tokens processed over the trailing seven days against the seven days before, among models with at least one million tokens in the current week. A model with no prior week is marked new. Models with the largest week-over-week change in tokens processed on OpenRouter Rank Model Author Tokens Change 1 Hy4 flash tencent 69.3T new 2 Qwen4 Max qwen 793B new 3 GPT-6.2 Sol openai 286B new 4 Ling 3.2 Flash (free) inclusionai 284B new 5 Gemini 4 Neon google 138B new 6 GLM 5.2 (batch) z-ai 4.03M >999% 7 Particle-1 (free) particle-ai 947B >999% 8 Inkling 2 Small thinkingmachines 690B >999% 9 Decider V1.3 (free) perplexity 216B >999% 10 Claude Sonnet 4.6 (batch) anthropic 8.07M >999% Top models by task Each task\u2019s leading models, ranked by share of spend on OpenRouter Share of spend Software 41.0% Data 18.8% Information 15.8% Writing 6.8% Assistance 6.7% Creative 6.1% Media 4.0% Retrieval 0.2% Implementation 15.9% of all spend 1 Claude Opus 5.5 by anthropic 23.7% +1.3 2 Kimi K3.1 Pro by moonshotai 8.6% +8.6 3 Claude Sonnet 5.5 by anthropic 6.4% +1.7 4 GPT-6.1-Sol by openai 5.8% +3.5 5 Deepseek V4.1 Flash by deepseek 4.8% +4.6 6 GPT-6-Astra by openai 4.5% -2.7 7 GLM 5.3 by z-ai 4.2% -1.3 8 Kimi K3 by moonshotai 3.6% -2.3 9 Gemini 4 Carbon by google 3.3% +3.3 10 Claude Fable 5.2 by anthropic 2.8% +2.8 Cost per session What one coding-agent session typically costs (paid usage), by session length Market share by model author, as text Text summary of the Market Share chart above. Share of text requests made on OpenRouter in the week beginning Nov 9, 2026, with the change in each author's requests against the week before it. DeepSeek leads at 31.8% of the week's requests. Authors the chart groups as others are listed last, so the rows match the series the chart plots. Model authors ranked by their share of text requests on OpenRouter in the most recent complete week Rank Author Share of requests Change in requests 1 DeepSeek 31.8% +3% 2 OpenAI 19.0% +1% 3 Google 15.1% +14% 4 Z.ai 7.0% -3% 5 Anthropic 6.3% +11% ",
-      "title": "OpenRouter real-world model rankings changed",
-      "url": "https://openrouter.ai/rankings#edgeai-45612fc689bdb495a0f1"
     },
     {
       "bootstrap": false,
@@ -1682,6 +1696,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "3b30c8abc8c2eb383ad96575",
+      "discovered_at": "2026-12-04T18:59:56Z",
+      "kind": "independent",
+      "lane": "deep",
+      "priority": 2,
+      "published": "2026-12-04T18:48:52+00:00",
+      "search_score": 10,
+      "source_name": "Simon Willison Everything",
+      "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "7143fd31301b01aa78a093d9",
       "discovered_at": "2026-11-25T14:13:48Z",
       "kind": "signal",
@@ -1735,20 +1763,6 @@
       "summary": "Release: datasette-charts 0.1a0 I've been thinking about this problem for over a year now, but on Sunday I finally fired up Claude Fable 5.2 to build an initial prototype. The prototype went so well that this is now a full plugin. You can try it out in Datasette Lite here . It looks like this: The new charts plugin works against any table or arbitrary SQL query in Datasette. It defines several different chart types (using vendored D3 , Observable Plot , and topojson-client ), each with a set of heuristics for identifying when they might be a good match for a specific set of rows. Those suggestion thumbnails at the top are actual visualizations driven by the data, and selecting one pulls up the full chart along with tools for modifying it. You can also manually construct a chart from scratch. As with other Datasette visualization plugins, the current state of your chart is persisted in a #fragment in the URL - so you can bookmark charts or share them with others. The most important feature is that the charts take all rows into account . Previous charting plugins like datasette-vega would only show charts for the current page of results, generally up to 100 rows. The new plugin compiles each chart to a SQL query that aggregates across the entire result set (potentially millions of rows) using GROUP BY, time bucketing, and window functions. Each query returns a result capped at 5,000 rows, suitable for display on the chart. The plugin uses sampling to help suggest charts for larger tables without evaluating the full result set. I'm really happy with this initial release of the plugin. It's still very much an alpha, but it's the closest I've got to the dream of Datasette helping visualize data with as little required direction from the user as possible. Tags: coding-agents , generative-ai , projects , ai , llms , datasette , visualization , claude-mythos-fable",
       "title": "datasette-charts 0.1a0",
       "url": "https://simonwillison.net/2026/Nov/23/datasette-charts/"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "f27b1f34ce20932cc3d093af",
-      "discovered_at": "2026-11-20T19:16:05Z",
-      "kind": "independent",
-      "lane": "deep",
-      "priority": 2,
-      "published": "2026-11-20T16:30:48+00:00",
-      "search_score": 9,
-      "source_name": "Simon Willison Everything",
-      "summary": "I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis. In fact, the method easily extends much further, resolving the so-called Generalized Riemann Hypothesis, and I expect, with more time, the Extended Riemann Hypothesis too. Claude and I have also formalized the arguments without assumptions. It is natural to feel that this is an end, in my case a loss of a principal guiding light, but what I saw during the course of progress so amazed me that I believe it is one dawn across science of something far greater. [...] Claude and I have had a great time together with such breadth in recent months, but this time Claude far outpaced me near the finish line. No, Claude flew, and danced, and sparkled near that finish line. \u2014 Levent Alp\u00f6ge , alpo.ge/remark.pdf Tags: anthropic , claude , generative-ai , mathematics , ai , llms , levent-alpoge",
-      "title": "Quoting Levent Alp\u00f6ge",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/"
     },
     {
       "bootstrap": false,
@@ -2043,6 +2057,34 @@
       "summary": "OpenAI Expands ChatGPT Ads Measurement Tools with New Partners and Early Results openai.com \u00b7 Show TLDR",
       "title": "OpenAI Expands ChatGPT Ads Measurement Tools with New Partners and Early Results openai.com \u00b7 Show TLDR",
       "url": "https://openai.com/ads/blog/more-ways-to-measure/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "05b5daf4ab65a8e19d6a7bae",
+      "discovered_at": "2026-12-04T18:59:56Z",
+      "kind": "signal",
+      "lane": "deep",
+      "priority": 2,
+      "published": "",
+      "search_score": 6,
+      "source_name": "FutureTools AI News",
+      "summary": "OpenAI Partners with California to Offer ChatGPT Enterprise to State & Local Agencies openai.com \u00b7 Show TLDR",
+      "title": "OpenAI Partners with California to Offer ChatGPT Enterprise to State & Local Agencies openai.com \u00b7 Show TLDR",
+      "url": "https://openai.com/index/expanding-ai-access-california-government/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "633e26bd2f883780f6e3b565",
+      "discovered_at": "2026-12-04T18:59:56Z",
+      "kind": "signal",
+      "lane": "deep",
+      "priority": 2,
+      "published": "",
+      "search_score": 6,
+      "source_name": "FutureTools AI News",
+      "summary": "FLUX 3.1 Image Launches as World's Fastest Frontier Image Model, Generates in 3 Seconds bfl.ai \u00b7 Show TLDR",
+      "title": "FLUX 3.1 Image Launches as World's Fastest Frontier Image Model, Generates in 3 Seconds bfl.ai \u00b7 Show TLDR",
+      "url": "https://bfl.ai/blog/flux-3-1?utm_source=futuretools.io&utm_medium=newspage"
     },
     {
       "bootstrap": false,
@@ -2491,6 +2533,20 @@
       "summary": "Panthalassa Launches Wave-Powered Floating AI Data Center After Raising $250M wsj.com Paywalled \u00b7 Show TLDR",
       "title": "Panthalassa Launches Wave-Powered Floating AI Data Center After Raising $250M wsj.com Paywalled \u00b7 Show TLDR",
       "url": "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "c4cba33b1ff2399ca063ef07",
+      "discovered_at": "2026-12-04T18:59:56Z",
+      "kind": "signal",
+      "lane": "deep",
+      "priority": 2,
+      "published": "",
+      "search_score": 2,
+      "source_name": "FutureTools AI News",
+      "summary": "DoorDash Suffers AI-Powered Cyberattack, Customer Data Exposed bleepingcomputer.com \u00b7 Show TLDR",
+      "title": "DoorDash Suffers AI-Powered Cyberattack, Customer Data Exposed bleepingcomputer.com \u00b7 Show TLDR",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/?utm_source=futuretools.io&utm_medium=newspage"
     },
     {
       "bootstrap": false,
@@ -2998,6 +3054,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "b4457c151b03f6ffbfe98549",
+      "discovered_at": "2026-12-04T18:59:56Z",
+      "kind": "signal",
+      "lane": "deep",
+      "priority": 3,
+      "published": "Dec 4, 2026",
+      "search_score": 6,
+      "source_name": "Futurepedia Newsletter Archive",
+      "summary": "Dec 4, 2026 \u2022 3 min read Claude Quietly Became an App Factory How Claude can build full apps from one prompt Saj at Futurepedia",
+      "title": "Dec 4, 2026 \u2022 3 min read Claude Quietly Became an App Factory How Claude can build full apps from one prompt Saj at Futurepedia",
+      "url": "https://newsletter.futurepedia.io/p/claude-quietly-became-an-app-factory-12-04-2026"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "508ab36182ae5ff2185cf864",
       "discovered_at": "2026-12-04T10:00:12Z",
       "kind": "signal",
@@ -3376,6 +3446,6 @@
     }
   ],
   "lane": "deep",
-  "updated_at": "2026-12-04T10:00:16Z",
+  "updated_at": "2026-12-04T18:59:59Z",
   "version": 2
 }

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-05T09:52:15Z",
+    "at": "2026-12-05T18:45:19Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
+    "prefiltered": 0,
     "queued": 4,
     "sources_ok": 15,
-    "too_old": 13,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 264,
+  "runs": 265,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -1586,6 +1586,11 @@
       "first_seen": "2026-10-06T14:08:51Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/fuseai"
+    },
+    "1c022d027fa29fce5cad8f49": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2"
     },
     "1c24f9fc140ff50050219b53": {
       "first_seen": "2026-10-20T15:17:17Z",
@@ -3844,6 +3849,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/asimov-1"
     },
+    "47bf87f0faa56b3cb8254f21": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/hannes-free-music-tools"
+    },
     "47c3437aa5d6b239339d11fd": {
       "first_seen": "2026-10-13T18:14:14Z",
       "status": "queued",
@@ -4280,6 +4290,11 @@
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/figschema"
+    },
+    "4f6deb292a685b70a5b488b9": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence"
     },
     "4f6ee6fb52ce253ad03c145a": {
       "first_seen": "2026-10-09T01:22:21Z",
@@ -7973,6 +7988,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/help-381"
     },
+    "926b79fb534e7ada2bbdd0d9": {
+      "first_seen": "2026-12-05T18:45:18Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2129276493469741192"
+    },
     "928902c9c9419d9d60345440": {
       "first_seen": "2026-11-20T19:16:04Z",
       "status": "queued",
@@ -8352,6 +8372,11 @@
       "first_seen": "2026-10-05T18:53:47Z",
       "status": "queued",
       "url": "https://support.google.com/gemini/answer/17004136?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "9971f8a8b2c4af090a39256c": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-d1650315d53fde4d8769"
     },
     "99758a9b58c5fbd86ceefbf6": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -12106,6 +12131,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/"
     },
+    "e13938e5c6b18d8c4daca96b": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/marsell"
+    },
     "e13c3fccf40401a6444aa71d": {
       "first_seen": "2026-10-04T12:47:33Z",
       "status": "too_old",
@@ -12530,6 +12560,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/byter"
+    },
+    "eabf53011189aa8c5560a6e1": {
+      "first_seen": "2026-12-05T18:45:15Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     "ead9a516b10b42d1ddd59209": {
       "first_seen": "2026-11-11T15:31:28Z",

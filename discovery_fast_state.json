@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-05T13:49:25Z",
+    "at": "2026-12-05T21:48:07Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
-    "sources_ok": 26,
+    "queued": 11,
+    "sources_ok": 30,
     "too_old": 0,
-    "warnings": 5
+    "warnings": 1
   },
-  "runs": 267,
+  "runs": 268,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -343,6 +343,11 @@
       "first_seen": "2026-11-09T05:25:55Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.08833"
+    },
+    "05bb72815191121f2ce23b1f": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015"
     },
     "05e49555d6885421fdc12949": {
       "first_seen": "2026-10-03T00:45:54Z",
@@ -965,6 +970,11 @@
       "first_seen": "2026-12-03T12:02:45Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950"
+    },
+    "0f8435f7de3facdfec60c435": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013"
     },
     "0fc21b6838fcff99f17bcb0e": {
       "first_seen": "2026-10-15T05:40:21Z",
@@ -1753,6 +1763,11 @@
       "first_seen": "2026-10-03T00:45:52Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.00101"
+    },
+    "1a6c2d763bdd237a6e3557c3": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016"
     },
     "1a73463bfcf0b80147314ea8": {
       "first_seen": "2026-10-28T07:28:01Z",
@@ -5299,6 +5314,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.103.2"
     },
+    "4f74d0be62886077cb1d8596": {
+      "first_seen": "2026-12-05T21:47:41Z",
+      "status": "queued",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
     "4f7b544e9672174b86ee366f": {
       "first_seen": "2026-11-18T12:14:24Z",
       "status": "queued",
@@ -6433,6 +6453,11 @@
       "first_seen": "2026-11-16T21:47:31Z",
       "status": "queued",
       "url": "https://openai.com/index/the-kings-trust-and-openai"
+    },
+    "60f573c66244424ae8c980f9": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13012"
     },
     "6109ff708803585f7b4061a4": {
       "first_seen": "2026-10-03T00:45:57Z",
@@ -7910,6 +7935,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11792"
     },
+    "774b6cc3080ebf6119d70392": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014"
+    },
     "7758c04a629331bf96383fb7": {
       "first_seen": "2026-11-25T02:01:40Z",
       "status": "queued",
@@ -8307,6 +8337,11 @@
       "first_seen": "2026-11-25T02:01:40Z",
       "status": "queued",
       "url": "https://openai.com/business/customer-stories/intentful-dots"
+    },
+    "7e2390420a50afb10d1d0699": {
+      "first_seen": "2026-12-05T21:47:59Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.2"
     },
     "7e52a6acfd99b02c3f1f907e": {
       "first_seen": "2026-11-03T17:54:39Z",
@@ -11744,6 +11779,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.21701"
     },
+    "b086dc543e76481b541cfd50": {
+      "first_seen": "2026-12-05T21:47:59Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26"
+    },
     "b0b07d38d260ae924303a7e5": {
       "first_seen": "2026-11-03T23:01:09Z",
       "status": "queued",
@@ -12580,6 +12620,11 @@
       "first_seen": "2026-10-21T05:49:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26915"
+    },
+    "bd4eb2bab6d38593c3fb8bd5": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019"
     },
     "bd91a5e650d44fc89e48083b": {
       "first_seen": "2026-11-11T22:15:42Z",
@@ -14190,6 +14235,11 @@
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.26730"
+    },
+    "d60f509ad1e9ac0f13f09f62": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018"
     },
     "d62252dbf15a462f8b15f141": {
       "first_seen": "2026-10-21T05:49:01Z",
@@ -16718,6 +16768,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/crisis-resilience-white-paper/"
+    },
+    "fb9be9c5a2d892fae72628f3": {
+      "first_seen": "2026-12-05T21:47:47Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017"
     },
     "fbaa86a829ad59fd10c58d01": {
       "first_seen": "2026-11-04T23:45:55Z",

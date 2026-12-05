@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-04T18:59:59Z",
+    "at": "2026-12-05T01:45:26Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 7,
+    "queued": 5,
     "sources_ok": 15,
-    "too_old": 4,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 262,
+  "runs": 263,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -5102,6 +5102,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2124945850531037556"
     },
+    "5ea40dd0f5261f0fcd17693a": {
+      "first_seen": "2026-12-05T01:45:22Z",
+      "status": "queued",
+      "url": "https://youtu.be/vWbrjkqwXkQ?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "5ebf20110b0a7c4331c376bf": {
       "first_seen": "2026-10-04T17:06:51Z",
       "status": "too_old",
@@ -5675,6 +5680,11 @@
       "first_seen": "2026-11-17T00:23:44Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/docsy-4"
+    },
+    "6845e22b4615bfbba695c74c": {
+      "first_seen": "2026-12-05T01:45:22Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-77b2d6a0ba27f1565d20"
     },
     "6857efec209352a5d0398934": {
       "first_seen": "2026-11-12T03:15:57Z",
@@ -10038,6 +10048,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/codemany"
     },
+    "bd25c335c971292adb183388": {
+      "first_seen": "2026-12-05T01:45:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
     "bd2b3c6a95f6304023ad4797": {
       "first_seen": "2026-10-09T07:47:51Z",
       "search_score": 1,
@@ -10650,6 +10665,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tao-browser"
     },
+    "c8d75cadba3c359c96e5e8e4": {
+      "first_seen": "2026-12-05T01:45:23Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-be0680348ed82f774e16"
+    },
     "c8e0ffff3a63e885e8eb93c0": {
       "first_seen": "2026-10-13T10:55:50Z",
       "status": "queued",
@@ -10685,6 +10705,11 @@
       "first_seen": "2026-10-21T20:18:30Z",
       "status": "queued",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "c973dd454d97bfb1bc20316e": {
+      "first_seen": "2026-12-05T01:45:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/"
     },
     "c9b562c9a150b49228fdf082": {
       "first_seen": "2026-12-01T22:39:05Z",

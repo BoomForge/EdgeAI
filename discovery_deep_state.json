@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-05T01:45:26Z",
+    "at": "2026-12-05T09:52:15Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 5,
+    "prefiltered": 4,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 13,
     "warnings": 0
   },
-  "runs": 263,
+  "runs": 264,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -374,6 +374,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/n8n-chat-ui-2"
     },
+    "06989ddf62ba3c3f5ed5b7dd": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/catchy"
+    },
     "06cef07de21f81874be1b593": {
       "first_seen": "2026-10-29T13:31:50Z",
       "search_score": 0,
@@ -597,6 +602,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4dd63975216f1fcc96db"
     },
+    "0ac1be6cb54e4b1e89068e39": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/wisprflow"
+    },
     "0acce46b9cbed8f4ebee3fd3": {
       "first_seen": "2026-11-19T13:44:48Z",
       "status": "queued",
@@ -799,6 +809,11 @@
       "first_seen": "2026-10-24T11:25:53Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/1password"
+    },
+    "0f09988b2300f7d75a9fd9de": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-4a24fa6dea7e1b93682d"
     },
     "0f64db6dcf2906f85b240939": {
       "first_seen": "2026-11-17T08:20:02Z",
@@ -1015,6 +1030,12 @@
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/compassos-dev"
+    },
+    "126c6d915d3bb71a9dbff65a": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac"
     },
     "127639cc62d76a80ea31db16": {
       "first_seen": "2026-10-08T01:53:41Z",
@@ -2704,6 +2725,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/band"
     },
+    "31dcbe155587407375134325": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/rootkey-mcp"
+    },
     "31fdbce1315f45ac65a6f573": {
       "first_seen": "2026-11-04T17:58:20Z",
       "status": "too_old",
@@ -2925,6 +2951,11 @@
       "first_seen": "2026-10-21T16:08:20Z",
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Oct/16/sqlite-sparql-rust/"
+    },
+    "36291597a81b84baab8bacb4": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/little-guard"
     },
     "36300441d954306806343b79": {
       "first_seen": "2026-10-06T19:44:10Z",
@@ -3541,6 +3572,11 @@
       "first_seen": "2026-11-19T13:44:48Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/manufact"
+    },
+    "418b243ec26bca61bfd974a0": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/automono"
     },
     "41aaed3a7ec03d9596bf1d41": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -5696,6 +5732,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/keypause"
     },
+    "68d1765245a6325122c82ded": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/toat"
+    },
     "68d23b417efc93d186b8ce73": {
       "first_seen": "2026-10-27T12:46:49Z",
       "status": "too_old",
@@ -6881,6 +6922,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/agentdock"
     },
+    "7e3c3c8ffa1d5c4eff23aa9a": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/posy-3"
+    },
     "7e525aa8a6e4a82405dbb613": {
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "queued",
@@ -7645,6 +7691,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/ember-117"
     },
+    "8bd13ffc946904b6b3b4b460": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/cybedefend"
+    },
     "8bd6402ad2c7415fafdc2d71": {
       "first_seen": "2026-11-25T14:13:49Z",
       "search_score": 0,
@@ -8153,6 +8204,12 @@
       "first_seen": "2026-11-19T21:52:25Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/codedesign"
+    },
+    "96b7b299538ec8c8e1a4ee7a": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/naksa"
     },
     "96bb3227b67292ecb14ab376": {
       "first_seen": "2026-11-06T20:59:29Z",
@@ -8775,6 +8832,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/10/python-actions/"
     },
+    "a2ddf8c4554e896acb7df6d3": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/excalideo"
+    },
     "a2ecccd9deebef44fe0dd188": {
       "first_seen": "2026-11-13T21:40:48Z",
       "status": "queued",
@@ -8837,6 +8899,11 @@
       "first_seen": "2026-12-03T19:29:15Z",
       "status": "queued",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "a3f9a00ccdccfb7d7f5a1580": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/"
     },
     "a41c6b1e5e903c631014638b": {
       "first_seen": "2026-10-29T19:17:18Z",
@@ -9303,6 +9370,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/mrraudit"
     },
+    "ad5871a4062185859b31a30f": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/dockdoor-pro"
+    },
     "ad7f2844a27aaa25c9715889": {
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
@@ -9527,6 +9599,11 @@
       "first_seen": "2026-10-03T18:47:09Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/2/rex-s-dino-store/"
+    },
+    "b23afcd8e8d167cb4ad21551": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/clipjack"
     },
     "b270f6f5f99b181019d846e1": {
       "first_seen": "2026-10-03T11:34:52Z",
@@ -11140,6 +11217,11 @@
       "first_seen": "2026-10-24T14:47:04Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/24/battledrones/"
+    },
+    "d1b20bc95abe40ca0c3da2f7": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/personae-4"
     },
     "d1b2e82c44f78c762d36999b": {
       "first_seen": "2026-10-27T18:23:50Z",
@@ -13010,6 +13092,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/nexus-42"
     },
+    "f4478e3a350b00686753be52": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/still-boom"
+    },
     "f44c1bcf7172fdcf2fb5d71f": {
       "first_seen": "2026-11-21T16:18:25Z",
       "status": "too_old",
@@ -13219,6 +13306,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/signwith"
     },
+    "f851e122e597b8caf33ae158": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/asox"
+    },
     "f862b9446c456ef6531bec4b": {
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "queued",
@@ -13239,6 +13332,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://newsletter.futurepedia.io/p/googles-nano-banana-2-1-can-put-you-anywhere-10-10-2026"
+    },
+    "f8e6bb07f75c59dfe147c56a": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/shotcount"
     },
     "f8fbac86abfa7d1a8fba6e78": {
       "first_seen": "2026-11-06T20:59:28Z",
@@ -13328,6 +13426,12 @@
       "first_seen": "2026-11-04T09:57:44Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2117848456404545779"
+    },
+    "f9b5ba2b552675bf22326b03": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/quantum-guard-for-mac"
     },
     "f9dade833f70dc2a057836f0": {
       "first_seen": "2026-11-16T16:16:38Z",
@@ -13497,6 +13601,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tracex"
+    },
+    "fd6594ef587bcd1967021523": {
+      "first_seen": "2026-12-05T09:52:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/backup-atlas"
     },
     "fd6b618ee45835a24aa8cab6": {
       "first_seen": "2026-11-20T19:16:04Z",

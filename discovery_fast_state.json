@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-05T04:43:39Z",
+    "at": "2026-12-05T13:49:25Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 10,
-    "sources_ok": 29,
+    "queued": 8,
+    "sources_ok": 26,
     "too_old": 0,
-    "warnings": 2
+    "warnings": 5
   },
-  "runs": 266,
+  "runs": 267,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2334,6 +2334,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12893"
     },
+    "228d88d8406680ebd0904ff1": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007"
+    },
     "229eade2de90165cbfe18dcf": {
       "first_seen": "2026-11-24T06:09:18Z",
       "status": "queued",
@@ -4564,6 +4569,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12752"
     },
+    "4404525441feb6200a757397": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13010"
+    },
     "440cf8eaec9bd58c6c202bc8": {
       "first_seen": "2026-10-22T07:18:23Z",
       "status": "queued",
@@ -6414,6 +6424,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05403"
     },
+    "60d657e2560fae4df1bf171b": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13008"
+    },
     "60f3c7381bc61eae5e3d002a": {
       "first_seen": "2026-11-16T21:47:31Z",
       "status": "queued",
@@ -6645,6 +6660,11 @@
       "first_seen": "2026-10-22T17:55:59Z",
       "status": "queued",
       "url": "https://openai.com/index/forward-deployed-engineering-means"
+    },
+    "6404fee88f90b991bc0b4004": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13011"
     },
     "64071f0b701f8c945eeec09e": {
       "first_seen": "2026-10-23T04:34:34Z",
@@ -6882,6 +6902,11 @@
       "first_seen": "2026-11-18T20:41:26Z",
       "status": "queued",
       "url": "https://openai.com/index/inside-the-codex-sandbox"
+    },
+    "67bfe13d5401dbfe3c00b64a": {
+      "first_seen": "2026-12-05T13:49:12Z",
+      "status": "queued",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.2.0"
     },
     "67c44c74430c7c20f6d96ea8": {
       "first_seen": "2026-10-26T21:51:38Z",
@@ -7819,6 +7844,11 @@
       "first_seen": "2026-11-05T05:50:18Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.107.0-rc.3"
+    },
+    "766becc589d0b8aad2b3604e": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13009"
     },
     "767233308c507a4fed5c198e": {
       "first_seen": "2026-11-20T08:40:14Z",
@@ -10808,6 +10838,11 @@
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.8"
     },
+    "a30d3b60c7c6953002a1d2b3": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005"
+    },
     "a32bda4e73647296c0c25339": {
       "first_seen": "2026-11-25T20:31:19Z",
       "status": "queued",
@@ -12036,6 +12071,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05528"
+    },
+    "b57e64628791ddea39c53cdf": {
+      "first_seen": "2026-12-05T13:49:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13006"
     },
     "b59a2425fbb34d325e52d4da": {
       "first_seen": "2026-12-01T11:36:02Z",

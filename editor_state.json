@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-05T13:51:11Z",
-    "eligible": 100,
-    "evaluated": 2,
+    "at": "2026-12-05T21:36:06Z",
+    "eligible": 89,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 1,
     "publish_actions": 2,
@@ -3233,6 +3233,14 @@
       },
       "url": "https://runway.com/research/introducing-praxis-1"
     },
+    "384df07162f50b0358afb512": {
+      "at": "2026-12-05T21:36:02Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "kimi-for-office-release",
+      "url": "https://www.kimi.com/en/products/kimi-for-office"
+    },
     "385719ee315c507688d901a3": {
       "at": "2026-11-20T10:19:23Z",
       "status": "expired",
@@ -4355,6 +4363,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11507"
     },
+    "4c29f4ec851ad5433c989e97": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "4c30b4b05fcb88bec2dc3e39": {
       "at": "2026-10-10T18:31:36Z",
       "status": "expired",
@@ -5337,6 +5350,11 @@
       "at": "2026-12-05T13:50:59Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/1/datasette-2/"
+    },
+    "5d883063e26f4c45383dbfe3": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/waku-one"
     },
     "5dc63d5a19f9e94278ee3891": {
       "at": "2026-12-05T13:50:59Z",
@@ -6887,6 +6905,20 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/devally"
     },
+    "797f46c0549979bcee108675": {
+      "at": "2026-12-05T21:36:06Z",
+      "bootstrap": false,
+      "score": 95,
+      "status": "published",
+      "story_key": "black-forest-labs-flux-3-1-image",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Black Forest Labs Blog"
+      },
+      "url": "https://bfl.ai/blog/flux-3-1"
+    },
     "798bc96a95b5a75b8ca392d9": {
       "at": "2026-12-03T11:56:24Z",
       "status": "expired",
@@ -7557,6 +7589,11 @@
       "at": "2026-11-18T23:10:06Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12425"
+    },
+    "857f7306b220f7ec160e5b96": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-4b6111d80a0f660e0a48"
     },
     "85aa24163c1d7e9a59e61b68": {
       "at": "2026-10-09T21:38:57Z",
@@ -8567,6 +8604,11 @@
       "status": "expired",
       "url": "https://openai.com/index/introducing-businesses-chatgpt"
     },
+    "991b85e93e5e07248f18487e": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "9935ba29a9a1947ed2e1da09": {
       "at": "2026-10-08T23:51:05Z",
       "status": "expired",
@@ -8594,6 +8636,11 @@
       "status": "ignored",
       "story_key": "openai-frontier-ai-risk-management-overview",
       "url": "https://openai.com/index/managing-frontier-ai-risk"
+    },
+    "99ddf0caa85e6ccc69689dd4": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "99e74f87b61c8898bb22f086": {
       "at": "2026-11-27T14:09:59Z",
@@ -8645,6 +8692,20 @@
         "source": "FutureTools AI News"
       },
       "url": "https://www.testingcatalog.com/openai-possibly-testing-gpt-image-3/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "9a26aa572ecadb67189577de": {
+      "at": "2026-12-05T21:36:00Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-ba5da31894d649b1a5ee"
     },
     "9a5bcb800c8150e5256bb970": {
       "at": "2026-10-21T00:10:39Z",
@@ -9975,6 +10036,11 @@
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc3"
     },
+    "b01ec54d6c0ca1056604acea": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "b021b1fd455a0df8f939e1c9": {
       "at": "2026-11-14T16:40:33Z",
       "status": "expired",
@@ -10562,6 +10628,11 @@
       "status": "expired",
       "url": "https://techcrunch.com/2026/10/29/granola-crunches-up-a-dictation-feature-to-compete-with-wispr/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "bd39e85492f319ef10266126": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes"
+    },
     "bd44c26270a40ce1808d339f": {
       "at": "2026-10-30T01:15:50Z",
       "status": "expired",
@@ -10757,6 +10828,11 @@
       "at": "2026-11-23T11:21:00Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/mailpipe-2"
+    },
+    "c02bfb2aa63f778d6c6a940c": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "c06c3bb88911c2b1b93c4061": {
       "at": "2026-10-16T18:55:37Z",
@@ -11291,6 +11367,11 @@
       "status": "expired",
       "url": "https://www.ft.com/content/a55a2a22-4479-4f93-a445-6147a5c6d790?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "cb268dfcb2ffdabc133d69ee": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
     "cb56f9518777e996fe472c35": {
       "at": "2026-11-22T01:29:09Z",
       "status": "expired",
@@ -11364,6 +11445,11 @@
       "status": "ignored",
       "story_key": "llamacpp-b11642-prompt-cache-optimization",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11642"
+    },
+    "cc5f25cf3bf3fbac9cb62cfd": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://www.anthropic.com/research/finding-logic-bugs?utm_source=futuretools.io&utm_medium=newspage"
     },
     "cd171daba2bfd557d394614b": {
       "at": "2026-10-27T06:13:54Z",
@@ -12225,6 +12311,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12250"
     },
+    "daf531b818e2fd4066384406": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "db07c637b176ba55485b3298": {
       "at": "2026-11-27T14:09:59Z",
       "status": "expired",
@@ -12537,6 +12628,11 @@
       "status": "ignored",
       "story_key": "cline-sdk-v0-0-91-release",
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.91"
+    },
+    "e08fbd48b04ee7ac0404a837": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/"
     },
     "e093df58a552087f62efbd98": {
       "at": "2026-10-28T01:33:45Z",
@@ -13399,6 +13495,11 @@
       "at": "2026-11-29T18:48:56Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/periscope-4"
+    },
+    "ef283da784cadc0e6aabd722": {
+      "at": "2026-12-05T21:35:56Z",
+      "status": "expired",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock?utm_source=futuretools.io&utm_medium=newspage"
     },
     "ef3b85f79100b92e24e403cc": {
       "at": "2026-10-30T23:17:50Z",
@@ -14831,15 +14932,16 @@
     "artificial-analysis-changelog-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-dec-2026.jpg",
-      "last_updated": "2026-12-05T13:51:11Z",
+      "last_updated": "2026-12-05T21:36:00Z",
       "post_id": "1373515158928648219",
       "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-adds-evaluations.html",
-      "score": 82,
+      "score": 92,
       "source_image_source": "Artificial Analysis Changelog",
       "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
       "source_urls": [
         "https://artificialanalysis.ai/changelog#edgeai-77b2d6a0ba27f1565d20",
-        "https://artificialanalysis.ai/changelog#edgeai-da82a9348380bac3bd24"
+        "https://artificialanalysis.ai/changelog#edgeai-da82a9348380bac3bd24",
+        "https://artificialanalysis.ai/changelog#edgeai-ba5da31894d649b1a5ee"
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Updates Benchmark Changelog with MiniMax-M4, GLM-5.4, and Qwen4 35B",
@@ -15751,6 +15853,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 95,
+        "source": "Black Forest Labs Blog"
+      }
+    },
+    "black-forest-labs-flux-3-1-image": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/black-forest-labs-flux-3-1-image.jpg",
+      "last_updated": "2026-12-05T21:36:06Z",
+      "post_id": "4934065967748560622",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/black-forest-labs-launches-flux-31_029712796.html",
+      "score": 95,
+      "source_image_source": "Black Forest Labs Blog",
+      "source_image_url": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+      "source_urls": [
+        "https://bfl.ai/blog/flux-3-1"
+      ],
+      "status": "CONFIRMED",
+      "title": "Black Forest Labs Launches FLUX 3.1 Image with Real-Time Speed and Advanced Editing",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
         "source": "Black Forest Labs Blog"
       }
     },

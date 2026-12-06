@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-06T17:23:31Z",
+    "at": "2026-12-06T23:32:48Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 2,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 268,
+  "runs": 269,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -2744,6 +2744,11 @@
       "first_seen": "2026-11-25T03:48:51Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-f738212547a5b138c394"
+    },
+    "3159b97282b2cc36732f66d8": {
+      "first_seen": "2026-12-06T23:32:44Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
     },
     "315ca018630361ad01a8cc39": {
       "first_seen": "2026-10-06T14:08:51Z",
@@ -12616,6 +12621,11 @@
       "first_seen": "2026-10-16T23:59:21Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/16/code-review/"
+    },
+    "e8aee694269d07568b8ce608": {
+      "first_seen": "2026-12-06T23:32:45Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-273ade26e8c59fcb7305"
     },
     "e8b684b0e8627fc77c3989d3": {
       "first_seen": "2026-10-20T15:17:17Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-05T18:45:19Z",
+    "at": "2026-12-06T00:38:24Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 4,
+    "queued": 3,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 265,
+  "runs": 266,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -1693,6 +1693,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2107268339232116804"
     },
+    "1e375d9e31ec31aa91e7976d": {
+      "first_seen": "2026-12-06T00:38:19Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ccdeck"
+    },
     "1e3d0642ff6feb54de4062cf": {
       "first_seen": "2026-11-14T08:55:05Z",
       "status": "too_old",
@@ -2231,6 +2236,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/country-filter-for-x-2"
+    },
+    "28dabc43588392fb680bfd7b": {
+      "first_seen": "2026-12-06T00:38:19Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/"
     },
     "28dc3a5873d788c5b9ec4649": {
       "first_seen": "2026-10-07T09:23:03Z",
@@ -3763,6 +3773,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/glen"
     },
+    "457c231f24523e069138d131": {
+      "first_seen": "2026-12-06T00:38:19Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
     "459f7fe9529784462447ea3c": {
       "first_seen": "2026-10-21T23:32:29Z",
       "status": "queued",
@@ -4112,6 +4127,11 @@
       "first_seen": "2026-11-13T15:37:08Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/gemini-6"
+    },
+    "4bfce99d5e786a7ec15c89fc": {
+      "first_seen": "2026-12-06T00:38:20Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-064b314865ac44c9891a"
     },
     "4c29f4ec851ad5433c989e97": {
       "first_seen": "2026-12-02T17:53:04Z",

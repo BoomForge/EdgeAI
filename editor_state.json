@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-06T02:48:44Z",
-    "eligible": 93,
-    "evaluated": 5,
+    "at": "2026-12-06T19:14:54Z",
+    "eligible": 81,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 1,
-    "publish_actions": 1,
+    "publish_actions": 2,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -586,6 +586,11 @@
       "at": "2026-11-04T17:35:42Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/agent-inbox"
+    },
+    "08ff663e5eb1eccac506ed2e": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12939"
     },
     "091c2debdffc2146f173dc63": {
       "at": "2026-11-06T14:38:58Z",
@@ -1643,6 +1648,11 @@
       "story_key": "elevenlabs-blog-listing",
       "url": "https://elevenlabs.io/blog/category/impact"
     },
+    "1b6252b672c497e61728e22d": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/aera-browser"
+    },
     "1b63d23cad108f2c4c6ed0ed": {
       "at": "2026-10-06T16:08:03Z",
       "status": "expired",
@@ -2530,6 +2540,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11405"
     },
+    "2d1bc9d6e9c8614ec3872bbe": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12942"
+    },
     "2d1d326185a62641bed05bf7": {
       "at": "2026-11-07T13:25:06Z",
       "bootstrap": false,
@@ -3074,6 +3089,11 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/introducing-gpt-6-1-terra"
+    },
+    "36291597a81b84baab8bacb4": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/little-guard"
     },
     "36300441d954306806343b79": {
       "at": "2026-10-09T21:38:57Z",
@@ -3905,10 +3925,29 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11491"
     },
+    "422c034b5b2a87558e13ea20": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12963"
+    },
     "4257f838c0d22be21be39c1c": {
       "at": "2026-10-24T01:10:11Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/20/emudhra-certificates/"
+    },
+    "4273ee4b42f5aaa082c3f31a": {
+      "at": "2026-12-06T19:14:54Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb"
     },
     "4276d0de32c6d3e20a4ab7da": {
       "at": "2026-11-06T00:09:40Z",
@@ -4760,6 +4799,11 @@
       "status": "ignored",
       "story_key": "openai-customer-story-sumitomo-life-chatgpt-enterprise",
       "url": "https://openai.com/business/customer-stories/sumitomo-life"
+    },
+    "53e408f49b9107d5a20073f5": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12945"
     },
     "53eff4b4e1cfd4521d9907e4": {
       "at": "2026-11-08T00:55:58Z",
@@ -5637,6 +5681,11 @@
       "status": "ignored",
       "story_key": "mistral-large-4-simon-willison-comment",
       "url": "https://simonwillison.net/2026/Oct/6/hn-49982139/"
+    },
+    "6244588b32d4dc9c3d5d3649": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/"
     },
     "62664a385d3d9da7001ccd59": {
       "at": "2026-10-25T21:59:03Z",
@@ -7901,6 +7950,11 @@
       "status": "expired",
       "url": "https://openai.com/business/customer-stories/ifood"
     },
+    "89c1551cab4503fd9ce4ed98": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966"
+    },
     "89c32091399dabfa1a90ef3e": {
       "at": "2026-10-13T11:42:22Z",
       "status": "expired",
@@ -8054,6 +8108,11 @@
       "at": "2026-10-05T07:01:46Z",
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00018"
+    },
+    "8cff6b940c8eabfacae5382b": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12946"
     },
     "8d06d0c0faa09480bd962985": {
       "at": "2026-11-22T22:09:24Z",
@@ -8256,6 +8315,14 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool"
     },
+    "904b342514d3f2b3dcf83993": {
+      "at": "2026-12-06T19:14:45Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored_update",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-209aeb651ee480a702c7"
+    },
     "9078aa1bd544b4445eb62e23": {
       "at": "2026-10-29T16:28:17Z",
       "bootstrap": false,
@@ -8441,6 +8508,11 @@
       "at": "2026-11-26T03:13:16Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12637"
+    },
+    "945434b71ed25cba06492454": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://openai.com/index/how-we-measure-alignment"
     },
     "945f879ef3a469b4aebe760c": {
       "at": "2026-11-03T08:40:34Z",
@@ -8651,6 +8723,11 @@
       "at": "2026-12-05T21:35:56Z",
       "status": "expired",
       "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "992686e9c7cda3b9c9471ad5": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/"
     },
     "9935ba29a9a1947ed2e1da09": {
       "at": "2026-10-08T23:51:05Z",
@@ -8899,6 +8976,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.9.0"
     },
+    "9de0df4ad05d596726cd696a": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/chrupio"
+    },
     "9df3690531ba025df30aee96": {
       "at": "2026-11-06T14:39:04Z",
       "bootstrap": false,
@@ -8965,6 +9047,11 @@
       "at": "2026-11-30T22:56:41Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/opencrawl"
+    },
+    "9e879be3468a194080b80683": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/ripply-notes"
     },
     "9e898dc1426186d95d9811d0": {
       "at": "2026-10-12T17:49:30Z",
@@ -9262,6 +9349,11 @@
       "at": "2026-10-09T21:38:57Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11455"
+    },
+    "a208b23a134fb14aeaede2c8": {
+      "at": "2026-12-06T19:14:41Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12948"
     },
     "a2324ea2b6d0b1eac9795e0f": {
       "at": "2026-11-14T03:08:34Z",
@@ -10293,6 +10385,20 @@
       "at": "2026-11-21T00:19:41Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/"
+    },
+    "b45eb51c99f21adae13ba885": {
+      "at": "2026-12-06T19:14:48Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-641c413686e30d9463d5"
     },
     "b4cd854bf93930bedc30bd35": {
       "at": "2026-11-13T02:48:14Z",
@@ -20988,6 +21094,28 @@
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 96,
         "source": "OpenAI News"
+      }
+    },
+    "openrouter-rankings-dec-2026": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
+      "last_updated": "2026-12-06T19:14:54Z",
+      "post_id": "6171654404107103312",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
+      "score": 82,
+      "source_image_source": "OpenRouter Rankings",
+      "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
+      "source_urls": [
+        "https://openrouter.ai/rankings#edgeai-641c413686e30d9463d5",
+        "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenRouter Usage Data Confirms Continued DeepSeek Dominance and Agent Growth",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
       }
     },
     "openrouter-rankings-nov-2026": {

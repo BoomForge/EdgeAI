@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-06T00:38:24Z",
+    "at": "2026-12-06T08:17:57Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
+    "prefiltered": 3,
     "queued": 3,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 13,
     "warnings": 0
   },
-  "runs": 266,
+  "runs": 267,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -785,6 +785,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/postquel"
     },
+    "0e5a5afa77c84e32d17e31c7": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/directconnect"
+    },
     "0e8219bd64331ee357c25f45": {
       "first_seen": "2026-10-06T23:21:30Z",
       "status": "queued",
@@ -989,10 +994,20 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/mai-image-2-3"
     },
+    "1201cff6968a7c688a1cf404": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/spelly-ai"
+    },
     "12069dbe170b04bd498373b6": {
       "first_seen": "2026-10-15T14:58:06Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2110722045411549645"
+    },
+    "123bfc23b838ae803e55eb6f": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tixsight"
     },
     "123ef502092bbf8eec4e28a4": {
       "first_seen": "2026-11-21T08:14:21Z",
@@ -1301,6 +1316,12 @@
       "first_seen": "2026-10-26T21:56:06Z",
       "status": "queued",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "17302872ec4732829d7acf53": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/spyfolio"
     },
     "17349a0e8ca5306833ca2e56": {
       "first_seen": "2026-11-23T12:22:03Z",
@@ -3645,6 +3666,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tacie"
     },
+    "4273ee4b42f5aaa082c3f31a": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb"
+    },
     "4276d0de32c6d3e20a4ab7da": {
       "first_seen": "2026-11-03T17:17:15Z",
       "status": "queued",
@@ -5975,6 +6001,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/inbox-hero-2"
     },
+    "6cc312d282b9592f2ee8d2ef": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/2026-year-in-code"
+    },
     "6d260bee3dcaf035dcd328cb": {
       "first_seen": "2026-11-10T12:32:54Z",
       "search_score": 1,
@@ -6425,6 +6456,11 @@
       "status": "queued",
       "url": "https://microsoft.ai/news/mai-transcribe-2-5/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "74aea253964a6e9932434df4": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/dl-new"
+    },
     "74b96067421614bb6e730a78": {
       "first_seen": "2026-10-17T08:44:04Z",
       "search_score": 0,
@@ -6775,6 +6811,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/zro"
     },
+    "7a92c5d2156954544f5687ef": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap"
+    },
     "7a99c50815c06efddb413695": {
       "first_seen": "2026-10-20T15:17:17Z",
       "search_score": 0,
@@ -6930,6 +6971,11 @@
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far/"
+    },
+    "7dc288b98a7c46ef8fd6fca3": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/the-kluc"
     },
     "7dc9a6fe6a6c9d18d63bdde6": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -7098,6 +7144,11 @@
       "first_seen": "2026-11-27T00:04:22Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/ottante"
+    },
+    "800ac86e91bc6cd2e3f90e41": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/nibbu"
     },
     "8021ac8155b7aa37da2475b8": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -7867,6 +7918,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/manifold-mcp"
     },
+    "8f77782f2fdc94c45cc5e3bc": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/mirasim"
+    },
     "8f9155c7b158e21b72e741f3": {
       "first_seen": "2026-10-20T10:21:00Z",
       "search_score": 0,
@@ -7912,6 +7968,11 @@
       "first_seen": "2026-10-29T13:31:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool"
+    },
+    "904b342514d3f2b3dcf83993": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-209aeb651ee480a702c7"
     },
     "904fbc270e74153600e64983": {
       "first_seen": "2026-11-28T09:29:29Z",
@@ -8101,6 +8162,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/pinecall"
     },
+    "93cce889c2ce160625ef1c02": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/heydock"
+    },
     "94079a847d2966732870b59a": {
       "first_seen": "2026-11-11T00:37:31Z",
       "status": "queued",
@@ -8131,6 +8197,12 @@
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/linkly-ai-clipper"
+    },
+    "94ee922c0587c8c285cd0812": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/hidetherest"
     },
     "94faac851ec30f0548ab99a4": {
       "first_seen": "2026-10-15T00:08:36Z",
@@ -8471,6 +8543,12 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/foundrradio"
+    },
+    "9b08b32c62ecc872fc136ca7": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/taonest"
     },
     "9b36e4b0fdda5ea1fc30aef3": {
       "first_seen": "2026-10-20T00:43:54Z",
@@ -9517,6 +9595,11 @@
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/devpit"
+    },
+    "af89b4945ccc11b0f0037c57": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/pandaprobe"
     },
     "af8a6e156fc266c29e4f7864": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -10775,6 +10858,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/hub-20"
     },
+    "c8840849697596a5a186dd8e": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/musicrank"
+    },
     "c895869766e3fa71eebc14d1": {
       "first_seen": "2026-10-31T12:57:54Z",
       "search_score": 0,
@@ -11122,6 +11210,11 @@
       "first_seen": "2026-11-21T00:54:29Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/"
+    },
+    "cf543e35f22e6445a1eefdae": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/human-required"
     },
     "cf5829efbae7aba1ede11e57": {
       "first_seen": "2026-10-17T08:44:04Z",
@@ -12544,6 +12637,11 @@
       "first_seen": "2026-11-15T06:23:49Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/"
+    },
+    "e95a9480e49a427b228cc085": {
+      "first_seen": "2026-12-06T08:17:53Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/sixwings"
     },
     "e9a128e279ff480986fb87f4": {
       "first_seen": "2026-10-08T16:25:56Z",

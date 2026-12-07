@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-06T20:43:39Z",
+    "at": "2026-12-07T02:21:04Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
-    "sources_ok": 27,
+    "queued": 6,
+    "sources_ok": 28,
     "too_old": 0,
-    "warnings": 4
+    "warnings": 3
   },
-  "runs": 271,
+  "runs": 272,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3714,6 +3714,11 @@
       "status": "queued",
       "url": "https://openai.com/index/cogent-security"
     },
+    "37fce2860926818c268ea9bc": {
+      "first_seen": "2026-12-07T02:20:59Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2"
+    },
     "380e9af4b6de23985b066913": {
       "first_seen": "2026-10-29T11:23:28Z",
       "status": "queued",
@@ -5247,6 +5252,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844"
     },
+    "4dcd4f792f96d82e200758ae": {
+      "first_seen": "2026-12-07T02:20:44Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036"
+    },
     "4ddb39c4e5cd32844435d464": {
       "first_seen": "2026-11-14T01:45:51Z",
       "status": "queued",
@@ -6158,6 +6168,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.103.6"
     },
+    "5c236233b6a1d0b3107c556c": {
+      "first_seen": "2026-12-07T02:20:44Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037"
+    },
     "5c2906c99bce192f35f89c35": {
       "first_seen": "2026-10-07T09:14:13Z",
       "status": "queued",
@@ -6993,6 +7008,11 @@
       "first_seen": "2026-10-28T19:52:37Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
+    },
+    "682c7ba655216f8d750d811a": {
+      "first_seen": "2026-12-07T02:20:44Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041"
     },
     "6830993edfe1adf8def39d1b": {
       "first_seen": "2026-11-09T05:25:55Z",
@@ -13642,6 +13662,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11642"
     },
+    "cc3c5bc5abdedd070d9c4f78": {
+      "first_seen": "2026-12-07T02:20:44Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040"
+    },
     "cc4516b37e549b6cb88aa86d": {
       "first_seen": "2026-11-15T05:46:57Z",
       "status": "queued",
@@ -15333,6 +15358,11 @@
       "first_seen": "2026-10-04T00:30:29Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.103.3"
+    },
+    "e59fcb699ad5d08064ec415c": {
+      "first_seen": "2026-12-07T02:20:44Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039"
     },
     "e5bcb2cb64abc07d062a2970": {
       "first_seen": "2026-10-15T15:07:09Z",

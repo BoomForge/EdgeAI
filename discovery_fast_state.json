@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-07T02:21:04Z",
+    "at": "2026-12-07T11:48:48Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 6,
-    "sources_ok": 28,
+    "queued": 4,
+    "sources_ok": 25,
     "too_old": 0,
-    "warnings": 3
+    "warnings": 6
   },
-  "runs": 272,
+  "runs": 273,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -453,6 +453,11 @@
       "first_seen": "2026-11-14T01:46:06Z",
       "status": "queued",
       "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26"
+    },
+    "077cbd4d8698033caeb64b0d": {
+      "first_seen": "2026-12-07T11:48:25Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042"
     },
     "07ad340d516d5c74cf114df9": {
       "first_seen": "2026-11-17T04:22:27Z",
@@ -1561,6 +1566,11 @@
       "first_seen": "2026-10-24T16:57:11Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.11"
+    },
+    "176057d7c5412e7b4dfde255": {
+      "first_seen": "2026-12-07T11:48:25Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043"
     },
     "176a9ceb17b44efc766291a8": {
       "first_seen": "2026-11-13T21:36:38Z",
@@ -9989,6 +9999,11 @@
       "status": "queued",
       "url": "https://openai.com/index/control-room"
     },
+    "9570162cc98cf10e45bb76aa": {
+      "first_seen": "2026-12-07T11:48:25Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044"
+    },
     "958f53f88ea0035ece470131": {
       "first_seen": "2026-11-18T03:26:08Z",
       "status": "queued",
@@ -16676,6 +16691,11 @@
       "first_seen": "2026-11-21T12:29:19Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12603"
+    },
+    "f9479157f2a810f62c4c7999": {
+      "first_seen": "2026-12-07T11:48:25Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13045"
     },
     "f94dbedb777bca1e7dcc5ceb": {
       "first_seen": "2026-10-21T00:55:30Z",

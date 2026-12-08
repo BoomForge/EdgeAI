@@ -1878,20 +1878,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "b0689cf87ab570a441c88635",
-      "discovered_at": "2026-11-24T06:09:12Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Mon, 23 Nov 2026 21:20:00 GMT",
-      "search_score": 7,
-      "source_name": "OpenAI News",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "4cb875fa8c036c79f5f03afb",
       "discovered_at": "2026-12-04T07:47:08Z",
       "kind": "official",
@@ -1973,34 +1959,6 @@
       "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "title": "People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "89a905d5eae9fa3ef5a8af6c",
-      "discovered_at": "2026-11-25T02:01:40Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "a3c9028eefd69cfd15ff27f4",
-      "discovered_at": "2026-11-25T02:01:40Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "ChatGPT and Codex integrations help Clay\u2019s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
     },
     {
       "bootstrap": false,
@@ -2141,20 +2099,6 @@
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA\u2019s Kepler and TESS space telescopes.",
       "title": "Searching for distant planets with Astra",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "7e14b56be674430859075a7f",
-      "discovered_at": "2026-11-25T02:01:40Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "Marina Petrova\u2019s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots"
     },
     {
       "bootstrap": false,
@@ -2312,6 +2256,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "d8e657b2dcb0d0d273a37340",
+      "discovered_at": "2026-12-08T01:35:23Z",
+      "kind": "open-source",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T17:05:26Z",
+      "search_score": 14,
+      "source_name": "Hugging Face Transformers Releases",
+      "summary": "Release v5.27.0 New Model additions Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution via CTC and word-boundary alignment heads. Links: Documentation Add Cohere ASR v2 ( #51833 ) by @ebezzam in #51833 Breaking changes \ud83d\udea8 Granite docling v2 naming ( #51383 ) by @nassarofficial \ud83d\udea8 Raise when Flash Attention would silently drop a mask overlay ( #51564 ) by @albertvillanova \ud83d\udea8 Experts: \"auto\" implementation, the default, picks batched_mm or grouped_mm on every forward ( #51523 ) by @IlyasMoutawwakil \ud83d\udea8 [CB] Measure forward passes to size the cache ( #51031 ) by @remi-or Kernels This release restores the MegaBlocks MoE kernel for MXFP4 GPT-OSS on CPU and XPU, which fixes CPU crashes and XPU slowness caused by the Triton-only path. It also fixes hub kernel initialization when device_map uses integer device indices (e.g. {\"\": 1} ), and corrects the liquid_codec kernel tests so causal_conv1d width 7 runs in half precision. Restore MegaBlocks MoE kernel for MXFP4 GPT-OSS on CPU and XPU ( #51614 ) by @jiqing-feng in [ #51614 ] Fix hub kernel initialization when Accelerate supplies integer device\u2026 ( #51810 ) by @sywangyi in [ #51810 ] Load models on a GPU given by an integer index in device_map with kernels enabled ( #51748 ) by @albertvillanova in [ #51748 ] Fix liquid_codec kernels tests (causal_conv1d width 7 needs half precision) ( #51736 ) by @eustlb in [ #51736 ] Bugfixes and improvements [Cohere transcribe v2] Skip test_flash_attn_2_fp32_ln ( #51838 ) by @ebezzam in [ #51838 ] [Indexers] Pass the forward's kwargs to the indexers' and compressors' module-level functions ( #51751 ) by @albertvillanova in [ #51751 ] Fix default model entry for any-to-any pipeline ( #51705 ) by @JeremyL691 in [ #51705 ] Update CONTRIBUTING.md ( #51741 ) by @Rocketknight1 in [ #51741 ] Shard the Qwen3-VL, Emu3, LFM2 and LFM3 decoders under tensor parallelism ( #51680 ) by @dacorvo in [ #51680 ] Start the text after a video after the video's positions in Qwen2-VL, Qwen2.5-VL and Ernie-4.5-VL ( #51634 ) by @THuynh-91 in [ #51634 ] Resolve output_router_logits with decorator ( #51551 ) by @zucchini-nlp in [ #51551 ] [Masking] Avoid int32 intermediate allocation in build_selection_mask ( #51828 ) by @eg-bole in [ #51828 ] Fix CPU and disk offload of Qwen4-Exp and Qwen4 MoE ( #51715 ) by @albertvillanova in [ #51715 ] [WeatherNext2] Use index_add instead of embedding_bag when exporting (fix OpenVINO export) ( #51775 ) by @ydshieh in [ #51775 ] [Molmo3] Fix CPU/disk offload: pass patch features (not a weight) to the rotary embedding ( #51774 ) by @ydshieh in [ #51774 ] [CB] Separate varlen and decode batches ( #51769 ) by @remi-or in [ #51769 ] Extend accelerator test coverage to XPU ( #51719 ) by @sywangyi in [ #51719 ] [CB] Add the option for the pause to release memory ( #51670 ) by @remi-or in [ #51670 ] Fix qwen4 MTP ( #51805 ) by @remi-or in [ #51805 ] [docs] Fix six broken code examples in MIGRATION_GUIDE_V5.md ( #51807 ) by @itsYoga in [ #51807 ] Skip test_generate_with_mtp for Qwen4-MoE ( #51733 ) by @tarekziade in [ #51733 ] test(fastspeech2_conformer): change set_seed from 42 to 0 in test_training_integration ( #50405 ) by @Ridham2509 in [ #50405 ] Fix the default frame count for V-JEPA 2 video classification ( #51644 ) by @LE0-Lin in [ #51644 ] [vLLM CI] Run the vLLM CI jobs on GPU (A10G) too ( #51694 ) by @ydshieh in [ #51694 ] Fix table-question-answering pipeline crashing with batch_size > 1 ( #51690 ) by @chriselli-dev in [ #51690 ] Fix for broken diffusers doc-builder ( #51588 ) by @stevhliu in [ #51588 ] move mic to 0.1.5 ( #51731 ) by @tarekziade in [ #51731 ] Move WeatherNext 2 channel layout ( #51728 ) by @kashif in [ #51728 ] fix mtp mellum ( #51713 ) by @ArthurZucker in [ #51713 ] vLLM CI: import vLLM's CPU torch shim for test_transformers, update siglip2-giant deselect ( #51727 ) by @ydshieh in [ #51727 ] Fix flaky IDEFICS test_generate_continue_from_inputs_embeds : force left padding ( #51658 ) by @ydshieh in [ #51658 ] update dev version ( #51708 ) by @ArthurZucker in [ #51708 ] Fix test_generate_with_mtp for Qwen4Moe VLM test ( #51707 ) by @ArthurZucker in [ #51707 ] Significant community contributions The following contributors have made significant changes to the library over the last release: @ebezzam [Cohere transcribe v2] Skip test_flash_attn_2_fp32_ln ( #51838 ) Add Cohere ASR v2 ( #51833 ) @nassarofficial \ud83d\udea8 Granite docling v2 naming ( #51383 ) @ydshieh Copy the CI docker images to the Hugging Face registry (cr.hf.co) ( #51835 ) [WeatherNext2] Use index_add instead of embedding_bag when exporting (fix OpenVINO export) ( #51775 ) [Molmo3] Fix CPU/disk offload: pass patch features (not a weight) to the rotary embedding ( #51774 ) Fix flaky test_generate_continue_from_inputs_embeds (MuseSpark): don't generate modality tokens ( #51654 ) [vLLM CI] Run the vLLM CI jobs on GPU (A10G) too ( #51694 ) vLLM CI: import vLLM's CPU torch shim for test_transformers, update siglip2-giant deselect ( #51727 ) Fix flaky IDEFICS test_generate_continue_from_inputs_embeds : force left padding ( #51658 ) @remi-or [CB] Separate varlen and decode batches ( #51769 ) [CB] Do not accept requests too big for the cache ( #51483 ) [CB] Add the option for the pause to release memory ( #51670 ) Fix qwen4 MTP ( #51805 ) \ud83d\udea8 [CB] Measure forward passes to size the cache ( #51031 )",
+      "title": "Release v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "99dc2720781b0cc5b734c54d",
       "discovered_at": "2026-12-06T20:43:21Z",
       "kind": "local-ai",
@@ -2452,20 +2410,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "371d782b7284ba4a4363cb27",
-      "discovered_at": "2026-11-24T06:09:18Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-24T01:16:58Z",
-      "search_score": 12,
-      "source_name": "llama.cpp Releases",
-      "summary": "ggml-openvino: CI fixes, new model support, fixes and improvements. ( #32861 ) ggml-openvino: keep the rope angle in f32 under the f16 inference hint ggml-openvino: add a GGML_OP_ARGMAX translator ggml-openvino: keep the token dim dynamic for a 2-D activation graph input ggml-openvino: tolerate graph inputs and outputs with no backing storage ggml-openvino: invalidate a cached graph when its output set changes ggml-openvino: bound the compiled-model cache to N shapes instead of 1 ggml-openvino: add GGML_OPENVINO_LOG_SUPPORTS_OP diagnostic ggml-openvino: honour a node's dynamic-dim classification on non-split graphs too ggml-openvino: fold consecutive SET_ROWS column writes into one scatter ggml-openvino: keep the speculative decoding feature buffers in device memory ggml-openvino: keep the fixed token count of static graph inputs for npu GDN In a static (NPU) graph that overwrites the fixed token count that get_graph_input_shape set just before, for example of inp_tokens, so the NPU graph got a dynamic token dimension. GATED_DELTA_NET models (Qwen3.5, Qwen3.6) then fail to translate: \"GATED_DELTA_NET pad masking requires a static token dimension\". Keep the change for dynamic graphs and the previous behaviour for static ones. ggml-openvino: one output in the decode model of a static NPU pair The decode model of a static prefill/decode pair copied the compute params of the prefill graph, including output_len. With llama-perplexity the prefill graph has many outputs (128 at -c 256), so the decode model gathered 128 rows from its one token in the last layer. For a MoE model that layer then differs from the others and NPUW fails to lower its experts (\"could not lower the isolated expert partition\"). A decode step outputs one token; the model cache key already assumes it (decode_signature out=1). ggml-openvino: fix gated delta net when v is a view with padded heads The GDN translator assumed v is a view of the fused qkv conv output with the heads packed in each row, and sliced H_v * S_v elements off that row. test-backend-ops now has padded_v cases, where v views a wider tensor and each head row is padded (nb[1] > S_v * nb[0]). The slice then read the padding, and the results were wrong on CPU and GPU. Take the packed path only when nb[1] == S_v * nb[0]. Any other view goes through the generic view resolution, which already returns [B, T, H_v, S_v], so the reshape of the packed case is skipped too. Model graphs build v with packed heads and keep the packed path. ggml-openvino: make the f32 rope angle opt-in GGML_OPENVINO_ROPE_F32_ANGLE was on by default. It changes the RoPE of every model on every device, and it was validated on one model on the GPU only. On the CPU device, which computes in f32, its f16 round trip rounds cos and sin, and ROPE cases of test-backend-ops fail against the CPU backend. Turn it off by default; GGML_OPENVINO_ROPE_F32_ANGLE=1 turns it on. Fix the comment that called the round trip a no-op on f32 paths. Document the variable, and the two diagnostics added with it (GGML_OPENVINO_LOG_SUPPORTS_OP, GGML_OPENVINO_DIAG_GRAPH_IO), in the dev_doc. docs : add the Muse-Glimmer-30B DFlash memory limit and env var samples Muse-Glimmer-30B with a DFlash draft peaks at about 45 GB of RAM on an integrated GPU. Add it to the GPU limitations as a runnable sample, and add samples for GGML_OPENVINO_LOG_SUPPORTS_OP and GGML_OPENVINO_DIAG_GRAPH_IO to the dev_doc. ggml-openvino: fix weight zero points, buffer extras and cache-key gaps A code review of ggml/src/ggml-openvino found these bugs: Q4_1 weights: extract_q4_1_data packs two zero points per byte from a parallel_for over blocks, so two threads can write the same byte. Zero points out of the u4/u8 range wrap around instead of saturating. gemma-4-E2B has 6 Q4_K sub-blocks with a zero point of 16 or more; 16 wrapped to 0. set_tensor overwrote the extra that init_tensor created for a weight without deleting it. The two buffer constructors had separate id counters, and the buffer id is part of the shared graph key. A freed weight buffer stayed in the release registry, so a later release could madvise memory it no longer owned. GGML_OPENVINO_ROPE_F32_ANGLE changes the graph but was not in the compiled-model cache key. On NPU, group-128 requantization ignored the row width. A model whose rows are not a multiple of 128 failed to load its weights (SmolLM2-360M). The static Split cache held a strong reference to the Split on its own input (a reference cycle) and ignored the output port. rms_norm took op_case 3 for both a direct and a packed pre-scaled GDN output, so the packed one was not sliced. Smaller items: static decode read out_ids even when it is empty; the static path aborted where the dynamic path returns an error; a damaged weights .meta hash threw from std::stoull ; extract_layer_from_name threw on a non-numeric suffix; GGML_OP_FILL was registered twice. ggml-quants.cpp: one parallel_for iteration per zero point byte for Q4_1; clamp zero points to [0, 15] (u4) and [0, 255] (u8). ggml-openvino.cpp: ggml_openvino_set_extra replaces and deletes the old extra at every site; one id counter; ggml_openvino_unregister_weight_buffer in the buffer destructor; a failed KV re-allocation returns GGML_STATUS_ALLOC_FAILED . model-cache.cpp: hash GGML_OPENVINO_ROPE_F32_ANGLE , cache version 9; strtoull for the .meta hash. npu_quant_policy.cpp: Q4_0_128 falls back to Q4_0_C when ne[0] % 128 != 0 . ggml-openvino-extra.cpp: the group-64 requant targets fall back to Q8_0_C when ne[0] % 64 != 0 . openvino/utils.cpp: the static Split cache uses a weak reference and the output port in its key, like the dynamic one. rms_norm.cpp, ggml-decoder.cpp: op_case 5 for a packed pre-scaled GDN output. utils.cpp: static decode writes 0 to out_ids ; a compile after a weight release returns GGML_STATUS_FAILED . ggml-decoder.cpp: extract_layer_from_name returns nullopt for a non-numeric suffix. op_table.cpp/.h: remove the duplicate GGML_OP_FILL . ggml-openvino: copy the decoder once per graph conversion GgmlOvDecoder::visit_subgraph made a full copy of the decoder for every node it visited. Translators only read the decoder, so one copy per walk is enough. Graph conversion time drops 12-24x (Qwen3.5-0.8B: 4.1 s to 0.17 s over the six graphs of a short run). ggml-decoder.cpp: make one decoder copy before the node loop. utils.cpp: get_static_attention_size takes the decoder by const reference and does not copy the compute params. ggml-openvino: remove dead code and fix stale comments Code that nothing calls or registers, and comments that no longer match the code. No behavior change. Remove translate_gated_delta_net_ref , translate_solve_tri (not registered), the unused FuseToSDPA pass, add_rope_sin_cos , checksum , save_ggml_tensor_data_to_txt , non_cont_dim , the unused templates in openvino/utils.h and the undefined getCurrentTime declaration. ggml-decoder.cpp: drop the VIEW op_case tail that only ever set 0. utils.cpp: drop a duplicate entry->ptr store and the always-false !model_leafs.empty() == false term. ggml_openvino_manual_gqa_enabled() replaces two copies of the GGML_OPENVINO_MANUAL_GQA_ATTN default (flash_attn_ext.cpp and the cache key). ggml-openvino.cpp: remove the SSM_CONV case whose comment said it stays on CPU (it runs on OpenVINO); fix the gemma3n reason text (not GPU-only) and two typos. ggml-openvino: track dynamic dims through bailingmoe3's GDN views and conv state bailingmoe3 uses GATED_DELTA_NET views to expose its attention and state outputs. Preserve their dynamic dimensions in the decoder. Assign the dynamic dimensions of the translated attention and state outputs to the corresponding GATED_DELTA_NET result VIEWs. Count the convolution state slots using the rows spanned by the destination view. bailingmoe3 packs the q/k/v convolution states into a single row. Preserve the tracked dynamic dimension in RESHAPE op case 0 when the reshape only adds a trailing size-1 dimension. ggml-openvino: translate the per-key gate of GATED_DELTA_NET Ling-3.0-tiny (bailingmoe3) uses a gate per key dimension (kda), which the backend previously rejected, causing these layers to fall back to the CPU. Use the fused GatedDeltaNet when the OpenVINO runtime and target device support a rank-4 gate. Detect support once by compiling a one-node GatedDeltaNet with a rank-4 gate and checking the target device with query_model. Older runtimes reject this gate, and the CPU plugin does not support it. Fall back to the reference loop when the fused path is unavailable. Support a dynamic token count in the reference loop by using dynamic reshapes and deriving the trip count from the input shape. Reject unsupported cases with a reason: padded chunks, recurrent caches, state snapshots, and the native state layout. The loop currently handles one state in the ggml layout. ggml-openvino: Fix issue highlighted by tests ggml-openvino: reject a padded permuted v in gated delta net supports_op rejected a permuted v only when src2 was the PERMUTE itself. With padded heads, v is a VIEW of the PERMUTE, so the check missed it and the per-key gate reference loop ran on a v layout it does not handle. Look through the VIEW so this case falls back like the other permuted v inputs. ggml-openvino: write back intermediate nodes of op-test graphs The ADD_RMS_NORM_MUL op test checks the intermediate sum of its graph as well as the final output. compute_model_outputs() made a node a model output only when the graph does not consume all of it, so the sum was never written back and the test read uninitialised memory (28 failures on GPU and CPU). MUL_MAT_ID_SHARED, which checks its routed and shared results, failed the same way on CPU. Op-test graphs (the naive path) can read any node, so make every non-in-place node a model output there. Model graphs are unchanged. Co-authored-by: Mustafa Cavus mustafa.cavus@intel.com Co-authored-by: yzhou51 yaowei.zhou@intel.com Co-authored-by: Sabnis, Omkar omkar.sabnis@intel.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71387950 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12659",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12659"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "39e846e57779fe91cddafde3",
       "discovered_at": "2026-12-04T23:33:02Z",
       "kind": "local-ai",
@@ -2589,6 +2533,62 @@
       "summary": "model : add hy_v4_flash on the DSA iSWA cache Tencent Hy4 flash is a hy_v4 trunk (iHC, gated MLA, sinks) with sparse and sliding-window MLA layers, sandwich norms, latent routed experts and deepseek41 Engram tables. The sparse layers select their context with a pooled indexer: the keys of 4 consecutive tokens are pooled by a per-channel softmax of a gate plus a position bias, normed, and rotated at the position of the first token. A token attends to the best scored pools of its sequence plus its own pool. The model runs on llama_kv_cache_dsa_iswa as dots3note does. The indexer cache holds the projected value and gate of each token, and the pools are rebuilt from the cells for every ubatch by llama_kv_cache::set_input_kpool(), so there is no pooled state to keep in sync with sequence edits, checkpoints or state save/restore. The selection goes through ggml_top_k_mask with the pool members as blocks and the token's own pool as extra cells. Not covered yet: the MTP block (its tensors are skipped), the vision tower, multiple KV streams, and backends without GGML_OP_TOP_K_MASK. convert : add hy_v4_flash The converter of the hy_v4_flash model, without the vision parts. The four Engram tables are written as one per_layer_token_embd tensor of about 127 GB in BF16. Concatenating them with torch.cat materializes the whole tensor at write time, so they are streamed one table at a time in row chunks through the _StreamedBytes path of deepseek41, which keeps the conversion within 100 GB of RAM. tests : add hy_v4_flash to test-llama-archs A 4 layer fixture that alternates sparse and sliding-window layers, with hyper-connections, one Engram module, an indexer on the sparse layers and a latent width distinct from the expert width, so that a transposed routed_down or routed_up is caught. kv-cache : do not shift the pooled indexer cache The pooled indexer of hy_v4_flash caches the value and the gate of each token, without a position: the pooled key is rotated in the graph. A K-shift rotated these rows as if they were roped keys, which broke the pooled keys after a context shift. tests : add the hy_v4_flash Metal fusion baseline model, mtmd : add hy_v4_flash vision The vision tower of hy_v4_flash, with its projector in mtmd and its converter. The published files carry M-RoPE sections, so the text model runs the interleaved M-RoPE path: the rope rows keep their reference order and are reordered to NeoX halves in the graph. The tokens of an image share their position, so the indexer pools now group consecutive tokens in sequence order instead of consecutive positions, and a pooled key is rotated at the four positions of its first member. Without a backend that runs GGML_OP_TOP_K_MASK, the picked pools are expanded to their cells and go through build_top_k_mask. CUDA: lightning indexer for 16 heads hy_v4_flash scores its pools with 16 indexer heads, which the CUDA backend did not support, so the scheduler ran the 12 sparse layers' indexers on the CPU at every step. Both kernels already handle 16 heads: the mma kernel needs a multiple of 16 and the vector kernel splits the heads in 4 passes. model : move the Hy4 flash Engram gathers before the token embeddings With the gathers after build_inp_embd, the mixed embedding DUP and SET_ROWS sat between two host nodes and stayed on the CPU. Those ops use every thread, so all the CPU workers woke up on each decoded token for a 12K copy. Gathering first lets the scheduler put them on the GPU, as in qwen4exp, and leaves only small single threaded lookups on the host. llama : speed up the Hy4 flash pool inputs on long contexts set_input_kpool deduplicated the pools through a map keyed by vectors even with a single sequence, sorted cells that are already in order and scanned every pool owner for each token. Dedup only when the ubatch has several sequences, skip the sort when the cells are ordered and mark the earlier pools of the token's sequence directly. At 129k cells the host cost of a decode step drops from 4.0 ms to 0.5 ms, the logits are unchanged. llama : use a unified KV cache for Hy4 flash The pools gather their members from a single KV stream, so a split cache with several sequences hit an assert in the graph. Switch to the unified cache with a warning, the sequences then share n_ctx. rm redundant code in mtmd clean up comments Co-authored-by: Xuan Son Nguyen son@huggingface.co",
       "title": "b12755: model : add hy_v4_flash on the DSA iSWA cache (#32960)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12755"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "7531d58df5c804558be7b771",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T21:58:07Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "CUDA: use row strides in the CUB cumsum path, reject non-contiguous rows ( #33576 ) The per-row cub::DeviceScan loop in cumsum_cuda advanced src/dst by i * ne00, so a row-strided view (e.g. ggml_view_2d with nb1 > ne0) read the stride gap and wrote outside the view. Compute the row offset from nb01..nb03 / nb1..nb3 instead. The fallback kernel ignores the inner strides s00/s0, so a transposed input was summed with stride 1. The CPU implementation asserts nb[0] == sizeof(float); do the same in supports_op and the op. Also restrict supports_op to F32, the only type implemented. Add non-contiguous-row CUMSUM cases to test-backend-ops. Fixes #33556 Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77747788 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13056",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "9d613605809dcd2854fec26f",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T21:21:02Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "vulkan: add IQ4_NL scalar MMQ (integer dot) matmul ( #31764 ) vulkan: add IQ4_NL scalar MMQ (integer dot) matmul Assisted-by: Claude Opus 5.5 vulkan: handle MMQ_SUDOT in IQ4_NL MMQ Assisted-by: Claude Opus 5.5 vulkan: count IQ4_NL kvalues in MMQ shmem check Assisted-by: Claude Opus 5.5 vulkan: count IQ4_XS, MXFP4 and NVFP4 LUTs in MMQ shmem check These types also copy lookup tables into shared memory in init_iq_shmem (types.glsl). NVFP4 adds the 256-entry ue4m3 float LUT. Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77730724 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13054",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13054"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "e5410a65f9782ba4c28a6eb2",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T20:56:11Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "vulkan: flash attention split_k and MLA optimizations ( #33267 ) vulkan: optimize FA split_k reduce shader Each workgroup row sums part of the splits with an online max/sum, then the parts are combined after one barrier. Decode FA (4 kv heads x 8 q heads, D 128), 4096 KV: 8.48 -> 6.67 us. tg64 at depth 4096 on RTX 5090: Qwen3-30B-A3B +3.3%, Llama-3-8B +1.3%, gpt-oss-20b +1.2%. RTX 4070: within noise. Assisted-by: Claude Opus 5.5 Assisted-by: Codex vulkan: run groups of Q heads per workgroup when the GQA ratio exceeds the tile rows With more q heads per kv head than a workgroup's rows (e.g. MLA with 64 or 128 heads on coopmat2, or 20 heads on coopmat1/scalar), run groups of q heads on the same kv head instead of one workgroup per q head that each reads the whole kv head. MLA decode FA on RTX 5090, 4096 KV: coopmat2 128 heads 124.8 -> 37.7 us; coopmat1 20 heads 35.6 -> 14.9 us, 128 heads 125.1 -> 34.0 us; scalar 20 heads 35.7 -> 26.8 us, 128 heads 124.8 -> 51.4 us. GLM-4.7-Flash tg64 at depth 4096 on RTX 5090 with coopmat1: +15.0%. Assisted-by: Claude Opus 5.5 Assisted-by: Codex vulkan: limit MLA FA splits to one wave on coopmat2 With HSV >= 512 on coopmat2, one workgroup uses all registers of an SM, so the usual split count (2x the SMs) only adds a second wave and more partial results to reduce. MLA decode FA on RTX 5090: 20 heads, 16384 KV 33.0 -> 25.0 us; 128 heads, 4096 KV 37.7 -> 35.2 us; unchanged where the split count already fit one wave (16/20 heads, 4096 KV). tg64 at depth 4096 / 16384 vs master (with the reduce change): RTX 5090 GLM-4.7-Flash +3.8% / +13.8%, Moonlight-16B-A3B +4.4% / +10.9%; RTX 4070 Moonlight-16B-A3B +4.1% / +2.1%. Assisted-by: Claude Opus 5.5 Attempt to avoid spilling on Intel fix xe1 regression apply to xe2 scalar too Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77720602 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13053",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13053"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "e47b15ed7e46c62f22f3ffc1",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T19:52:39Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "metal : add a direct mul_mm tensor path for F16/BF16 src0 ( #33917 ) The tensor-API MUL_MAT kernel stages the src0 tile into threadgroup memory before each matmul2d call. When src0 is already stored in the operand type (F16/BF16) that staging is a pure copy, so add kernel_mul_mm_tensor_direct, which wraps src0 in a device tensor and runs the full K extent in a single matmul2d call - no threadgroup memory, no barriers and no K loop. The host selects it for F16/BF16 src0 with a 16-byte aligned row stride and data pointer, and reports zero threadgroup memory for those pipelines. Every other combination keeps using the staged kernel. Testing done (on Apple M5 Max): test-backend-ops -b MTL0 -o MUL_MAT (2782/2782 pass) MUL_MAT perf vs. the parent commit, f16/bf16 src0:\n    m=2048 n=512 k=32        5.7 -> 5.0 us  (1.13x)\n    m=2048 n=512 k=48        8.5 -> 6.8 us  (1.25x)\n    m=2048 n=512 k=64        7.9 -> 6.5 us  (1.21x)\n    m=4096 n=512 k=14336     1633 -> 1526 us (1.07x, f16)\n    m=4096 n=512 k=14336     1735 -> 1539 us (1.13x, bf16) Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77694208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13048",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13048"
     },
     {
       "bootstrap": false,
@@ -2855,6 +2855,20 @@
       "summary": "server: ask exec_shell_command for a short description of the command ( #32894 ) The shell tool's schema gains a required description argument, listed first: a short plain-language line on what the command does. The tool ignores it, as before; clients can show it in place of the raw command while the call streams and in their logs. Calls without it still run. Assisted-by: Claude (Opus 5.5 Medium) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71399301 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12667",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12667"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "092eb7f6e8c3904fc1c9bd16",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T19:57:59Z",
+      "search_score": 7,
+      "source_name": "llama.cpp Releases",
+      "summary": "sycl : fix get_rows int overflow ( #33657 ) Inkling models have a lookup step that builds a table of position biases - for every token in the current batch it fetches a small row for every token in the current context: TableSize = tokensInContext * tokensInBatch. With a 16k prompt & 512 batch size - that's about 8.4 million rows. The rows are small - just one number/attn head, but a lot of them and SYCL does the lookup with the GET_ROWS kernel. That splits the work into groups of 256 workers and gives every row at least one full group. For this case the job size becomes 8.4 10^6 256 = 2.15*10^9 workers, which overflows the 'int' here and results in a job failure. This fix splits the job into smaller chunks under the size limit and runs them sequentially. spacing fix Make the test use smaller rows to reduce time/memory needed to demonstrate the fix Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77696066 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13050",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13050"
     },
     {
       "bootstrap": false,
@@ -3208,6 +3222,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "2b66b9a8629d24aacf5d77b6",
+      "discovered_at": "2026-12-08T01:35:28Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-07T20:14:05Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "sycl : Implement top_k mask ( #33697 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77702240 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13051",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13051"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "176057d7c5412e7b4dfde255",
       "discovered_at": "2026-12-07T11:48:25Z",
       "kind": "local-ai",
@@ -3471,37 +3499,9 @@
       "summary": "common : recognize Q4_K in the -hf default quant preference ( #33686 ) Repos shipping a bare Q4_K quant next to Q8_0 fell through to Q8_0 by default, since only Q4_K_M and Q8_0 were in the preference list. Try Q4_K between the two; the tag still matches as a full token, so Q4_K never picks a Q4_K_M file and vice versa. Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76438983 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12987",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12987"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "55e84edd094e89220d983804",
-      "discovered_at": "2026-12-04T16:43:15Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-04T14:19:39Z",
-      "search_score": 5,
-      "source_name": "llama.cpp Releases",
-      "summary": "opencl : fix build ( #33691 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76402414 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12986",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12986"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "b846e53af8f1fe873a8f05bc",
-      "discovered_at": "2026-12-04T07:47:18Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-04T07:47:16Z",
-      "search_score": 5,
-      "source_name": "llama.cpp Releases",
-      "summary": "llama.cpp : bump version to 1.1.1 ( #33672 ) llama.cpp : bump version to 1.1.1 authors : update Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76247570 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12977",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12977"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-07T11:48:48Z",
+  "updated_at": "2026-12-08T01:35:51Z",
   "version": 2
 }

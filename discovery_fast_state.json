@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-08T12:21:40Z",
+    "at": "2026-12-08T23:39:27Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 13,
-    "sources_ok": 28,
+    "prefiltered": 3,
+    "queued": 31,
+    "sources_ok": 29,
     "too_old": 0,
-    "warnings": 3
+    "warnings": 2
   },
-  "runs": 275,
+  "runs": 276,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1648,6 +1648,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.37731"
     },
+    "17dd6f06ae5cd58d84906977": {
+      "first_seen": "2026-12-08T23:39:20Z",
+      "status": "queued",
+      "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.12"
+    },
     "180279b515dbeeff4b27ba60": {
       "first_seen": "2026-10-03T05:43:25Z",
       "status": "queued",
@@ -2686,6 +2691,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.106.3"
     },
+    "26cec31776da4a0e78278212": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.07999"
+    },
     "26dd3fe37ddfd7db65097efc": {
       "first_seen": "2026-10-30T08:19:38Z",
       "status": "queued",
@@ -2767,6 +2777,12 @@
       "first_seen": "2026-10-16T14:55:30Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11695"
+    },
+    "27ce1697ffd873f2adb6cc7c": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
     },
     "27cfd0e5680dd2dea1737243": {
       "first_seen": "2026-11-04T10:39:14Z",
@@ -2909,6 +2925,11 @@
       "first_seen": "2026-11-06T16:15:50Z",
       "status": "queued",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.916-beta"
+    },
+    "2989f3702bcda9b3afb66537": {
+      "first_seen": "2026-12-08T23:39:05Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1"
     },
     "29aeea54e2a42ca8ca758e01": {
       "first_seen": "2026-10-21T05:49:00Z",
@@ -3329,6 +3350,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12827"
     },
+    "3019eb4ed6c9b81cc3558f45": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08000"
+    },
     "302a957140f0715792b6425e": {
       "first_seen": "2026-11-03T10:03:35Z",
       "status": "queued",
@@ -3386,6 +3412,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11425"
     },
+    "3100b9f8767bb523fbbff6ab": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08272"
+    },
     "313af67fd8c7e8b6f1c4ec0e": {
       "first_seen": "2026-10-26T17:27:18Z",
       "status": "queued",
@@ -3395,6 +3426,11 @@
       "first_seen": "2026-10-24T04:26:18Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11849"
+    },
+    "3163c4ea7e96d8a4f5ebf252": {
+      "first_seen": "2026-12-08T23:39:18Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.28"
     },
     "316ae7ad46f4bae7e2a7ee91": {
       "first_seen": "2026-10-14T15:16:35Z",
@@ -3694,6 +3730,11 @@
       "first_seen": "2026-11-14T08:45:09Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.14769"
+    },
+    "3664c64f03ce6e78d682ebf5": {
+      "first_seen": "2026-12-08T23:39:19Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta"
     },
     "366d9f4e5a40d0265e4812e8": {
       "first_seen": "2026-10-05T18:34:46Z",
@@ -4621,6 +4662,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11487"
     },
+    "4296b3c82eeaabbb68de0136": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13079"
+    },
     "429a2cadf7cdac94d919f323": {
       "first_seen": "2026-11-25T11:08:28Z",
       "status": "queued",
@@ -5066,6 +5112,11 @@
       "first_seen": "2026-11-05T14:19:51Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12126"
+    },
+    "49a442a8bede4824323dcb82": {
+      "first_seen": "2026-12-08T23:39:21Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2"
     },
     "49b5951c067cceb3477399d1": {
       "first_seen": "2026-10-04T00:30:29Z",
@@ -5943,6 +5994,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.36138"
     },
+    "56e8cd97b7b63ca17ca1dcd1": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13082"
+    },
     "56eb29f3263726d8a778c934": {
       "first_seen": "2026-10-08T20:34:17Z",
       "status": "queued",
@@ -6440,6 +6496,11 @@
       "first_seen": "2026-10-28T14:30:29Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11963"
+    },
+    "5e318987739bcf92a609f388": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13081"
     },
     "5e67eaf20784dd12844010c1": {
       "first_seen": "2026-10-12T09:23:59Z",
@@ -7211,6 +7272,11 @@
       "status": "too_old",
       "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2"
     },
+    "68c1c87730e7f8ec382059e6": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08248"
+    },
     "68c7d168c3f3dd02decb853d": {
       "first_seen": "2026-10-08T07:31:18Z",
       "status": "queued",
@@ -7608,6 +7674,11 @@
       "first_seen": "2026-10-03T00:46:13Z",
       "status": "queued",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta"
+    },
+    "6e720a665ec56d087e1ee869": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     "6e8a06229c5b50c1450ede1e": {
       "first_seen": "2026-11-10T04:47:56Z",
@@ -8137,6 +8208,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12246"
     },
+    "7738a5e8c1fc268206064dea": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/ai-collaboratives-updates/"
+    },
     "773f0e0194392daf5614bf08": {
       "first_seen": "2026-10-21T11:25:13Z",
       "status": "queued",
@@ -8146,6 +8222,12 @@
       "first_seen": "2026-12-05T21:47:47Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014"
+    },
+    "774e6012d0d1f0e637ffbaca": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
     },
     "7758c04a629331bf96383fb7": {
       "first_seen": "2026-11-25T02:01:40Z",
@@ -8681,6 +8763,11 @@
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-text-splitters%3D%3D1.1.3"
     },
+    "80164733e6bcbb6436bbfa32": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13083"
+    },
     "8027843500fcf20dfd648273": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -8710,6 +8797,11 @@
       "first_seen": "2026-11-23T22:13:51Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-perplexity%3D%3D1.5.0"
+    },
+    "80a0587e11304020bc77a7df": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13084"
     },
     "80aa973eaf9dc1545fe5d900": {
       "first_seen": "2026-11-18T20:41:33Z",
@@ -9163,6 +9255,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1"
     },
+    "86af7ede1f428cb30aa8b3c1": {
+      "first_seen": "2026-12-08T23:39:03Z",
+      "status": "queued",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.5"
+    },
     "86b385c6ba2d7b396b81c226": {
       "first_seen": "2026-10-16T10:06:04Z",
       "status": "queued",
@@ -9347,6 +9444,11 @@
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.07937"
+    },
+    "8930167b62139fb93b1e0491": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
     "8947925b32aeb49e379fdfc5": {
       "first_seen": "2026-12-08T12:21:21Z",
@@ -9612,6 +9714,12 @@
       "first_seen": "2026-10-21T11:25:13Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11785"
+    },
+    "8d193911d3e2dcd45eed2d0f": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/workspace/nano-banana-google-pics/"
     },
     "8d1ba59cd3329d84257435e3": {
       "first_seen": "2026-10-16T05:36:28Z",
@@ -10799,6 +10907,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11780"
     },
+    "9d9823e93f22dcd61429d201": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://openai.com/index/millennium-expands-openai-access"
+    },
     "9da6f55621f5cd4edf72d52f": {
       "first_seen": "2026-10-03T00:45:52Z",
       "status": "queued",
@@ -11050,6 +11163,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0"
     },
+    "a0f20cadbcc4aa02e7b3c977": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/"
+    },
     "a11fff47294f76de6d86b1cc": {
       "first_seen": "2026-10-17T04:40:15Z",
       "status": "queued",
@@ -11075,10 +11193,20 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12187"
     },
+    "a14bb7ee5f1982f84846baf4": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
     "a15f3cfea2ff585b9622227b": {
       "first_seen": "2026-10-09T19:21:06Z",
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.55.0"
+    },
+    "a17d264dbceeec75a9f841c8": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077"
     },
     "a190830314a92fd719204c84": {
       "first_seen": "2026-10-12T09:24:00Z",
@@ -11427,6 +11555,11 @@
       "first_seen": "2026-11-26T03:05:36Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.31286"
+    },
+    "a6d5dbc82ff0e970cf0c36af": {
+      "first_seen": "2026-12-08T23:39:24Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.51"
     },
     "a6e4c169b714bb92ec557098": {
       "first_seen": "2026-10-23T04:34:34Z",
@@ -13158,6 +13291,11 @@
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
     },
+    "c05854bf7d19d64be19e08c0": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08325"
+    },
     "c06fca3b9549fb95708df0f2": {
       "first_seen": "2026-11-11T22:15:42Z",
       "status": "queued",
@@ -13744,6 +13882,11 @@
       "first_seen": "2026-11-16T11:43:58Z",
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0"
+    },
+    "c876d96cc3a8eb732c3cc1fa": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
     },
     "c883fb4c67214c7e68a13155": {
       "first_seen": "2026-11-19T10:08:59Z",
@@ -15907,6 +16050,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12785"
     },
+    "e7b3bc9079e55cdde494ef3e": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08167"
+    },
     "e7b3fd0626dcdcc47e7563e4": {
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
@@ -15936,6 +16084,11 @@
       "first_seen": "2026-11-18T03:26:08Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.111.0-rc.1"
+    },
+    "e84314a84aaf6e44fa3607bb": {
+      "first_seen": "2026-12-08T23:39:04Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13078"
     },
     "e846ecb8be949803e6d3120c": {
       "first_seen": "2026-10-03T00:46:03Z",
@@ -16251,6 +16404,11 @@
       "first_seen": "2026-10-15T19:15:04Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.5-rc2"
+    },
+    "ed1489c8631c87b39cf4db22": {
+      "first_seen": "2026-12-08T23:38:56Z",
+      "status": "queued",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
     },
     "ed16f4865901e10b3736a950": {
       "first_seen": "2026-10-22T07:18:24Z",
@@ -16724,6 +16882,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc1"
     },
+    "f4b28f3b4b82a0852124963f": {
+      "first_seen": "2026-12-08T23:39:18Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0"
+    },
     "f4d75608ed6a6285defc1c7a": {
       "first_seen": "2026-11-02T20:30:37Z",
       "status": "queued",
@@ -16773,6 +16936,11 @@
       "first_seen": "2026-10-19T04:18:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22499"
+    },
+    "f54d9df25f565c8c0b502478": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08318"
     },
     "f54fabf4506a01ac658a9f91": {
       "first_seen": "2026-10-15T00:51:07Z",
@@ -17014,6 +17182,11 @@
       "first_seen": "2026-10-09T13:48:02Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11524"
+    },
+    "f83bf628afc056892d3addd5": {
+      "first_seen": "2026-12-08T23:38:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.08326"
     },
     "f841ee71fc6c0a36efad1a6b": {
       "first_seen": "2026-11-03T17:54:32Z",

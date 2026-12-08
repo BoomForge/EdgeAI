@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-07T16:25:29Z",
+    "at": "2026-12-08T05:21:43Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 8,
-    "queued": 7,
+    "prefiltered": 0,
+    "queued": 27,
     "sources_ok": 15,
-    "too_old": 6,
+    "too_old": 4,
     "warnings": 0
   },
-  "runs": 271,
+  "runs": 272,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -47,11 +47,21 @@
       "status": "queued",
       "url": "https://research.meta.ai/blog/muse-wonder?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "00b4d533d1abcff8b4e377eb": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/product/ai-image-generator"
+    },
     "00d9c588af8bb4dbad0a7c5b": {
       "first_seen": "2026-10-15T19:05:43Z",
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/backdrop"
+    },
+    "00e3f3da27a983a3d887f08a": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/plugins"
     },
     "00f6e0cc22611c11ae4c3240": {
       "first_seen": "2026-11-09T11:23:01Z",
@@ -1309,6 +1319,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/parallax-5"
     },
+    "16c9dcf9ac0913d1ba8ace7f": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/socialprofiler"
+    },
     "16cc02b20e34141409492bad": {
       "first_seen": "2026-11-13T00:38:28Z",
       "status": "queued",
@@ -1541,6 +1556,11 @@
       "first_seen": "2026-11-04T09:57:41Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-4670fc8077c43ca98e03"
+    },
+    "1a916faf4c4b83bee2b812f9": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/product/agent"
     },
     "1ab262daeec5747ab5941548": {
       "first_seen": "2026-10-03T05:50:29Z",
@@ -2233,6 +2253,11 @@
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
       "url": "https://runway.com/research/rna-sessions"
+    },
+    "286bcf0d7b64823f092732d1": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-5f268bf4b3500cbbfc5d"
     },
     "2891e0e512538fc8326efbb5": {
       "first_seen": "2026-11-25T14:13:49Z",
@@ -3031,6 +3056,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/health/google-earth-ai/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "363f16e2817c07dfd3abbcd1": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/mcp"
+    },
     "364b6090dc9e1554f590034c": {
       "first_seen": "2026-10-06T19:44:10Z",
       "search_score": 1,
@@ -3341,6 +3371,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/radaric"
+    },
+    "3c8e42a7c31f40c7728da377": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
     },
     "3c91420321246cde23825f54": {
       "first_seen": "2026-10-28T20:28:27Z",
@@ -3785,6 +3820,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/rho"
     },
+    "44d3437ca4710820d82a8bb7": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "44e21fa11d739b78715daeae": {
       "first_seen": "2026-10-10T11:25:13Z",
       "status": "too_old",
@@ -3856,6 +3896,11 @@
       "first_seen": "2026-11-07T00:52:28Z",
       "status": "queued",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "462b35ce4b1ea7c3cc08fcc7": {
+      "first_seen": "2026-12-08T05:21:39Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-eec184ca65c280471a6b"
     },
     "462e29b2bbb20705c20e46fa": {
       "first_seen": "2026-11-21T08:14:20Z",
@@ -4281,6 +4326,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2110209866996252729"
     },
+    "4d2bdff5b95e6edb9f3236f5": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/morrow-5"
+    },
     "4d581edee7535d61366801df": {
       "first_seen": "2026-10-13T18:14:14Z",
       "status": "queued",
@@ -4396,6 +4446,11 @@
       "first_seen": "2026-12-07T16:25:24Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/firstrun"
+    },
+    "4fb6519f08a83635b4baf99a": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://interoperable-context.org/letter?utm_source=futuretools.io&utm_medium=newspage"
     },
     "4fc41f3374cfeb413163c846": {
       "first_seen": "2026-10-22T07:30:04Z",
@@ -4956,6 +5011,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/scalekit"
     },
+    "58ee7d6b5b5921f5a5bc18d7": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/numen-2"
+    },
     "58f5506bcaae7280daf8c3f7": {
       "first_seen": "2026-11-10T20:02:30Z",
       "search_score": 0,
@@ -5154,6 +5214,11 @@
       "first_seen": "2026-10-13T10:55:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/takes-for-mac"
+    },
+    "5cc373dbe3421a7a10b79579": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/product/ads"
     },
     "5ce0aedfed00876afc0ca4fa": {
       "first_seen": "2026-10-12T15:14:38Z",
@@ -5821,6 +5886,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/coding-wrapped"
     },
+    "68286fc452485aad398ff68e": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "684177c7474e1f2690e84f7e": {
       "first_seen": "2026-11-17T00:23:44Z",
       "status": "too_old",
@@ -5840,6 +5910,11 @@
       "first_seen": "2026-11-08T08:01:52Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/keypause"
+    },
+    "68bd21929dd32f3558433118": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://brnrd.dev/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "68d1765245a6325122c82ded": {
       "first_seen": "2026-12-05T09:52:11Z",
@@ -5861,6 +5936,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/tallhorn"
     },
+    "698bc38f9fe03a8d6d764747": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/product"
+    },
     "698e8a5025554e0cc317b0cb": {
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "too_old",
@@ -5881,6 +5961,16 @@
       "first_seen": "2026-10-17T08:44:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ultracite"
+    },
+    "69d3dedd230c57c077a24e02": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/mcp/chatgpt"
+    },
+    "69eb0536442c687e974aee71": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects?utm_source=futuretools.io&utm_medium=newspage"
     },
     "69f5bd9058f87f8c2c946d7c": {
       "first_seen": "2026-10-05T18:53:48Z",
@@ -7685,6 +7775,11 @@
       "status": "queued",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1025242/openai-quietly-renames-data-centers-as-compute-campuses?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "8968235e411dff2d9ee3075d": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
     "896db294879f4f0d28426665": {
       "first_seen": "2026-11-20T11:34:00Z",
       "search_score": 0,
@@ -8032,6 +8127,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool"
     },
+    "9040828b374b8c34fae420c3": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "904b342514d3f2b3dcf83993": {
       "first_seen": "2026-12-06T08:17:53Z",
       "status": "queued",
@@ -8098,6 +8198,11 @@
       "first_seen": "2026-10-21T23:32:25Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/supercmo-ai"
+    },
+    "91b5b529ad97faaad5879fc3": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/subq-savant"
     },
     "91ba365c5e4cd74fcc8b898b": {
       "first_seen": "2026-11-11T15:31:28Z",
@@ -8214,6 +8319,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/dadan"
+    },
+    "9398767c5810da29f43412a4": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/pricing"
     },
     "939a6ff2efedf2ae1aa74b03": {
       "first_seen": "2026-12-01T22:39:04Z",
@@ -9724,6 +9834,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/daddy-issues"
     },
+    "b0540e481ed3c8792d861db3": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/app-studio"
+    },
     "b059cc78b6b4f6e70463b23b": {
       "first_seen": "2026-10-11T09:11:21Z",
       "status": "too_old",
@@ -9768,6 +9883,11 @@
       "first_seen": "2026-10-05T18:53:48Z",
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Oct/1/pwasm/"
+    },
+    "b1366e9142fb5a14691a0438": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://techforce.gov/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "b1544874ef82bd06f56dacd1": {
       "first_seen": "2026-11-30T13:26:02Z",
@@ -10606,6 +10726,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-3ba4700c9f09b5fe658a"
     },
+    "c1172191f043c57f3af3cf4c": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+    },
     "c120cab78df424d9f339ff6c": {
       "first_seen": "2026-12-03T19:29:17Z",
       "status": "queued",
@@ -11055,6 +11180,11 @@
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
       "url": "https://bfl.ai/licensing"
+    },
+    "ca154376a9b0f3a20225e3a3": {
+      "first_seen": "2026-12-08T05:21:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/postproxy"
     },
     "ca4849704c3f4a9c98f19e1d": {
       "first_seen": "2026-11-11T00:37:31Z",
@@ -11793,6 +11923,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/xmind"
     },
+    "d745f608b0d6981db17d142f": {
+      "first_seen": "2026-12-08T05:21:43Z",
+      "status": "queued",
+      "url": "https://runway.com/product/ai-video-generator"
+    },
     "d78c809701169b7e2e2c2fbf": {
       "first_seen": "2026-10-08T21:27:34Z",
       "status": "queued",
@@ -12055,6 +12190,11 @@
       "first_seen": "2026-10-16T14:48:14Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/helicon"
+    },
+    "dc46e336de7c12b851b2d437": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops?utm_source=futuretools.io&utm_medium=newspage"
     },
     "dc61cd9c23bdd4b5c1607fd2": {
       "first_seen": "2026-10-03T05:50:29Z",
@@ -12620,6 +12760,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-24c66a09411c45572ee4"
     },
+    "e66b8b6e6fb81aad1b94c4ac": {
+      "first_seen": "2026-12-08T05:21:42Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2130022577032790216"
+    },
     "e670f629a3bc9b889156e837": {
       "first_seen": "2026-10-18T10:57:54Z",
       "status": "too_old",
@@ -13162,6 +13307,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/pasteguard-2"
+    },
+    "f0a959daf0045116f5b8dfb7": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "f0bdd2caa8622824124d94f0": {
       "first_seen": "2026-10-14T21:37:22Z",
@@ -13976,6 +14126,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/recall-for-mac"
+    },
+    "ff0ccbb5afc1b8410d85c818": {
+      "first_seen": "2026-12-08T05:21:37Z",
+      "status": "queued",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "ff100fb8d3bd69df9fd2cddf": {
       "first_seen": "2026-11-22T08:54:10Z",

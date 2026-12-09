@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-08T17:01:19Z",
+    "at": "2026-12-09T02:31:46Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 8,
-    "queued": 8,
+    "prefiltered": 5,
+    "queued": 21,
     "sources_ok": 15,
-    "too_old": 4,
+    "too_old": 2,
     "warnings": 0
   },
-  "runs": 273,
+  "runs": 274,
   "seen": {
     "002fac6d4add8ed47e48eaad": {
       "first_seen": "2026-11-10T03:50:46Z",
@@ -201,6 +201,11 @@
       "first_seen": "2026-11-21T08:14:21Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/glassmail"
+    },
+    "03e1fab948d279fa707c09ea": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "03e469882f2ed05c4a9afe01": {
       "first_seen": "2026-12-07T16:25:24Z",
@@ -2007,6 +2012,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/dear-santa-2"
     },
+    "22af90b4cdc3e55d66df0ff1": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "22dbd5504c7c127899461588": {
       "first_seen": "2026-10-29T13:31:50Z",
       "status": "too_old",
@@ -2758,6 +2768,11 @@
       "status": "queued",
       "url": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "30712ccc949b5931b77a8a52": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "30796f46de906be3bc43937d": {
       "first_seen": "2026-10-06T23:21:31Z",
       "status": "queued",
@@ -2835,6 +2850,11 @@
       "first_seen": "2026-10-08T21:27:34Z",
       "status": "queued",
       "url": "https://www.theverge.com/tech/1007985/google-ai-notetaking-app-transcribe-offline?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "31c605be90e5048418f9b879": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=futuretools.io&utm_medium=newspage"
     },
     "31cb329d8f01c5a51c60a0f8": {
       "first_seen": "2026-10-21T20:18:30Z",
@@ -3374,6 +3394,11 @@
       "first_seen": "2026-10-31T00:48:08Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/30/nesformer/"
+    },
+    "3c0648487750c353f00c20f7": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/hestia"
     },
     "3c10e85f161e3d1d1b6983cc": {
       "first_seen": "2026-10-03T00:46:04Z",
@@ -4026,6 +4051,11 @@
       "first_seen": "2026-10-21T23:32:24Z",
       "status": "queued",
       "url": "https://mistral.ai/news/voxtral-3/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "47ed042ea5fda0c7913a790a": {
+      "first_seen": "2026-12-09T02:31:45Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2130453047289487732"
     },
     "4800b69e29fe5e1c7e2ad209": {
       "first_seen": "2026-10-29T13:31:50Z",
@@ -4753,6 +4783,12 @@
       "status": "queued",
       "url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "54539ccaaffbe88507683700": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/simpane"
+    },
     "545a09a6b32d789c4d5dc1c7": {
       "first_seen": "2026-11-23T12:22:03Z",
       "status": "too_old",
@@ -4795,6 +4831,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/muse-22"
     },
+    "54c7b9a41b8a2fbdca0f994a": {
+      "first_seen": "2026-12-09T02:31:45Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2130395444509323555"
+    },
     "54cf07458f95ff054992c206": {
       "first_seen": "2026-10-26T11:34:46Z",
       "status": "too_old",
@@ -4809,6 +4850,11 @@
       "first_seen": "2026-10-07T21:57:47Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "54efc532e1785e5add696d5a": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/magicpatterns"
     },
     "5500019e475bf359bba75dbe": {
       "first_seen": "2026-11-15T19:54:52Z",
@@ -4871,6 +4917,11 @@
       "first_seen": "2026-10-15T09:50:31Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/afterparty"
+    },
+    "56102aa9f99fd2aaabacb241": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/gopu"
     },
     "561a30e5490e7d073fd8c55f": {
       "first_seen": "2026-10-10T11:25:13Z",
@@ -5790,6 +5841,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/daymaker"
     },
+    "64ff7288212de32d1cd4ef35": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
     "651d064776b4a22f28dc4baa": {
       "first_seen": "2026-11-12T19:12:15Z",
       "status": "too_old",
@@ -6035,6 +6091,11 @@
       "first_seen": "2026-11-08T08:01:52Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/notchisland-2"
+    },
+    "6a3a61526202fe3f3cfa6dd7": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://openai.com/index/millennium-expands-openai-access/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "6a3c107674b90b014ba6b99d": {
       "first_seen": "2026-10-29T13:31:50Z",
@@ -7448,6 +7509,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/lancetta"
     },
+    "823f630a1bbef8a2d61e1e2e": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "8240a1c4f6ce19e3d33473ee": {
       "first_seen": "2026-10-15T09:50:31Z",
       "status": "queued",
@@ -7895,6 +7961,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kata-send"
     },
+    "8a81b4774d14f337d2b403fd": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/shotmaxxing"
+    },
     "8acaafaa437ceaceda80a67b": {
       "first_seen": "2026-10-27T22:30:09Z",
       "status": "queued",
@@ -7904,6 +7975,12 @@
       "first_seen": "2026-12-01T22:39:03Z",
       "status": "queued",
       "url": "https://grok.com/news/cursor-is-now-grok-build?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "8af779dcfa40560bde956c77": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/zo-computer"
     },
     "8b0edc8fdb04ddc5f4ef43b0": {
       "first_seen": "2026-10-03T00:46:03Z",
@@ -9084,6 +9161,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/phanera"
     },
+    "a0a25b8204adba6c188f536c": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/mito-health"
+    },
     "a0aa67ede09099363155aa61": {
       "first_seen": "2026-11-27T08:18:35Z",
       "status": "queued",
@@ -9112,10 +9195,21 @@
       "status": "queued",
       "url": "https://portal.nousresearch.com/login"
     },
+    "a10feaeae43021e5207a7dc4": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/reflex-5"
+    },
     "a11475a9ac256e01e2e73eaf": {
       "first_seen": "2026-11-14T08:55:05Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/antelog"
+    },
+    "a1317f9080247a27813da0d2": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/exaflop-by-luminal"
     },
     "a1333e0b35da945b6a10af25": {
       "first_seen": "2026-10-19T10:44:24Z",
@@ -9213,6 +9307,11 @@
       "first_seen": "2026-11-13T21:40:48Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-3900a479a63a53c832ee"
+    },
+    "a2efaa8af1e5ecc8607829f0": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/agnost-ai"
     },
     "a2f34a971cdefc3dac696a4e": {
       "first_seen": "2026-11-11T00:37:31Z",
@@ -9472,6 +9571,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-fa07864f398af211e328"
     },
+    "a79b821f91a269db9ed18012": {
+      "first_seen": "2026-12-09T02:31:45Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2130399963511501231"
+    },
     "a7af1b25656fe844c38b28aa": {
       "first_seen": "2026-11-13T00:38:28Z",
       "status": "queued",
@@ -9481,6 +9585,11 @@
       "first_seen": "2026-11-29T03:59:08Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-5d462042b36633fd0593"
+    },
+    "a7f51454dbbea5fdc0014539": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-8b5b01ea7bc3da2c426f"
     },
     "a841acebf3dd13cf6ba6f961": {
       "first_seen": "2026-11-06T15:17:29Z",
@@ -9643,6 +9752,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/trigger-dev"
     },
+    "aabea65f00ae539a16ff0462": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "aac38c41610d191c3b7fbf20": {
       "first_seen": "2026-10-14T18:00:57Z",
       "search_score": 0,
@@ -9781,6 +9895,11 @@
       "first_seen": "2026-10-19T10:44:24Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/crawlforge-mcp"
+    },
+    "adacb136c6ef6019f2275f72": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/deckbell"
     },
     "adc1c37f82fa842be02cc732": {
       "first_seen": "2026-11-20T19:16:04Z",
@@ -11213,6 +11332,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/gologin"
     },
+    "c90bb6f28bfaadd4b1c27f1c": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://www.latimes.com/california/story/2026-12-07/flurry-of-new-ai-safety-legislation-put-forward-by-california-lawmakers-at-state-level?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "c92da980962cd9fd5a2a9fff": {
       "first_seen": "2026-11-19T13:44:48Z",
       "status": "too_old",
@@ -12452,6 +12576,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/toone"
     },
+    "de77ce4ef05a038f5d1ac29b": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
     "de959bab941149a96f431c49": {
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "queued",
@@ -12487,6 +12616,11 @@
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kippy-ai"
+    },
+    "dfd262922e5828820ffa07da": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
     },
     "e001b07f22b2cbd775049f8c": {
       "first_seen": "2026-11-09T11:23:00Z",
@@ -13577,6 +13711,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/emochi-2"
     },
+    "f2faf18739a98e5007683f3f": {
+      "first_seen": "2026-12-09T02:31:43Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-f5202148f78c2612ffe7"
+    },
     "f3088a6a94e4dd3182606126": {
       "first_seen": "2026-11-13T21:40:47Z",
       "status": "queued",
@@ -14217,6 +14356,12 @@
       "first_seen": "2026-11-13T15:37:08Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kairos-18"
+    },
+    "fe8affcc1dbaac4e3bf8ee8e": {
+      "first_seen": "2026-12-09T02:31:42Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/shotik"
     },
     "fe8be4e24c1289fc24c5ab3f": {
       "first_seen": "2026-11-20T11:34:00Z",

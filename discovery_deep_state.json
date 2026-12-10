@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-10T05:58:53Z",
+    "at": "2026-12-10T22:29:33Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 7,
     "queued": 17,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 4,
     "warnings": 0
   },
-  "runs": 276,
+  "runs": 277,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -476,6 +476,12 @@
       "first_seen": "2026-10-13T23:00:42Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-20d470951bb41b38113b"
+    },
+    "079d15c71d1b43856eca112c": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tavus"
     },
     "079d3d0b66d1cbca47620df4": {
       "first_seen": "2026-11-01T13:14:08Z",
@@ -1487,6 +1493,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/mistral-7b"
     },
+    "18775450679ae1128f6add04": {
+      "first_seen": "2026-12-10T22:29:33Z",
+      "status": "queued",
+      "url": "https://bfl.ai/robotics"
+    },
     "1884408dbd46fcfc5ba0e396": {
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
@@ -2431,6 +2442,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/vybe-4"
     },
+    "29e0219dff6a168cf0c8003c": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/arena-5"
+    },
     "29e2961ad01fe1426761c81e": {
       "first_seen": "2026-10-04T17:06:51Z",
       "status": "too_old",
@@ -3075,6 +3091,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/memorias-3"
     },
+    "34abb2a240699f5cfb9a25c9": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/async-tools?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "34c28f35d971685bdb2ffdeb": {
       "first_seen": "2026-10-10T00:00:13Z",
       "status": "queued",
@@ -3104,6 +3125,12 @@
       "first_seen": "2026-11-17T17:46:23Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/link-bio"
+    },
+    "352d2583598acd6f0c5e6abe": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/dicta-2"
     },
     "352fd1a742a2b25bda6bc124": {
       "first_seen": "2026-10-05T09:33:48Z",
@@ -3458,6 +3485,12 @@
       "first_seen": "2026-10-31T00:48:08Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/30/nesformer/"
+    },
+    "3b8b9530cf513388c140c32c": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/recap-10"
     },
     "3c0648487750c353f00c20f7": {
       "first_seen": "2026-12-09T02:31:42Z",
@@ -5143,6 +5176,11 @@
       "status": "queued",
       "url": "https://sakana.ai/pc-alm/"
     },
+    "58036e273441ffd97281ad97": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/baton-10"
+    },
     "582acc501becaba4fff59638": {
       "first_seen": "2026-10-08T08:53:54Z",
       "status": "too_old",
@@ -5270,6 +5308,11 @@
       "first_seen": "2026-12-04T18:59:56Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/soduwork"
+    },
+    "5ac07e40f0e683ad0b1041e2": {
+      "first_seen": "2026-12-10T22:29:31Z",
+      "status": "queued",
+      "url": "https://www.kimi.com/en/products/kimi-app"
     },
     "5ad0b5dde58abb35c99ce02c": {
       "first_seen": "2026-10-13T18:14:14Z",
@@ -5847,6 +5890,11 @@
       "first_seen": "2026-12-04T18:59:56Z",
       "status": "queued",
       "url": "https://bfl.ai/blog/flux-3-1?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "636c24a29654ccb3abd1263e": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
     },
     "637b19621e90d68905988d73": {
       "first_seen": "2026-10-04T00:34:30Z",
@@ -6738,6 +6786,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/play-that-back"
     },
+    "730ea39da19cfef5eb40249c": {
+      "first_seen": "2026-12-10T22:29:32Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2131143940719903039"
+    },
     "731a51f25e029f95b4b0ea43": {
       "first_seen": "2026-11-03T09:27:30Z",
       "status": "too_old",
@@ -6747,6 +6800,11 @@
       "first_seen": "2026-11-12T19:12:15Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/foxpit"
+    },
+    "73a644cbcf6e69cfaaafcf27": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/kilocode"
     },
     "73a96a860aa56cb1085532d8": {
       "first_seen": "2026-10-14T18:00:57Z",
@@ -6908,6 +6966,11 @@
       "first_seen": "2026-10-08T16:25:55Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/semwright"
+    },
+    "769d1c66b1f1a389af9bd546": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/withmantle"
     },
     "76a85a6758f83530ca7d893d": {
       "first_seen": "2026-11-07T13:56:47Z",
@@ -8279,6 +8342,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/webless"
     },
+    "8d55ee741718fe061e7da41b": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/nawtara"
+    },
     "8d5dfbf72c843b77b2f7a5cb": {
       "first_seen": "2026-11-02T19:41:18Z",
       "status": "queued",
@@ -8298,6 +8366,11 @@
       "first_seen": "2026-10-30T09:55:37Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/teable-4"
+    },
+    "8dc7079dc307456ea9a8c973": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/sendmq"
     },
     "8dc761dbcef27687b8863a87": {
       "first_seen": "2026-10-06T00:46:23Z",
@@ -8346,6 +8419,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/gauth-ai-course"
+    },
+    "8ee2c7a9922fe3ac43cec91e": {
+      "first_seen": "2026-12-10T22:29:33Z",
+      "status": "queued",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
     },
     "8f0d8952b597354552ef9b26": {
       "first_seen": "2026-10-23T19:28:31Z",
@@ -8548,6 +8626,12 @@
       "first_seen": "2026-11-20T19:16:04Z",
       "status": "queued",
       "url": "https://newsletter.futurepedia.io/p/turn-claude-into-your-personal-game-studio-11-20-2026"
+    },
+    "928994023d8b05b74f315b93": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/nothing-phone-3"
     },
     "92bfb82f903c3fc9f543d4fb": {
       "first_seen": "2026-11-05T03:46:58Z",
@@ -9778,6 +9862,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-5d462042b36633fd0593"
     },
+    "a7c33247d464bedf8d17e896": {
+      "first_seen": "2026-12-10T22:29:32Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2131143945644376161"
+    },
     "a7f51454dbbea5fdc0014539": {
       "first_seen": "2026-12-09T02:31:42Z",
       "status": "queued",
@@ -9838,6 +9927,11 @@
       "first_seen": "2026-11-26T15:36:45Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/remora-6"
+    },
+    "a939309efb0561260adb4e3d": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/explore-artifacts?utm_source=futuretools.io&utm_medium=newspage"
     },
     "a93fe2026663ae7f78a95d76": {
       "first_seen": "2026-11-16T16:16:38Z",
@@ -10072,6 +10166,12 @@
       "first_seen": "2026-12-05T09:52:11Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/dockdoor-pro"
+    },
+    "ad7da2b71173bdf8093730b1": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/sky-by-skylark"
     },
     "ad7f2844a27aaa25c9715889": {
       "first_seen": "2026-11-02T09:24:17Z",
@@ -10700,6 +10800,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/cubicle-2"
     },
+    "b997fbac01957777905a29ac": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ownfeed"
+    },
     "b9a080f23ce836720250ec1d": {
       "first_seen": "2026-11-24T10:15:53Z",
       "status": "too_old",
@@ -10747,6 +10852,11 @@
       "first_seen": "2026-10-17T08:44:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/parrot-10"
+    },
+    "baa2d6f1c071b99df4bdac0d": {
+      "first_seen": "2026-12-10T22:29:30Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-ef5f16b35aec4f46ad7c"
     },
     "baa74e9a2b5edff0a19caec4": {
       "first_seen": "2026-10-06T14:08:51Z",
@@ -11864,6 +11974,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/lofi-desk-focus-relax-beats"
     },
+    "cee1e1eb2920477b005c939b": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/pocketroll-35"
+    },
     "cee8717eff88317dd48f4779": {
       "first_seen": "2026-12-03T19:29:16Z",
       "search_score": 0,
@@ -11906,6 +12022,11 @@
       "first_seen": "2026-10-22T07:30:04Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/bits-4"
+    },
+    "cf97c39479879e11e949a7db": {
+      "first_seen": "2026-12-10T22:29:30Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-15dc92d40ac252e045ec"
     },
     "cf9a17e8c858d596752872af": {
       "first_seen": "2026-10-04T17:06:51Z",
@@ -11983,6 +12104,11 @@
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/relai-agent-eval-loop"
+    },
+    "d06c6f9c307f4d53d5e83856": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/writesonic-2"
     },
     "d09fd65332f82cfcb2b3597b": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -12186,6 +12312,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/chain-exchange"
+    },
+    "d3caaaa07d543fe1c2f81d58": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/laminary"
     },
     "d3e743f9d3f3c1c1d1df3ab5": {
       "first_seen": "2026-11-30T13:26:02Z",
@@ -13609,6 +13741,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "ee684a4c19966bb44c141c54": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/crew-chief-2"
+    },
     "ee6bb2a4f1c515eca7c7cb27": {
       "first_seen": "2026-10-08T08:53:54Z",
       "status": "queued",
@@ -14023,6 +14160,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-664b99d8d1508d59e241"
     },
+    "f3ac8d550c06366590d7de98": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/global-weather-data"
+    },
     "f3bc89c06de1379c9ff9f6e4": {
       "first_seen": "2026-12-04T10:00:11Z",
       "status": "queued",
@@ -14321,6 +14463,11 @@
       "first_seen": "2026-11-09T21:33:40Z",
       "status": "queued",
       "url": "https://nvidianews.nvidia.com/news/a-message-to-our-company?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f925e302d0b52b67f881a20e": {
+      "first_seen": "2026-12-10T22:29:29Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/encore-3"
     },
     "f92d3babf75023b63f271b2e": {
       "first_seen": "2026-10-15T05:00:27Z",

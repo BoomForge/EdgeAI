@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-11T03:21:07Z",
-    "eligible": 108,
+    "at": "2026-12-11T19:58:16Z",
+    "eligible": 92,
     "evaluated": 3,
     "mode": "live",
     "new_posts": 2,
@@ -179,6 +179,11 @@
       "status": "ignored",
       "story_key": "runway-ai-image-generator-marketing-page",
       "url": "https://runway.com/product/ai-image-generator"
+    },
+    "00e3f3da27a983a3d887f08a": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/plugins"
     },
     "00f6e0cc22611c11ae4c3240": {
       "at": "2026-11-10T02:43:18Z",
@@ -1069,6 +1074,20 @@
       "status": "expired",
       "url": "https://www.anthropic.com/news/cyber-verification-program?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "10f6e7a72ed37de8e8b3e476": {
+      "at": "2026-12-11T19:58:16Z",
+      "bootstrap": false,
+      "score": 93,
+      "status": "published",
+      "story_key": "flux-3-1-video-black-forest-labs",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Black Forest Labs Blog"
+      },
+      "url": "https://bfl.ai/blog/flux-3-1-video"
+    },
     "111971c9cfb19b8bae1731d8": {
       "at": "2026-11-08T07:15:58Z",
       "status": "expired",
@@ -1683,6 +1702,11 @@
       "at": "2026-10-08T23:51:05Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11433"
+    },
+    "1a916faf4c4b83bee2b812f9": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/product/agent"
     },
     "1ac866d660fa1366abb4ba66": {
       "at": "2026-10-22T00:48:56Z",
@@ -3164,6 +3188,20 @@
       },
       "url": "https://x.com/NousResearch/status/2118840606504218775"
     },
+    "35151f7a7f4840b628df79ed": {
+      "at": "2026-12-11T19:58:09Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-gpt-63-astra-evaluation",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-7cfc6ce4cb760b4a57ee"
+    },
     "352fd1a742a2b25bda6bc124": {
       "at": "2026-10-07T19:56:51Z",
       "status": "expired",
@@ -4203,6 +4241,11 @@
       "story_key": "black-forest-labs-about-page",
       "url": "https://bfl.ai/about"
     },
+    "44d3437ca4710820d82a8bb7": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "44e50d3caaed1d38598f99d6": {
       "at": "2026-10-30T19:44:46Z",
       "status": "expired",
@@ -4297,6 +4340,11 @@
       "status": "ignored",
       "story_key": "anthropic-ai-for-science-grantees-scientific-models",
       "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "462b35ce4b1ea7c3cc08fcc7": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-eec184ca65c280471a6b"
     },
     "462e29b2bbb20705c20e46fa": {
       "at": "2026-11-26T03:13:16Z",
@@ -4828,6 +4876,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/firstrun"
     },
+    "4fb6519f08a83635b4baf99a": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://interoperable-context.org/letter?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "50768a0f18a5553b7ab558f8": {
       "at": "2026-12-05T13:50:59Z",
       "status": "expired",
@@ -5107,6 +5160,11 @@
       "at": "2026-10-24T13:39:18Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/mercury-412"
+    },
+    "549fad74b759535cd18da628": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067"
     },
     "54a565e70d5b43977dcb25ad": {
       "at": "2026-10-06T02:32:14Z",
@@ -5528,6 +5586,14 @@
       "at": "2026-10-05T07:01:46Z",
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00132"
+    },
+    "5ac07e40f0e683ad0b1041e2": {
+      "at": "2026-12-11T19:58:13Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "kimi-app-mobile-release",
+      "url": "https://www.kimi.com/en/products/kimi-app"
     },
     "5af1a93eb20fb54cb0fa4305": {
       "at": "2026-10-11T13:58:30Z",
@@ -6186,6 +6252,11 @@
       "status": "expired",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0"
     },
+    "64ff7288212de32d1cd4ef35": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
     "650a470be89f50277ccfc9b9": {
       "at": "2026-10-06T09:19:44Z",
       "status": "expired",
@@ -6327,6 +6398,11 @@
       },
       "url": "https://claude.com/resources/articles/unified-claude-enterprise?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "678a7331760b47a221ded83d": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://newsletter.futurepedia.io/p/claude-just-made-half-your-apps-pointless-12-08-2026"
+    },
     "67952d9a918d2536a7bf3b37": {
       "at": "2026-11-20T18:43:22Z",
       "bootstrap": false,
@@ -6403,6 +6479,11 @@
       },
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fsdk%2Fv0.0.93"
     },
+    "68286fc452485aad398ff68e": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "6845e22b4615bfbba695c74c": {
       "at": "2026-12-05T13:51:05Z",
       "bootstrap": false,
@@ -6430,6 +6511,11 @@
       "status": "expired",
       "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "68bd21929dd32f3558433118": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://brnrd.dev/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "68cbabc2cd02fa79182c91c3": {
       "at": "2026-10-03T18:39:51Z",
       "status": "expired",
@@ -6456,6 +6542,11 @@
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00074"
     },
+    "698bc38f9fe03a8d6d764747": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/product"
+    },
     "699595b3b94d9b754c127512": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -6471,10 +6562,20 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/jarviscore"
     },
+    "69d3dedd230c57c077a24e02": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/mcp/chatgpt"
+    },
     "69d4d9d74efa01629a6c751d": {
       "at": "2026-11-13T22:55:05Z",
       "status": "expired",
       "url": "https://openai.com/index/closing-ai-guidance-gap-education"
+    },
+    "69eb0536442c687e974aee71": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://elevenlabs.io/blog/introducing-audio-effects?utm_source=futuretools.io&utm_medium=newspage"
     },
     "69f5bd9058f87f8c2c946d7c": {
       "at": "2026-10-08T00:09:43Z",
@@ -6730,6 +6831,11 @@
       "at": "2026-10-08T05:56:53Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/spira-ai"
+    },
+    "6e720a665ec56d087e1ee869": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     "6e96a802abbc1d38b48b3319": {
       "at": "2026-11-14T16:40:33Z",
@@ -8267,6 +8373,11 @@
       "status": "expired",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1025242/openai-quietly-renames-data-centers-as-compute-campuses?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "8947925b32aeb49e379fdfc5": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13069"
+    },
     "8968235e411dff2d9ee3075d": {
       "at": "2026-12-11T03:20:56Z",
       "status": "expired",
@@ -8671,6 +8782,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool"
     },
+    "9040828b374b8c34fae420c3": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "904b342514d3f2b3dcf83993": {
       "at": "2026-12-06T19:14:45Z",
       "bootstrap": false,
@@ -8836,6 +8952,11 @@
       "at": "2026-11-06T00:09:40Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/"
+    },
+    "9398767c5810da29f43412a4": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/pricing"
     },
     "93aeea16dff0f1024992e261": {
       "at": "2026-12-02T09:30:02Z",
@@ -9677,6 +9798,11 @@
       "status": "expired",
       "url": "https://portal.nousresearch.com/login"
     },
+    "a12d7a5a375e55b4b0096bd0": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13071"
+    },
     "a1333e0b35da945b6a10af25": {
       "at": "2026-10-19T14:37:57Z",
       "bootstrap": false,
@@ -9703,6 +9829,11 @@
         "source": "Black Forest Labs Blog"
       },
       "url": "https://bfl.ai/models/flux-tools"
+    },
+    "a17d264dbceeec75a9f841c8": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13077"
     },
     "a181817ce8345f3ad63c0dce": {
       "at": "2026-11-01T19:36:49Z",
@@ -9820,6 +9951,11 @@
       "at": "2026-12-11T03:20:56Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/agnost-ai"
+    },
+    "a2f61f686c0829de18725eae": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13070"
     },
     "a30d3b60c7c6953002a1d2b3": {
       "at": "2026-12-08T22:06:52Z",
@@ -10655,6 +10791,11 @@
       "status": "expired",
       "url": "https://www.perplexity.ai/hub/blog/orchestrator-one-api-for-reliable-inference?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "b0540e481ed3c8792d861db3": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://runway.com/app-studio"
+    },
     "b0588897cce9606380c9767f": {
       "at": "2026-12-07T23:57:10Z",
       "status": "expired",
@@ -10694,6 +10835,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/22/select-styling/"
     },
+    "b0d881ef36cf0b788460b000": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13072"
+    },
     "b0fae2704c3212d2288d6145": {
       "at": "2026-10-09T21:38:57Z",
       "status": "expired",
@@ -10712,6 +10858,11 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries"
+    },
+    "b1366e9142fb5a14691a0438": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://techforce.gov/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "b15bec59cff16399bd340ec4": {
       "at": "2026-10-31T15:17:20Z",
@@ -12233,6 +12384,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/n8n-io"
     },
+    "cdcaaef1e78c8e9e20f1785b": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-914090f1d1795c402716"
+    },
     "cdda228c6f4088bb0e0b8dcf": {
       "at": "2026-10-25T19:19:10Z",
       "bootstrap": false,
@@ -12328,6 +12484,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/wavefunction"
     },
+    "cfd185a33030adc355af2b8d": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13068"
+    },
     "cfd192eda4f22e6c6e731ed7": {
       "at": "2026-11-12T07:47:01Z",
       "status": "expired",
@@ -12337,6 +12498,11 @@
       "at": "2026-11-13T02:48:14Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12233"
+    },
+    "cfe0f2ee6e233cf6e77216db": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/"
     },
     "cfe3cc0b4d0b634e68194b58": {
       "at": "2026-11-13T02:48:14Z",
@@ -13156,6 +13322,11 @@
       },
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11850"
     },
+    "dc46e336de7c12b851b2d437": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "dc9b4a0c426ddc42fdcf787a": {
       "at": "2026-11-26T03:13:16Z",
       "status": "expired",
@@ -13826,6 +13997,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-24c66a09411c45572ee4"
     },
+    "e66b8b6e6fb81aad1b94c4ac": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://x.com/NousResearch/status/2130022577032790216"
+    },
     "e68459d0678d211187c2c834": {
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
@@ -14209,6 +14385,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/8/carson-gross/"
     },
+    "ed1489c8631c87b39cf4db22": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
     "ed36a6f663ddfbb00cf66c5e": {
       "at": "2026-11-30T22:56:50Z",
       "bootstrap": false,
@@ -14400,6 +14581,11 @@
       "at": "2026-10-22T19:22:03Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/call4me"
+    },
+    "f0a959daf0045116f5b8dfb7": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/pomelli-features-update/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "f0eaec654f7f1f43621c2bdd": {
       "at": "2026-10-03T05:49:31Z",
@@ -15218,6 +15404,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12987"
     },
+    "ff0ccbb5afc1b8410d85c818": {
+      "at": "2026-12-11T19:58:05Z",
+      "status": "expired",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "ff14400f2913b0a2ac034ce7": {
       "at": "2026-11-08T18:57:30Z",
       "status": "expired",
@@ -15953,6 +16144,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Updates Benchmark Leaderboard with GPT-6.2 and Gemini 4 Series Evaluations",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-changelog-gpt-63-astra-evaluation": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-gpt-63-astra-evaluation.jpg",
+      "last_updated": "2026-12-11T19:58:09Z",
+      "post_id": "4211986910916615836",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-benchmarks-openai.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-7cfc6ce4cb760b4a57ee"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Benchmarks OpenAI GPT-6.3 Astra Across Multiple Operating Tiers",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -17622,6 +17834,27 @@
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 95,
         "source": "ElevenLabs Research"
+      }
+    },
+    "flux-3-1-video-black-forest-labs": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/flux-3-1-video-black-forest-labs.jpg",
+      "last_updated": "2026-12-11T19:58:16Z",
+      "post_id": "1824500341970210599",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/black-forest-labs-launches-flux-31_01320031900.html",
+      "score": 93,
+      "source_image_source": "Black Forest Labs Blog",
+      "source_image_url": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+      "source_urls": [
+        "https://bfl.ai/blog/flux-3-1-video"
+      ],
+      "status": "CONFIRMED",
+      "title": "Black Forest Labs Launches FLUX 3.1 Video with Multi-Reference Capabilities and #1 Benchmark Ranking",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Black Forest Labs Blog"
       }
     },
     "flux-3-image-klein-black-forest-labs": {

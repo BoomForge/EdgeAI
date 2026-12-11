@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-09T21:48:08Z",
-    "eligible": 97,
-    "evaluated": 4,
+    "at": "2026-12-11T03:21:07Z",
+    "eligible": 108,
+    "evaluated": 3,
     "mode": "live",
-    "new_posts": 1,
+    "new_posts": 2,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -587,6 +587,11 @@
       "status": "expired",
       "url": "https://microsoft.ai/news/introducing-mai-image-2-7/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "08008d12659109eb3d74d282": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/jolt-4"
+    },
     "083497c77c319f0c4b6fea7a": {
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
@@ -619,6 +624,11 @@
       "at": "2026-11-06T14:38:58Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/hira"
+    },
+    "092eb7f6e8c3904fc1c9bd16": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13050"
     },
     "094171d39ea0a0a02c6af419": {
       "at": "2026-10-24T01:10:15Z",
@@ -3668,6 +3678,11 @@
       "story_key": "llamacpp-b11720-non-contiguous-sum",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11720"
     },
+    "3c8e42a7c31f40c7728da377": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    },
     "3c91420321246cde23825f54": {
       "at": "2026-10-28T23:38:20Z",
       "bootstrap": false,
@@ -3754,6 +3769,11 @@
       "status": "ignored",
       "story_key": "pillsbury-openai-customer-story-2026",
       "url": "https://openai.com/business/customer-stories/pillsbury"
+    },
+    "3e6a9f1e3397efe58c491290": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/postatron"
     },
     "3e83ebb43ea3be9e12e61969": {
       "at": "2026-10-05T07:01:46Z",
@@ -5111,6 +5131,11 @@
       "at": "2026-10-11T00:57:13Z",
       "status": "expired",
       "url": "https://blog.google/innovation-and-ai/technology/ai/playground-experimental-gaming-platform/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "54efc532e1785e5add696d5a": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/magicpatterns"
     },
     "5500019e475bf359bba75dbe": {
       "at": "2026-11-15T20:21:45Z",
@@ -7082,6 +7107,11 @@
       "status": "expired",
       "url": "https://www.anthropic.com/news/roadshow-launch?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "7531d58df5c804558be7b771": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056"
+    },
     "7580d329b8685f4855204607": {
       "at": "2026-11-22T22:09:24Z",
       "status": "expired",
@@ -7677,6 +7707,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-adb2cf6b75991c09a664"
     },
+    "80a0587e11304020bc77a7df": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13084"
+    },
     "80b2fec4b1002d8816f9f649": {
       "at": "2026-10-05T07:01:46Z",
       "status": "expired",
@@ -8232,6 +8267,11 @@
       "status": "expired",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1025242/openai-quietly-renames-data-centers-as-compute-campuses?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "8968235e411dff2d9ee3075d": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    },
     "899eaf96e48ff7db172e45ee": {
       "at": "2026-12-07T01:24:33Z",
       "status": "expired",
@@ -8513,6 +8553,20 @@
         "source": "Qwen Blog"
       },
       "url": "https://qwenlm.github.io/blog/page/2/"
+    },
+    "8e6b1c07d0ac437b58100fde": {
+      "at": "2026-12-11T03:21:07Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "openai-mazda-astra-automotive-design",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
+        "source": "OpenAI News"
+      },
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
     },
     "8ea075c86dbcdcf840cab883": {
       "at": "2026-11-07T06:23:46Z",
@@ -8901,6 +8955,11 @@
       },
       "url": "https://openrouter.ai/rankings#edgeai-268bd4d32477e62ffe5f"
     },
+    "9570162cc98cf10e45bb76aa": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044"
+    },
     "95906daec5e1d3b16f3d17c9": {
       "at": "2026-12-05T13:50:59Z",
       "status": "expired",
@@ -9264,6 +9323,11 @@
       },
       "url": "https://openai.com/index/asana-browser-agent"
     },
+    "9c2a900d50a2f11e0510afb3": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
     "9c31c15969a0389f5c8b359f": {
       "at": "2026-10-09T10:27:28Z",
       "status": "expired",
@@ -9291,6 +9355,11 @@
       "status": "ignored",
       "story_key": "llm-echo-0-5",
       "url": "https://simonwillison.net/2026/Oct/18/llm-echo/"
+    },
+    "9d613605809dcd2854fec26f": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13054"
     },
     "9d77b23d2cd4a15f0f4308dc": {
       "at": "2026-10-06T02:32:14Z",
@@ -9746,6 +9815,11 @@
         "source": "OpenRouter Rankings"
       },
       "url": "https://openrouter.ai/rankings#edgeai-3900a479a63a53c832ee"
+    },
+    "a2efaa8af1e5ecc8607829f0": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/agnost-ai"
     },
     "a30d3b60c7c6953002a1d2b3": {
       "at": "2026-12-08T22:06:52Z",
@@ -11077,6 +11151,14 @@
       "story_key": "ac-bridge-claude-code-notifications",
       "url": "https://www.producthunt.com/products/ac-bridge"
     },
+    "baa2d6f1c071b99df4bdac0d": {
+      "at": "2026-12-11T03:21:00Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-ef5f16b35aec4f46ad7c"
+    },
     "baaecd55ff1b9309669cdf67": {
       "at": "2026-10-17T12:29:59Z",
       "bootstrap": false,
@@ -11151,6 +11233,20 @@
       "at": "2026-12-07T01:24:33Z",
       "status": "expired",
       "url": "https://www.anthropic.com/research/wellbeing-ai-use?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "bbb36aff549f046a65f482a5": {
+      "at": "2026-12-11T03:21:03Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-calendarbench-v0-1-launch",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-4d3853597218cd094f02"
     },
     "bbce3dc142bd248c203635dc": {
       "at": "2026-11-20T10:19:30Z",
@@ -11465,6 +11561,11 @@
         "source": "Artificial Analysis Changelog"
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-3ba4700c9f09b5fe658a"
+    },
+    "c1172191f043c57f3af3cf4c": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
     },
     "c120cab78df424d9f339ff6c": {
       "at": "2026-12-04T07:50:29Z",
@@ -12083,6 +12184,11 @@
       "status": "ignored",
       "story_key": "llamacpp-b11642-prompt-cache-optimization",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11642"
+    },
+    "cc3c5bc5abdedd070d9c4f78": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040"
     },
     "cc5f25cf3bf3fbac9cb62cfd": {
       "at": "2026-12-05T21:35:56Z",
@@ -12855,6 +12961,11 @@
       "story_key": "minimax-investor-relations-news-page",
       "url": "https://www.minimax.io/news"
     },
+    "d8e657b2dcb0d0d273a37340": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0"
+    },
     "d8f0f010d646003cb912c3ab": {
       "at": "2026-10-03T04:44:19Z",
       "bootstrap": true,
@@ -12912,6 +13023,11 @@
       "at": "2026-11-27T22:40:15Z",
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2125321517064171629"
+    },
+    "d9c2527e6dc125b35b2f3c68": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "d9e485b409fe8517ac6e3a5b": {
       "at": "2026-10-09T03:09:41Z",
@@ -13555,6 +13671,11 @@
       "status": "expired",
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "e47b15ed7e46c62f22f3ffc1": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13048"
+    },
     "e47b399eb3be487eb6702724": {
       "at": "2026-10-23T01:00:32Z",
       "status": "expired",
@@ -13615,6 +13736,11 @@
       "at": "2026-11-29T02:02:13Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/whipdesk"
+    },
+    "e5410a65f9782ba4c28a6eb2": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13053"
     },
     "e55265af33923ffb0e86d403": {
       "at": "2026-10-31T22:41:57Z",
@@ -14264,6 +14390,11 @@
       "at": "2026-10-25T06:58:10Z",
       "status": "expired",
       "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f0768c86437794dbdbf16c77": {
+      "at": "2026-12-11T03:20:56Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/"
     },
     "f09ae79bc02abf8089372192": {
       "at": "2026-10-22T19:22:03Z",
@@ -15650,6 +15781,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Updates: GPT-6.1 Sol, Claude Sonnet 5.5, and Gemini 4 Argon Ranks",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-calendarbench-v0-1-launch": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-calendarbench-v0-1-launch.jpg",
+      "last_updated": "2026-12-11T03:21:03Z",
+      "post_id": "1132623645367114790",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-launches-aa.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-4d3853597218cd094f02"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Launches AA-CalendarBench v0.1 to Evaluate Executive Assistant Capabilities",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -21035,6 +21187,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 96,
+        "source": "OpenAI News"
+      }
+    },
+    "openai-mazda-astra-automotive-design": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openai-mazda-astra-automotive-design.jpg",
+      "last_updated": "2026-12-11T03:21:07Z",
+      "post_id": "2649774743358365505",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/openai-and-mazda-detail-astra-ai-agents.html",
+      "score": 88,
+      "source_image_source": "OpenAI News",
+      "source_image_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
+      "source_urls": [
+        "https://openai.com/index/mazda-openai-automotive-design-astra"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenAI and Mazda Detail 'Astra' AI Agents for Automotive Engineering and Aerodynamics",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
         "source": "OpenAI News"
       }
     },

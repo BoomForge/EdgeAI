@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-10T11:21:15Z",
+    "at": "2026-12-11T04:31:43Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 37,
+    "prefiltered": 6,
+    "queued": 26,
     "sources_ok": 29,
     "too_old": 0,
     "warnings": 2
   },
-  "runs": 279,
+  "runs": 280,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -776,6 +776,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.33197"
     },
+    "0c041e829714f0ad9529c316": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/googlebook-indie-games/"
+    },
     "0c104b38ac56f20fd3f039dc": {
       "first_seen": "2026-11-02T10:42:42Z",
       "status": "queued",
@@ -940,6 +945,11 @@
       "first_seen": "2026-11-12T19:07:15Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12320"
+    },
+    "0e4c77065862f3ca950d41dd": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13154"
     },
     "0e656cd0c22ece8396e37727": {
       "first_seen": "2026-10-06T06:32:50Z",
@@ -1222,6 +1232,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11382"
     },
+    "120c00c665e61361b2172e37": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145"
+    },
     "121946e928c2e8a76d631a91": {
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
@@ -1477,6 +1492,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.24971"
     },
+    "14f8043db451c29fcfa0821c": {
+      "first_seen": "2026-12-11T04:31:37Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0"
+    },
     "1506904bb8bf0601ee4fac21": {
       "first_seen": "2026-10-24T21:41:08Z",
       "status": "queued",
@@ -1496,6 +1516,11 @@
       "first_seen": "2026-12-09T23:12:29Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.12073"
+    },
+    "1543cfd0a07057ae621dbda6": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13186"
     },
     "15811ccb0e51d72e4df42f7a": {
       "first_seen": "2026-11-07T18:51:42Z",
@@ -1616,6 +1641,11 @@
       "first_seen": "2026-10-03T00:46:17Z",
       "status": "too_old",
       "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.24"
+    },
+    "17374fe56ecf91b39a0492a8": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146"
     },
     "173b2ddf9d58603a17345ad9": {
       "first_seen": "2026-10-24T16:57:11Z",
@@ -2601,6 +2631,11 @@
       "status": "queued",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.6"
     },
+    "248208e19329cc1e6dd9709e": {
+      "first_seen": "2026-12-11T04:31:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.30"
+    },
     "24af17d4f6e9c01a93768de2": {
       "first_seen": "2026-12-09T23:12:28Z",
       "status": "queued",
@@ -2741,6 +2776,11 @@
       "first_seen": "2026-11-05T14:19:43Z",
       "status": "queued",
       "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
+    },
+    "262bf506e3e1dae9622e476f": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://openai.com/policies/au-privacy-information"
     },
     "262e31703e1026a9f4c8bbc7": {
       "first_seen": "2026-10-15T10:18:29Z",
@@ -3395,6 +3435,12 @@
       "first_seen": "2026-11-06T01:38:46Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12138"
+    },
+    "2ffb2d4390ec3e1f250c6a18": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
     },
     "2ffd747d4cc71821fc6ce12b": {
       "first_seen": "2026-11-23T10:28:48Z",
@@ -4184,6 +4230,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/products/education/world-teachers-day-2026/"
     },
+    "3b555ebe20d63c4832d4db65": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13152"
+    },
     "3b619d92e1d85683d4ee7d65": {
       "first_seen": "2026-12-09T23:12:49Z",
       "status": "queued",
@@ -4248,6 +4299,11 @@
       "first_seen": "2026-10-06T19:03:40Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11445"
+    },
+    "3c60b89de574f0c9d9145ff0": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13156"
     },
     "3c7ad66c425f89b091210eaf": {
       "first_seen": "2026-10-04T12:33:55Z",
@@ -4547,6 +4603,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.06883"
     },
+    "4009cd96dd72937025034d39": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
     "400b7781ac0b129b03b8b002": {
       "first_seen": "2026-10-26T11:16:07Z",
       "status": "queued",
@@ -4656,6 +4717,11 @@
       "first_seen": "2026-10-27T06:24:40Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.33052"
+    },
+    "41662e5aecd5b067d63cb06e": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     "4177dd396b829115cf745a48": {
       "first_seen": "2026-11-02T20:30:37Z",
@@ -5124,6 +5190,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.07065"
     },
+    "478623b583fdfdd4bc026ff4": {
+      "first_seen": "2026-12-11T04:31:20Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2"
+    },
     "479477b7e2144e1cca5e3518": {
       "first_seen": "2026-11-18T12:14:24Z",
       "status": "queued",
@@ -5148,6 +5219,11 @@
       "first_seen": "2026-12-09T07:56:45Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13119"
+    },
+    "482f2350fe5c1fb22e3523e7": {
+      "first_seen": "2026-12-11T04:31:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0-dev.1"
     },
     "4841ec6bc1c79ed8324ffc3d": {
       "first_seen": "2026-10-23T04:34:34Z",
@@ -5355,6 +5431,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.17671"
     },
+    "4ade107c4fc2c32d5cb866c3": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/grow-with-google/american-medical-association-ai-certificate/"
+    },
     "4b185b4114ecd186618d067d": {
       "first_seen": "2026-10-23T04:34:42Z",
       "status": "queued",
@@ -5399,6 +5480,12 @@
       "first_seen": "2026-11-21T12:29:15Z",
       "status": "queued",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0"
+    },
+    "4be56320e7d718738c08670a": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products/ads-commerce/demand-gen-drop-december-2026/"
     },
     "4bea592884744b0da6f636f8": {
       "first_seen": "2026-11-17T13:40:36Z",
@@ -5519,6 +5606,11 @@
       "first_seen": "2026-10-28T07:28:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.36184"
+    },
+    "4d5c747c08844f016be7fbdd": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
     },
     "4d5ea68368124bc34c0901de": {
       "first_seen": "2026-11-18T20:41:26Z",
@@ -6356,6 +6448,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.13798"
     },
+    "58d6a3df32f5be089a166070": {
+      "first_seen": "2026-12-11T04:31:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.2"
+    },
     "58da586369f33999eb920dc2": {
       "first_seen": "2026-11-19T01:59:54Z",
       "status": "queued",
@@ -6948,6 +7045,11 @@
       "first_seen": "2026-11-13T21:37:03Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.8"
+    },
+    "61d5a08f214970a09b676654": {
+      "first_seen": "2026-12-11T04:31:18Z",
+      "status": "queued",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.2"
     },
     "61d90717669ce5b05c4e8c27": {
       "first_seen": "2026-10-20T05:16:11Z",
@@ -8692,6 +8794,12 @@
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/"
     },
+    "7a66fed6405e20371f45d368": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/"
+    },
     "7a765cf2b605934d9943d32f": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -8978,6 +9086,11 @@
       "first_seen": "2026-10-15T05:40:20Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.18877"
+    },
+    "7ece8811cec0e5df6c6ca048": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     "7ee4ca37828a8878fc22ec15": {
       "first_seen": "2026-10-19T16:56:03Z",
@@ -10471,6 +10584,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12619"
     },
+    "9327a27d1fd5aec0d6a79f16": {
+      "first_seen": "2026-12-11T04:31:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0-rc.2"
+    },
     "9338dc45c6a452d39ca8dc50": {
       "first_seen": "2026-10-21T05:49:09Z",
       "status": "queued",
@@ -11791,6 +11909,11 @@
       "status": "queued",
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
     },
+    "a4370d0fc0a3903f49fae865": {
+      "first_seen": "2026-12-11T04:31:37Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4"
+    },
     "a476063f8ae2910ffc4f0d11": {
       "first_seen": "2026-12-03T12:02:12Z",
       "search_score": 0,
@@ -12787,6 +12910,12 @@
       "first_seen": "2026-10-09T06:41:17Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.10782"
+    },
+    "b2c90614b5e44038f5dceffa": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     "b2d7068daec6581007fd1b01": {
       "first_seen": "2026-10-14T15:16:35Z",
@@ -13794,6 +13923,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11804"
     },
+    "c15557a487854abf1da56261": {
+      "first_seen": "2026-12-11T04:31:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13150"
+    },
     "c16ffac51e53eb09253985d3": {
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
@@ -14541,6 +14675,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11418"
     },
+    "cb97825bf01ead3857b74187": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
     "cba1491e88259cb2c1ccf734": {
       "first_seen": "2026-10-20T05:16:36Z",
       "status": "queued",
@@ -14801,6 +14940,11 @@
       "first_seen": "2026-11-03T10:03:35Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40906"
+    },
+    "cf030aa2cfc262793e890312": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
     },
     "cf2b3d085da702ce2351401d": {
       "first_seen": "2026-11-18T12:14:24Z",
@@ -15600,6 +15744,12 @@
       "first_seen": "2026-10-19T04:18:13Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22373"
+    },
+    "da98d010a0f8efccac114e46": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
     },
     "daa3e6b2206dc39fb21fc825": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -16843,6 +16993,11 @@
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.42.0"
     },
+    "ebabe5b2d0a706bd80d88e54": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+    },
     "ebb413cc5359756bf9234b81": {
       "first_seen": "2026-10-07T02:28:18Z",
       "status": "queued",
@@ -17623,6 +17778,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.00006"
     },
+    "f6d525796b698011e6aa082a": {
+      "first_seen": "2026-12-11T04:31:34Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta"
+    },
     "f6e9a3b13d6f1fdcbd96ebc7": {
       "first_seen": "2026-11-12T19:07:15Z",
       "status": "queued",
@@ -18005,6 +18165,12 @@
       "first_seen": "2026-12-05T21:47:47Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017"
+    },
+    "fb9e95f2c6a9231ec28d346a": {
+      "first_seen": "2026-12-11T04:31:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/"
     },
     "fbaa86a829ad59fd10c58d01": {
       "first_seen": "2026-11-04T23:45:55Z",

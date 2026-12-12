@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-11T21:24:36Z",
+    "at": "2026-12-12T11:29:50Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 59,
-    "sources_ok": 31,
+    "prefiltered": 0,
+    "queued": 8,
+    "sources_ok": 26,
     "too_old": 0,
-    "warnings": 0
+    "warnings": 5
   },
-  "runs": 281,
+  "runs": 282,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3828,6 +3828,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.20860"
     },
+    "34b50aafe4111aa0ca3217e4": {
+      "first_seen": "2026-12-12T11:29:42Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.114.0-rc.3"
+    },
     "34b676d5827d19005fdcbcbf": {
       "first_seen": "2026-11-09T14:19:20Z",
       "status": "queued",
@@ -6107,6 +6112,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12557"
     },
+    "5394e7f26c40f87f0c4e6fe3": {
+      "first_seen": "2026-12-12T11:29:45Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1"
+    },
     "53d809d7420a3923e8bad7c3": {
       "first_seen": "2026-11-19T01:59:54Z",
       "status": "queued",
@@ -6297,6 +6307,11 @@
       "first_seen": "2026-10-21T11:25:25Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.103.7"
+    },
+    "56333e0cbba5454fe5198196": {
+      "first_seen": "2026-12-12T11:29:42Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.3"
     },
     "5633ac0815d3b59e4394990a": {
       "first_seen": "2026-10-12T09:23:59Z",
@@ -7835,6 +7850,11 @@
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.07173"
+    },
+    "6a036608d746c1815d7c6fc3": {
+      "first_seen": "2026-12-12T11:29:43Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta"
     },
     "6a237e47fa41bdd1b3e89988": {
       "first_seen": "2026-12-10T11:20:44Z",
@@ -12132,6 +12152,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/devices/pixel/international-repair-day-2026/"
     },
+    "a4e5f28f37b11beb35682f9d": {
+      "first_seen": "2026-12-12T11:29:42Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.5"
+    },
     "a4e86beceab7656ec5010edc": {
       "first_seen": "2026-12-09T07:56:39Z",
       "status": "queued",
@@ -14099,6 +14124,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12230"
     },
+    "c0a538e30a1f2815f9cdd797": {
+      "first_seen": "2026-12-12T11:29:45Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9"
+    },
     "c0b047b9a3aad00af5fdc729": {
       "first_seen": "2026-10-27T06:24:40Z",
       "status": "queued",
@@ -15186,6 +15216,11 @@
       "first_seen": "2026-12-11T04:31:11Z",
       "status": "queued",
       "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    "cf15bcedee2978f9ff064a30": {
+      "first_seen": "2026-12-12T11:29:45Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1"
     },
     "cf2b3d085da702ce2351401d": {
       "first_seen": "2026-11-18T12:14:24Z",
@@ -16920,6 +16955,11 @@
       "first_seen": "2026-10-08T07:31:18Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.09132"
+    },
+    "e6c7cc9fc2ba7bb1578c5286": {
+      "first_seen": "2026-12-12T11:29:29Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209"
     },
     "e6e1d2a9f0a4e91a5d1f2129": {
       "first_seen": "2026-10-06T19:03:32Z",

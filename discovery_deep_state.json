@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-11T11:49:26Z",
+    "at": "2026-12-12T05:47:25Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 11,
-    "queued": 21,
+    "prefiltered": 1,
+    "queued": 10,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 278,
+  "runs": 279,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -130,6 +130,11 @@
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Sep/29/photo-scrubber/"
+    },
+    "0248205d9d073d2f221e5744": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/hronika"
     },
     "0265c8584040ad75fdd47a4a": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -638,6 +643,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4e0e1f92fd6c13e5a423"
     },
+    "09fd0368f651ff388312bcc2": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://www.businesswire.com/news/home/20261210566666/en/HYPRLABS-Introduces-Roobot-the-Worlds-First-Robo-Courier.?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "09ff813956f26f99df3f1e0a": {
       "first_seen": "2026-11-11T22:18:56Z",
       "status": "too_old",
@@ -1051,6 +1061,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/sitesolide"
     },
+    "1179d2743b499efc04baa2c7": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "117ed46958db2269505be681": {
       "first_seen": "2026-11-27T18:22:18Z",
       "status": "queued",
@@ -1379,6 +1394,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/kestrix"
+    },
+    "169b973def00372eb9e88e62": {
+      "first_seen": "2026-12-12T05:47:25Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2131501817972580595"
     },
     "16a30527ab41fa506f92501c": {
       "first_seen": "2026-10-20T19:29:47Z",
@@ -3854,6 +3874,12 @@
       "first_seen": "2026-11-11T15:31:33Z",
       "status": "queued",
       "url": "https://runway.com/research/praxis-1-video-pretraining-to-robot-control"
+    },
+    "415f19976028e53a7379ba17": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/nitrobase-2"
     },
     "41625591abfe53de1f2e0694": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -6451,6 +6477,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/mystonie"
     },
+    "6c564ee79c6e5f9e55a615d7": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://newsletter.futurepedia.io/p/one-message-builds-your-whole-product-launch-in-claude-12-11-2026"
+    },
     "6c9a3778997db3fc25b1b0b9": {
       "first_seen": "2026-10-27T12:46:49Z",
       "search_score": 0,
@@ -6659,6 +6690,11 @@
       "first_seen": "2026-12-03T19:29:15Z",
       "status": "queued",
       "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "707a0e7a277bf1223e060062": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-71b62cd54deb2f5aea90"
     },
     "70854a1bed34b3cacc1fe125": {
       "first_seen": "2026-11-24T10:15:55Z",
@@ -7015,6 +7051,11 @@
       "first_seen": "2026-11-29T13:15:59Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/deskvac"
+    },
+    "7618a72c6d5b7c6c063d938e": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "764b4d74269fdfeb97f2ec7f": {
       "first_seen": "2026-10-29T00:27:44Z",
@@ -8684,6 +8725,11 @@
       "status": "queued",
       "url": "https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "921bd3f501f17f11b29fbf1b": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
     "9220d05373e0560f0f50f1a5": {
       "first_seen": "2026-10-29T13:31:50Z",
       "search_score": 0,
@@ -9803,6 +9849,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-cd070dfc6907242d4a56"
     },
+    "a46918d3e3745bc9f043c50c": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage"
+    },
     "a48e52007960d5cfdfe36b4d": {
       "first_seen": "2026-10-21T20:18:30Z",
       "status": "queued",
@@ -10328,6 +10379,11 @@
       "first_seen": "2026-11-07T13:56:47Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/instagram"
+    },
+    "ae38039f4e20e6cc981fa7c6": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/upcycle"
     },
     "ae5cd00a09a429d2c09d4ed3": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -10947,6 +11003,11 @@
       "first_seen": "2026-10-07T16:48:32Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/supademo"
+    },
+    "ba4a52074ba011041080464e": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
     },
     "ba6a68a6b3ae38bb6c4d3999": {
       "first_seen": "2026-11-27T08:18:32Z",
@@ -11571,6 +11632,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/onepin"
     },
+    "c470a7e477d46f39815ad079": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-486eda6c8dbd5fe555a1"
+    },
     "c481d10065232f116ebaa915": {
       "first_seen": "2026-11-26T15:36:45Z",
       "status": "too_old",
@@ -12104,6 +12170,11 @@
       "first_seen": "2026-11-19T13:44:48Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/source-public-beta"
+    },
+    "ceabf40805ab1a5b5cc102f3": {
+      "first_seen": "2026-12-12T05:47:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
     },
     "cedba4053a6c1e5a270aedde": {
       "first_seen": "2026-10-07T09:23:03Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-12T05:47:25Z",
+    "at": "2026-12-12T21:06:09Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 1,
-    "queued": 10,
+    "queued": 5,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 14,
     "warnings": 0
   },
-  "runs": 279,
+  "runs": 280,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -897,6 +897,12 @@
       "first_seen": "2026-11-05T03:46:59Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-3277b007c832cbacb9e7"
+    },
+    "0edbd5169923e16e0314eaab": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/poko"
     },
     "0ef9150d64f8dd2ccc3f6ea9": {
       "first_seen": "2026-10-24T11:25:53Z",
@@ -1858,6 +1864,11 @@
       "status": "queued",
       "url": "https://openai.com/index/introducing-chatgpt-wallet/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "1dfb508fb9a0f1ae4659a610": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/amazon-trainium3sr"
+    },
     "1e07eed3568eeac1c1495f37": {
       "first_seen": "2026-10-06T00:46:26Z",
       "status": "queued",
@@ -2070,6 +2081,11 @@
       "first_seen": "2026-11-02T01:54:06Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/1/delete-uv-lock-first/"
+    },
+    "21c50156526fa886a7c2c136": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/floodlight"
     },
     "21e86ba4278f1f541078a56d": {
       "first_seen": "2026-11-18T23:10:00Z",
@@ -3606,6 +3622,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ownkube"
     },
+    "3d3acd04a3495e2709d5ff89": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/echoes-4"
+    },
     "3d4362e82edd89613db72579": {
       "first_seen": "2026-10-16T14:48:14Z",
       "status": "queued",
@@ -3621,6 +3642,11 @@
       "first_seen": "2026-11-25T23:13:15Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-18e775d48c107d12fe39"
+    },
+    "3d705e3e9a984dd4b4d279d5": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-0369a86b942bf2d2c7f1"
     },
     "3d8a5abd6a048d9c44217e9d": {
       "first_seen": "2026-10-21T23:32:25Z",
@@ -3848,6 +3874,11 @@
       "first_seen": "2026-11-17T00:23:43Z",
       "status": "queued",
       "url": "https://openai.com/index/science-at-the-frontier/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "40eab7249f220d178a19eed0": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/soloriff"
     },
     "4104450b512f4e78f61ce3a5": {
       "first_seen": "2026-11-09T11:23:00Z",
@@ -4686,6 +4717,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/figschema"
     },
+    "4f6d077005a903bf492bf404": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/kanasensei"
+    },
     "4f6deb292a685b70a5b488b9": {
       "first_seen": "2026-12-05T18:45:15Z",
       "status": "queued",
@@ -5152,6 +5188,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/quello"
+    },
+    "56676511614ffac21c93e308": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/wenya"
     },
     "5682248e8407fd20d8f0dd51": {
       "first_seen": "2026-11-05T11:39:14Z",
@@ -7093,6 +7134,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/speechshield"
     },
+    "76cab586f6e1a0157d8a4e94": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/pocket-clear-2"
+    },
     "76d96ad270232567da5f98cd": {
       "first_seen": "2026-11-05T19:03:52Z",
       "status": "queued",
@@ -7968,6 +8014,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/iland"
     },
+    "8576d49a6a183d2edf605163": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tappla"
+    },
     "857f7306b220f7ec160e5b96": {
       "first_seen": "2026-12-02T17:53:05Z",
       "status": "queued",
@@ -8184,6 +8235,11 @@
       "first_seen": "2026-10-24T11:25:53Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/shedi"
+    },
+    "887304b7d61227d0dfcb724f": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/veinote"
     },
     "8885d01a75aa67aa3163ce4d": {
       "first_seen": "2026-11-21T08:14:21Z",
@@ -8998,6 +9054,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/review-2"
     },
+    "965c9ed6b2438a26a056def3": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/athletica-3"
+    },
     "967141e571a3a88a0b6520bf": {
       "first_seen": "2026-11-11T22:18:56Z",
       "status": "queued",
@@ -9084,6 +9145,11 @@
       "first_seen": "2026-11-18T23:10:03Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2123145750833995878"
+    },
+    "976d0abb6f1b234925fccae7": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/bugsnap-2"
     },
     "9792fbb896fe9c609a4d8fd9": {
       "first_seen": "2026-10-29T13:31:50Z",
@@ -9447,6 +9513,11 @@
       "status": "queued",
       "url": "https://commandline.microsoft.com/microsoft-decision-1-model-foundry/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "9eaaa409e2e243c85fc9e7c4": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla"
+    },
     "9ec8824fd5232b29da3792d9": {
       "first_seen": "2026-10-05T09:33:48Z",
       "search_score": 1,
@@ -9715,6 +9786,11 @@
       "first_seen": "2026-10-20T00:43:53Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/19/my-obituary-for-programming/"
+    },
+    "a2b5deb4e6d2cc0ba2ff9f3b": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/weaver-5"
     },
     "a2c09d89bd7192ee9929849f": {
       "first_seen": "2026-10-21T11:41:37Z",
@@ -11573,6 +11649,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-1a009c9a3574bc845b12"
     },
+    "c3a7f86a12ebfcd2ba0a9edd": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/roma-2"
+    },
     "c3bec018c3a31699ea1bb5f6": {
       "first_seen": "2026-12-04T10:00:12Z",
       "search_score": 0,
@@ -12108,6 +12189,11 @@
       "status": "queued",
       "url": "https://runway.com/research/how-real-time-video-generation-is-changing-online-interaction"
     },
+    "cd96e30169a4c93ee93d20de": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-d4bdf2f600ce3fe72c56"
+    },
     "cdbb275ae6e5ca393f16efeb": {
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "queued",
@@ -12537,6 +12623,11 @@
       "first_seen": "2026-11-30T13:26:02Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/aeosome"
+    },
+    "d3fde5e85109569fdcd7caf7": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/sonura"
     },
     "d43019accfd19e1ed1c4ed4b": {
       "first_seen": "2026-10-06T00:46:21Z",
@@ -13030,6 +13121,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/lexi-s-world"
+    },
+    "dc8aabbe0f651e823b641474": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/horin"
     },
     "dc94f0ad092e5a022204f6b3": {
       "first_seen": "2026-10-07T16:48:32Z",
@@ -14632,6 +14728,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/microsoft-maia-300"
+    },
+    "f82a5c41aa88fd43fd7f0020": {
+      "first_seen": "2026-12-12T21:06:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/snapdraw"
     },
     "f8337d5201ca41f6b38e2a43": {
       "first_seen": "2026-10-06T06:55:27Z",

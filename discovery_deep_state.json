@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-12T21:06:09Z",
+    "at": "2026-12-13T09:07:06Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 5,
+    "prefiltered": 4,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 14,
+    "too_old": 13,
     "warnings": 0
   },
-  "runs": 280,
+  "runs": 281,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -699,6 +699,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/zetdva"
+    },
+    "0b0742d943939bcbdb2949b3": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/lockview"
     },
     "0b14f5d4624747b04a15c479": {
       "first_seen": "2026-10-22T07:30:04Z",
@@ -1614,6 +1620,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/snuggly"
     },
+    "19937fb87dffcfbcd953addb": {
+      "first_seen": "2026-12-13T09:07:02Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-6be8dcdc21c95220d112"
+    },
     "199edccf21e1dcd4af638048": {
       "first_seen": "2026-10-14T07:31:56Z",
       "search_score": 0,
@@ -1858,6 +1869,11 @@
       "first_seen": "2026-11-30T13:26:02Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/episode-2"
+    },
+    "1de160fdef697ea04daf286c": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/worktada"
     },
     "1dee3ad71d1bf8c3cc1140e9": {
       "first_seen": "2026-11-13T21:40:47Z",
@@ -2515,6 +2531,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/cloud-releases"
+    },
+    "2a2ebdc108f2d70ca05d9002": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/localbrief"
     },
     "2a365dbc41ce0bd3dde73c3a": {
       "first_seen": "2026-12-01T22:39:04Z",
@@ -3901,6 +3922,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2116402350680420626"
     },
+    "4137dd6a59252824637ed980": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/scrubimail"
+    },
     "4159103a9ba7d00b190d7e48": {
       "first_seen": "2026-11-11T15:31:33Z",
       "status": "queued",
@@ -4543,6 +4569,11 @@
       "first_seen": "2026-10-07T16:48:32Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/7/anti-patterns-in-software-blogging/"
+    },
+    "4c67cf659ca71700c4f20f4b": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
     },
     "4c7364a368c918f53bff0102": {
       "first_seen": "2026-10-27T12:46:49Z",
@@ -5475,6 +5506,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/egoist-ai-passport"
     },
+    "5b70db367ece0fbe6380d162": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/matter-mail"
+    },
     "5b86eed0286e0e3b833c14ec": {
       "first_seen": "2026-11-13T00:38:28Z",
       "status": "queued",
@@ -5516,6 +5552,11 @@
       "first_seen": "2026-11-20T03:06:08Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2123535954946257096"
+    },
+    "5c06a714fa4c6e333977f2ed": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/softsync"
     },
     "5c2aa7ee55f026662c4deb35": {
       "first_seen": "2026-10-30T09:55:37Z",
@@ -5805,6 +5846,12 @@
       "first_seen": "2026-10-21T11:41:37Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/querri"
+    },
+    "60659341d6baa206eb1aab0d": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/littlepost"
     },
     "6076147f11368437df66bba5": {
       "first_seen": "2026-10-07T16:48:32Z",
@@ -6694,6 +6741,16 @@
       "status": "queued",
       "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "6f8917785884d2c24144a50c": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/rigvane"
+    },
+    "6f92b68e193c17ac42f4ab06": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/free-ai-mastering"
+    },
     "6fb08d1499db4b2d0b2c3702": {
       "first_seen": "2026-10-10T11:25:13Z",
       "search_score": 0,
@@ -7353,6 +7410,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/rushilo"
     },
+    "79b64773a2f3d990c52d52b0": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/yprompt"
+    },
     "79d053956eaf89a72dae90a8": {
       "first_seen": "2026-10-06T14:08:51Z",
       "status": "too_old",
@@ -7794,6 +7856,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/ubuntu"
+    },
+    "809d5ea15c65ed5e7d259cb5": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
     },
     "80cba603e0326f264f20dda2": {
       "first_seen": "2026-12-03T19:29:19Z",
@@ -8573,6 +8640,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/studyquest"
+    },
+    "8e40ef765ce9ead8b1573022": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/artifactkit"
     },
     "8e5f1a443ad4e7eeeede1de0": {
       "first_seen": "2026-11-14T08:55:05Z",
@@ -9566,6 +9638,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/15/datasette-2/"
     },
+    "9f7d75197d695d480261f881": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/vorp"
+    },
     "9f8b3ec7b4c977a08ab2b829": {
       "first_seen": "2026-10-03T11:34:52Z",
       "status": "too_old",
@@ -9836,6 +9913,12 @@
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/diff-tour"
+    },
+    "a380fcd1d5bea0028baa82ae": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/cabincrm"
     },
     "a391c84fca3abbd8d6738931": {
       "first_seen": "2026-11-05T11:39:14Z",
@@ -10718,6 +10801,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/agentvalley"
     },
+    "b3443a75898d25da3e7e9dbb": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/trash-day-3"
+    },
     "b35a9d9520c678a8602023fa": {
       "first_seen": "2026-10-14T13:07:10Z",
       "search_score": 0,
@@ -11319,6 +11407,11 @@
       "first_seen": "2026-12-04T10:00:12Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"
+    },
+    "be3bb5b62ff22b84877740c0": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/agent-by-tarrasmart"
     },
     "be50c6cc622bf4facb959660": {
       "first_seen": "2026-10-21T11:41:37Z",
@@ -12983,6 +13076,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/reset-alerts"
     },
+    "d9f9677c36e72b787e7d55e1": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/bloop-gentle-weight-tracker"
+    },
     "da025025ba482d2ed5ce602a": {
       "first_seen": "2026-11-12T03:16:00Z",
       "status": "queued",
@@ -14214,6 +14312,12 @@
       "status": "queued",
       "url": "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "eff3f91d87074c77cb1f548f": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/aucert"
+    },
     "eff8d177c07d78885a6f4d01": {
       "first_seen": "2026-11-22T17:05:38Z",
       "status": "queued",
@@ -14843,6 +14947,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/valin"
+    },
+    "f9892925c4a62de5f913e28e": {
+      "first_seen": "2026-12-13T09:07:01Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/quite-handy"
     },
     "f98c2c9dbf1b43116fb88718": {
       "first_seen": "2026-10-19T10:44:24Z",

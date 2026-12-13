@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-12T11:29:50Z",
+    "at": "2026-12-13T03:17:40Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
+    "queued": 2,
     "sources_ok": 26,
     "too_old": 0,
     "warnings": 5
   },
-  "runs": 282,
+  "runs": 283,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1201,6 +1201,11 @@
       "first_seen": "2026-10-07T09:14:26Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.106.0-dev.1"
+    },
+    "117cb65947a0061a44f1de4c": {
+      "first_seen": "2026-12-13T03:17:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0-dev.2"
     },
     "1181fc08955c170d41e5db2e": {
       "first_seen": "2026-11-09T23:28:24Z",
@@ -17200,6 +17205,11 @@
       "first_seen": "2026-11-05T05:50:00Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05779"
+    },
+    "e9ae37f22d9bf8bfcf6e5554": {
+      "first_seen": "2026-12-13T03:17:33Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31"
     },
     "e9ede36adeaed46d0feaf80e": {
       "first_seen": "2026-10-03T00:46:00Z",

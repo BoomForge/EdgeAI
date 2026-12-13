@@ -3208,20 +3208,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "e637d1ab8634d3b52cf0ab62",
-      "discovered_at": "2026-11-29T18:38:16Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-11-29T13:34:31Z",
-      "search_score": 6,
-      "source_name": "llama.cpp Releases",
-      "summary": "webgpu: apply the weight scale of MUL_MAT and MUL_MAT_ID ( #33266 ) webgpu : apply the weight scale of MUL_MAT and MUL_MAT_ID Since #28898 a MUL_MAT or MUL_MAT_ID that carries a weight scale is rejected by supports_op, so scaled weights (NVFP4 experts, the Q8_0 experts of Gemma 4) are placed in host memory and run on the CPU. Apply the scale after the product with a small epilogue kernel, as the Metal backend does: per tensor, per output channel, per expert or per output channel of each expert, the expert of a MUL_MAT_ID row read from ids and skipped slots left untouched. Activation scales are ignored, as on CPU and Metal. webgpu : accumulate MUL_MAT_ID tiles in f32 like MUL_MAT The tiled MUL_MAT_ID kernel accumulated its products in f16. NVFP4 weights are stored at a magnitude that the weight scale brings back down, so on real checkpoints such as Inkling 2 Mini the unscaled sums exceed the f16 range and the output turns into inf. Accumulate in f32 as the tiled MUL_MAT kernel already does, keeping the f16 shared memory tiles. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73697695 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12845",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "0cfb18cf51befbd1f9cd2e75",
       "discovered_at": "2026-12-11T21:24:15Z",
       "kind": "local-ai",
@@ -3432,6 +3418,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "16c7fd1a4f79129e8aa6dee0",
+      "discovered_at": "2026-12-13T18:00:39Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-13T02:39:20Z",
+      "search_score": 0,
+      "source_name": "llama.cpp Releases",
+      "summary": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of\u2026",
+      "title": "b13235",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "e6c7cc9fc2ba7bb1578c5286",
       "discovered_at": "2026-12-12T11:29:29Z",
       "kind": "local-ai",
@@ -3471,9 +3471,37 @@
       "summary": "Tip The lts image tag always points to the latest LTS release. Pull ghcr.io/berriai/litellm:lts to stay on the newest LTS patch Verify this release cosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.108.31 Same command for litellm-database , litellm-non_root and the docker.io/litellm/* images What's new in 1.108.31 (LTS) 2 PRs. 1 fixed. No action needed to upgrade Changes AWS Bedrock: Fixed Bedrock-hosted OpenAI chat models dropping prompt_cache_breakpoint markers when drop_params is on ( #58183 ) Full changelog",
       "title": "1.108.31 (LTS)",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.31"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "4e5be9533d10f5a25f59a877",
+      "discovered_at": "2026-12-13T18:00:54Z",
+      "kind": "inference",
+      "lane": "fast",
+      "priority": 3,
+      "published": "2026-12-13T04:22:59Z",
+      "search_score": 1,
+      "source_name": "LiteLLM Releases",
+      "summary": "Verify this release cosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.113.4 Same command for docker.io/litellm/litellm What's new in 1.113.4 6 PRs. 2 changed, 1 improved. No action needed to upgrade Changes Cost tracking and pricing: Changed spend ledger delivery to run on one pod at once, and LITELLM_ACCOUNTING_DELIVERY_ENABLED=false opts out a pod ( #58028 , #58244 ) Deployment: Changed fips_mode to follow the build, so the FIPS image always runs it and the fips_mode settings are ignored ( #58287 ) Deployment: Improved the FIPS image so session and MCP state tokens are sealed inside the FIPS module ( #58189 ) Backport #58252 \u00b7 Backport #58374 \u00b7 Full changelog",
+      "title": "v1.113.4",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "41952ee19ab5a2167f14c89d",
+      "discovered_at": "2026-12-13T18:00:54Z",
+      "kind": "inference",
+      "lane": "fast",
+      "priority": 3,
+      "published": "2026-12-13T03:37:07Z",
+      "search_score": 1,
+      "source_name": "LiteLLM Releases",
+      "summary": "Verify this release cosign verify \\\n  --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \\\n  --certificate-oidc-issuer https://token.actions.githubusercontent.com \\\n  ghcr.io/berriai/litellm:v1.112.6 Same command for docker.io/litellm/litellm What's new in 1.112.6 3 PRs. 1 changed. No action needed to upgrade Changes Cost tracking and pricing: Changed spend ledger delivery to run on one pod at once, and LITELLM_ACCOUNTING_DELIVERY_ENABLED=false opts out a pod ( #58028 , #58244 ) Backport #58372 \u00b7 Full changelog",
+      "title": "v1.112.6",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-13T03:17:40Z",
+  "updated_at": "2026-12-13T18:01:03Z",
   "version": 2
 }

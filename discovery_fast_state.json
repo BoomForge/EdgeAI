@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-13T03:17:40Z",
+    "at": "2026-12-13T18:01:03Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 2,
-    "sources_ok": 26,
+    "queued": 3,
+    "sources_ok": 25,
     "too_old": 0,
-    "warnings": 5
+    "warnings": 6
   },
-  "runs": 283,
+  "runs": 284,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1626,6 +1626,11 @@
       "first_seen": "2026-12-04T16:43:10Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.05402"
+    },
+    "16c7fd1a4f79129e8aa6dee0": {
+      "first_seen": "2026-12-13T18:00:39Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235"
     },
     "16ce5eb07728264c2c5f202e": {
       "first_seen": "2026-10-16T18:41:03Z",
@@ -4809,6 +4814,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12064"
     },
+    "41952ee19ab5a2167f14c89d": {
+      "first_seen": "2026-12-13T18:00:54Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.112.6"
+    },
     "419738960653c5237d0559c8": {
       "first_seen": "2026-12-06T03:04:09Z",
       "status": "queued",
@@ -5789,6 +5799,11 @@
       "first_seen": "2026-12-08T01:35:21Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.06439"
+    },
+    "4e5be9533d10f5a25f59a877": {
+      "first_seen": "2026-12-13T18:00:54Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.4"
     },
     "4e6494d48c42f73fd28548eb": {
       "first_seen": "2026-10-21T05:49:01Z",

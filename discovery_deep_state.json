@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-13T09:07:06Z",
+    "at": "2026-12-14T00:51:49Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
+    "prefiltered": 0,
     "queued": 4,
-    "sources_ok": 15,
-    "too_old": 13,
-    "warnings": 0
+    "sources_ok": 14,
+    "too_old": 6,
+    "warnings": 1
   },
-  "runs": 281,
+  "runs": 282,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2211,6 +2211,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/refs"
     },
+    "2439d4fea1fc09fbbcc051cc": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/metroskop"
+    },
     "244673bb0725a7345f370b7a": {
       "first_seen": "2026-11-12T11:41:10Z",
       "search_score": 0,
@@ -3679,6 +3684,11 @@
       "status": "queued",
       "url": "https://www.minimax.io/about"
     },
+    "3dbeb9d18a43d51f69a8e949": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/termphin"
+    },
     "3dfead77c8b6c533389ef61c": {
       "first_seen": "2026-10-25T10:01:09Z",
       "status": "too_old",
@@ -4957,6 +4967,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/openseo"
     },
+    "522012f0be89345b7d3fa0f5": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/joynubi"
+    },
     "5226e12e1f5077abad9f7ddc": {
       "first_seen": "2026-11-04T09:57:41Z",
       "status": "queued",
@@ -6032,6 +6047,11 @@
       "first_seen": "2026-10-07T02:36:56Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/6/llm-openai-decisions/"
+    },
+    "62c8d7bf03596117b3bf47f9": {
+      "first_seen": "2026-12-14T00:51:45Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2"
     },
     "62cbbd2b4bb6ccc9dea8d4f1": {
       "first_seen": "2026-11-20T03:06:05Z",
@@ -7733,6 +7753,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-c6f4e184d54bf1bdd56d"
     },
+    "7f0edb95cccda4d61cd7cee6": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/sitepeel"
+    },
     "7f13ecabdb2b75e7b27a40f3": {
       "first_seen": "2026-10-10T11:25:13Z",
       "search_score": 0,
@@ -7753,6 +7778,11 @@
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/cloudflare"
+    },
+    "7f34f057ce61d9ff38381182": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-b2a311c8e43d1116e90b"
     },
     "7f577f4b01c6fc58e5ce0f31": {
       "first_seen": "2026-10-28T15:20:02Z",
@@ -9843,6 +9873,11 @@
       "first_seen": "2026-11-19T13:44:48Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/netlify"
+    },
+    "a21a1128c3c58b4bc0b7a44c": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/collections-2"
     },
     "a2324ea2b6d0b1eac9795e0f": {
       "first_seen": "2026-11-11T00:37:31Z",
@@ -11953,6 +11988,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/woomool"
     },
+    "c7705fb4ece042b3e30f2b82": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
     "c79b0dba6b9d5b950876ea48": {
       "first_seen": "2026-11-29T13:15:59Z",
       "status": "too_old",
@@ -13865,6 +13905,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/boost-space"
     },
+    "e778e8e8502a35e8eaba7498": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
     "e77c1171d2facb16a0dfeffe": {
       "first_seen": "2026-11-24T10:15:53Z",
       "search_score": 1,
@@ -15189,6 +15234,11 @@
       "first_seen": "2026-10-14T01:51:45Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/13/redesigning-source-control-at-anthropic/"
+    },
+    "fdcfe9df639ec3987b7b4efb": {
+      "first_seen": "2026-12-14T00:51:44Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/wormhole-2"
     },
     "fdec6e17f0cba94de13570ec": {
       "first_seen": "2026-11-20T11:34:00Z",

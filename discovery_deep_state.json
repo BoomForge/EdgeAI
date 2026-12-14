@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-14T00:51:49Z",
+    "at": "2026-12-14T15:34:19Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 4,
+    "prefiltered": 4,
+    "queued": 6,
     "sources_ok": 14,
-    "too_old": 6,
+    "too_old": 8,
     "warnings": 1
   },
-  "runs": 282,
+  "runs": 283,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -514,6 +514,11 @@
       "first_seen": "2026-10-08T16:26:00Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2108202803449692620"
+    },
+    "07e023afb677e7bcfa244076": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/searchlight-3"
     },
     "07e30a57b1a2af912de91950": {
       "first_seen": "2026-10-30T09:55:37Z",
@@ -1226,6 +1231,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/bublr"
     },
+    "1300b83c0d3f58f87f886fff": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/socialinbox"
+    },
     "13357c8148c1e621f38300dc": {
       "first_seen": "2026-10-13T10:55:50Z",
       "search_score": 1,
@@ -1360,6 +1371,11 @@
       "first_seen": "2026-11-04T23:37:15Z",
       "status": "queued",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "1610974d8004acdbf3cf4474": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/instinct-3"
     },
     "16278565d50915517bc1148d": {
       "first_seen": "2026-10-06T19:44:11Z",
@@ -3326,6 +3342,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/paw-paw"
     },
+    "36aceb5bf687b993912ce20c": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/enio"
+    },
     "36b92ab02d1c017176051b19": {
       "first_seen": "2026-11-22T17:05:38Z",
       "status": "too_old",
@@ -3808,6 +3829,11 @@
       "first_seen": "2026-11-01T13:14:08Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/raah-dev"
+    },
+    "3f914988845d5a3333bbd933": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070"
     },
     "3fc734fb8f6b93b2eaf70b4d": {
       "first_seen": "2026-11-21T00:54:30Z",
@@ -4785,6 +4811,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/14/datasette-vega/"
     },
+    "4f88b1903a2ec53f050fc428": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/ralio"
+    },
     "4fb25be904848ecb75de0501": {
       "first_seen": "2026-12-07T16:25:24Z",
       "status": "queued",
@@ -5406,6 +5437,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/daytwo-2"
+    },
+    "5901ba3e33a570fea4073f24": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/alrighty"
     },
     "590df63d3a724549f5f72ef7": {
       "first_seen": "2026-10-07T21:57:54Z",
@@ -6429,6 +6465,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/4/qwen38-addition-in-words/"
     },
+    "6a0c3c131459333e33b1182b": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/pixverse"
+    },
     "6a32dd434b6cc11d7500ad33": {
       "first_seen": "2026-11-18T23:09:59Z",
       "status": "queued",
@@ -7350,6 +7391,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/nekomi"
     },
+    "78880a0f0cbb0826963ecfd7": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/voicetaking"
+    },
     "788c0a497542431958d6f48b": {
       "first_seen": "2026-10-06T19:44:12Z",
       "status": "queued",
@@ -7534,6 +7581,11 @@
       "first_seen": "2026-12-01T22:39:03Z",
       "status": "queued",
       "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "7b6b85e7e9dbf147ee564e5b": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/knowmad"
     },
     "7b8f3ce801dde43111af68db": {
       "first_seen": "2026-12-10T05:58:49Z",
@@ -8366,6 +8418,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/capybara-court"
     },
+    "88e05e109242c2844263164d": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/dfirst"
+    },
     "8939ad723874e03bbef5c5ca": {
       "first_seen": "2026-11-03T22:28:15Z",
       "status": "queued",
@@ -8529,6 +8586,11 @@
       "first_seen": "2026-12-03T19:29:15Z",
       "status": "queued",
       "url": "https://www.anthropic.com/research/honeytokens?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "8bc021696e81682fecaddcb5": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/brandy-6"
     },
     "8bc3d6a6800df1cc369bf4cd": {
       "first_seen": "2026-10-13T18:14:14Z",
@@ -10622,6 +10684,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/context-dev"
     },
+    "af2f8bd7027a8fb680dee2c9": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/own-page"
+    },
     "af2fbd93182d5c01937faf5a": {
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
@@ -10731,6 +10798,12 @@
       "first_seen": "2026-10-05T18:53:48Z",
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Oct/1/pwasm/"
+    },
+    "b12763c18066f7b64574782e": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/doc2doodle"
     },
     "b1366e9142fb5a14691a0438": {
       "first_seen": "2026-12-08T05:21:37Z",
@@ -11331,6 +11404,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/sagecraft"
     },
+    "bcbe1c6a99a61f2bfda5aef7": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/website-conversion-audit"
+    },
     "bd0ffed6c3c64be386d3ac42": {
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "too_old",
@@ -11595,6 +11673,11 @@
       "status": "queued",
       "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "c02d58e85b3fb1e68c95189e": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/reply-io"
+    },
     "c053bb346e1775139295732d": {
       "first_seen": "2026-11-06T15:17:29Z",
       "status": "too_old",
@@ -11751,6 +11834,12 @@
       "first_seen": "2026-10-20T15:17:17Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/harness-104"
+    },
+    "c33a2b2d3ce8bb9ccf7d1527": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/voyager-8"
     },
     "c385acb6b2bcfc3bbddfa05d": {
       "first_seen": "2026-11-21T16:18:25Z",
@@ -13750,6 +13839,11 @@
       "first_seen": "2026-10-09T19:51:21Z",
       "status": "queued",
       "url": "https://www.axios.com/2026/10/09/ai-companies-day-after-major-attack?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "e52eb0c48ac7b2e4816abe58": {
+      "first_seen": "2026-12-14T15:34:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/google-antigravity"
     },
     "e5323f1163ca56097b2c6b1d": {
       "first_seen": "2026-11-26T15:36:45Z",

@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-14T06:22:36Z",
-    "eligible": 38,
-    "evaluated": 3,
+    "at": "2026-12-15T02:27:32Z",
+    "eligible": 31,
+    "evaluated": 2,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 0,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -864,6 +864,11 @@
       "at": "2026-10-12T17:49:23Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11518"
+    },
+    "0cfb18cf51befbd1f9cd2e75": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190"
     },
     "0d1bedda434773699099da05": {
       "at": "2026-10-05T07:01:46Z",
@@ -2801,6 +2806,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001"
     },
+    "2de9d44ed7badb1d413e6f4e": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-efacd87e0ae917d2f98b"
+    },
     "2defa3c9c385c010b5c802cc": {
       "at": "2026-11-20T18:43:15Z",
       "status": "expired",
@@ -3988,6 +3998,20 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/arcjet"
     },
+    "3f914988845d5a3333bbd933": {
+      "at": "2026-12-15T02:27:26Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-december-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070"
+    },
     "3fa460bc4f9cde60c5c5eaf4": {
       "at": "2026-11-26T03:13:16Z",
       "status": "expired",
@@ -5033,6 +5057,11 @@
       "at": "2026-11-17T23:59:47Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/14/datasette-vega/"
+    },
+    "4f88b1903a2ec53f050fc428": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/ralio"
     },
     "4f8bbc5cc6eedd4e461b193f": {
       "at": "2026-10-11T13:58:22Z",
@@ -6281,6 +6310,20 @@
         "source": "Simon Willison Everything"
       },
       "url": "https://simonwillison.net/2026/Oct/6/llm-openai-decisions/"
+    },
+    "62c8d7bf03596117b3bf47f9": {
+      "at": "2026-12-15T02:27:32Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 81,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2"
     },
     "62cbbd2b4bb6ccc9dea8d4f1": {
       "at": "2026-11-22T08:36:16Z",
@@ -8137,6 +8180,11 @@
       "story_key": "simon-willison-web-edit-0-1a0",
       "url": "https://simonwillison.net/2026/Oct/12/web-edit/"
     },
+    "818f2103ea57702c55762dc1": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "81dba6fe40f7c0eb3a32cc16": {
       "at": "2026-11-18T23:10:06Z",
       "status": "expired",
@@ -8260,6 +8308,11 @@
       "at": "2026-10-08T05:56:53Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11403"
+    },
+    "8380ce12919c21cbfd629ec2": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "838edf7754ddc0bced08f352": {
       "at": "2026-11-20T10:19:23Z",
@@ -9142,6 +9195,11 @@
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00024"
     },
+    "921bd3f501f17f11b29fbf1b": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"
+    },
     "926b79fb534e7ada2bbdd0d9": {
       "at": "2026-12-08T22:06:52Z",
       "status": "expired",
@@ -9472,6 +9530,11 @@
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2123145750833995878"
     },
+    "97a457978c5f39b0dc9d274f": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "97a6511f1764049cfcb05d8f": {
       "at": "2026-11-27T04:25:30Z",
       "status": "expired",
@@ -9510,6 +9573,11 @@
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
       "url": "https://openai.com/index/devrev-enterprise-self-service"
+    },
+    "988ee80a4e6cb05f266e9403": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "9906482f0e9c75da96c7d515": {
       "at": "2026-10-05T15:56:52Z",
@@ -9945,6 +10013,11 @@
       "at": "2026-11-19T04:08:21Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/15/datasette-2/"
+    },
+    "9f8b8e55a6732b6caa698fa5": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted?utm_source=futuretools.io&utm_medium=newspage"
     },
     "9f94445088fd7296d301f6fc": {
       "at": "2026-10-09T10:27:28Z",
@@ -11625,6 +11698,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11440"
     },
+    "ba4a52074ba011041080464e": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
     "ba7f5487aabd0bf68c238432": {
       "at": "2026-11-02T09:49:55Z",
       "bootstrap": false,
@@ -11715,6 +11793,11 @@
       "at": "2026-12-07T01:24:33Z",
       "status": "expired",
       "url": "https://www.anthropic.com/research/wellbeing-ai-use?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "bb9e811a3ea9bfcafcbda37e": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://www.midjourney.com/updates/version-9?utm_source=futuretools.io&utm_medium=newspage"
     },
     "bbb36aff549f046a65f482a5": {
       "at": "2026-12-11T03:21:03Z",
@@ -12113,6 +12196,11 @@
       "story_key": "artificial-analysis-changelog-2026-11-27",
       "url": "https://artificialanalysis.ai/changelog#edgeai-2f311baba8608a4076fe"
     },
+    "c29f8ca35b78e6c99da65fde": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "c2ebc5e9013153af8de1c2a5": {
       "at": "2026-10-30T01:15:50Z",
       "status": "expired",
@@ -12481,6 +12569,11 @@
       "status": "expired",
       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "c7e5fbfad4d2aeeec2058b4e": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+    },
     "c80838f46e535c12a5f29aa5": {
       "at": "2026-11-13T22:55:05Z",
       "status": "expired",
@@ -12827,6 +12920,11 @@
       "at": "2026-11-19T21:27:04Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/source-public-beta"
+    },
+    "ceabf40805ab1a5b5cc102f3": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
     },
     "ceb3576a6bbdd8c15087e27a": {
       "at": "2026-10-04T19:33:52Z",
@@ -14130,6 +14228,11 @@
       "story_key": "nous-research-social-chatter",
       "url": "https://x.com/NousResearch/status/2110438287399698522"
     },
+    "e2408a3ff031371f89e5aa4f": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "e26c69d1b48ec35984aba35b": {
       "at": "2026-10-17T15:50:45Z",
       "bootstrap": false,
@@ -14789,6 +14892,11 @@
         "source": "Artificial Analysis Changelog"
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-dd5eaa81847525eb6f10"
+    },
+    "ec32ca81df7965933f239d03": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "ec478c07e5258496c497ee0f": {
       "at": "2026-10-07T19:56:51Z",
@@ -15701,6 +15809,11 @@
       "at": "2026-11-13T22:55:05Z",
       "status": "expired",
       "url": "https://www.theinformation.com/articles/jensen-huangs-yearslong-ties-alice-huang-enabled-nvidia-chip-sales-china?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "fb3cbca66bd377f51626744a": {
+      "at": "2026-12-15T02:27:17Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
     },
     "fb3fb9d61b6f4bfcac631e4f": {
       "at": "2026-11-07T18:11:02Z",
@@ -22584,22 +22697,23 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-06T19:14:54Z",
+      "last_updated": "2026-12-15T02:27:32Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
-      "score": 82,
+      "score": 88,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
         "https://openrouter.ai/rankings#edgeai-641c413686e30d9463d5",
-        "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb"
+        "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb",
+        "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Usage Data Confirms Continued DeepSeek Dominance and Agent Growth",
+      "title": "OpenRouter Usage Data Confirms DeepSeek Scale and Emerging Agentic Tooling Shift",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 83,
+        "score": 81,
         "source": "OpenRouter Rankings"
       }
     },
@@ -22627,7 +22741,7 @@
     "openrouter-rankings-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-december-2026.jpg",
-      "last_updated": "2026-12-07T23:57:23Z",
+      "last_updated": "2026-12-15T02:27:26Z",
       "post_id": "8714987874349270847",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-real-world-rankings.html",
       "score": 82,
@@ -22636,10 +22750,11 @@
       "source_urls": [
         "https://openrouter.ai/rankings#edgeai-064b314865ac44c9891a",
         "https://openrouter.ai/rankings#edgeai-44c4a84b64bf34fd114d",
-        "https://openrouter.ai/rankings#edgeai-40623038b50f65bc1add"
+        "https://openrouter.ai/rankings#edgeai-40623038b50f65bc1add",
+        "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Real-World Rankings Refresh Details Evolving Developer Workloads and Agent Traffic",
+      "title": "OpenRouter Leaderboard Update Tracks Shift Toward Agentic Workloads and Flash Variants",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

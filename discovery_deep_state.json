@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-16T06:03:25Z",
+    "at": "2026-12-16T17:05:31Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 25,
+    "prefiltered": 3,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 9,
     "warnings": 0
   },
-  "runs": 285,
+  "runs": 286,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -156,6 +156,11 @@
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/watchflows"
+    },
+    "02d9ba7c89846062febfec31": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux"
     },
     "02e8ec0c2ffd76d89d05d4ef": {
       "first_seen": "2026-11-13T15:37:08Z",
@@ -590,6 +595,11 @@
       "first_seen": "2026-10-14T21:37:22Z",
       "status": "queued",
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "08e69e8da454c4981744d777": {
+      "first_seen": "2026-12-16T17:05:27Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-feda7af13faaff0721d3"
     },
     "090953ea4b259d5536c06162": {
       "first_seen": "2026-10-14T07:31:56Z",
@@ -3370,6 +3380,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/opera"
     },
+    "35a460075e6e84bf598fc0e8": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "queued",
+      "url": "https://elevenlabs.io/blog/voice-design-v4?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "35b4b4388c707810b3e069ce": {
       "first_seen": "2026-10-21T16:08:20Z",
       "status": "too_old",
@@ -3573,6 +3588,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/chatgpt-images-2-6"
+    },
+    "39a182d4b94cfa7e84627694": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/captable-by-lovie"
     },
     "39b03f627696e97fefd30234": {
       "first_seen": "2026-10-14T01:51:45Z",
@@ -3809,6 +3829,12 @@
       "first_seen": "2026-10-25T10:01:09Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/specsight"
+    },
+    "3e029374eabbd443148a4be0": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/opendive-2"
     },
     "3e03da110d6749f028cfe20f": {
       "first_seen": "2026-10-22T07:30:04Z",
@@ -5133,6 +5159,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/hashference"
     },
+    "52348c00873cfd9f286a7e58": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/zots"
+    },
     "524935ecbc5a51da6664acb6": {
       "first_seen": "2026-12-01T22:39:04Z",
       "search_score": 0,
@@ -5899,6 +5930,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2124945850531037556"
     },
+    "5e9d6e36b39fa455007e022e": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ridemypark"
+    },
     "5ea40dd0f5261f0fcd17693a": {
       "first_seen": "2026-12-05T01:45:22Z",
       "status": "queued",
@@ -5939,6 +5975,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/opusclip"
+    },
+    "5f36a08f1e74d5fcecc12d61": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/viewtower-ai"
     },
     "5f5491bf67ae3d8141240503": {
       "first_seen": "2026-11-13T21:40:47Z",
@@ -6095,6 +6136,12 @@
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "queued",
       "url": "https://openai.com/index/enterprise-ai-in-2027/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "612199e4332a669c3a14aa60": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tempo-labs"
     },
     "6138ec733e3c4420aa012e01": {
       "first_seen": "2026-10-03T00:46:04Z",
@@ -6771,6 +6818,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-92a2544db13db67064ba"
     },
+    "6c1eaeb1999122c0b2bdaa74": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/superset-5"
+    },
     "6c23164b5ce46882be51beef": {
       "first_seen": "2026-11-25T03:48:51Z",
       "search_score": 0,
@@ -6947,6 +6999,11 @@
       "first_seen": "2026-11-18T00:02:25Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2122778725548716082"
+    },
+    "6f74723ee8bad73f201e1459": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/sunflower-3"
     },
     "6f7a845deb5495d0aff90924": {
       "first_seen": "2026-10-29T00:27:43Z",
@@ -7284,6 +7341,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/salience"
     },
+    "74c1476d393d5739a0496336": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/anime-js-editor"
+    },
     "74c5d395e24e21459693e3a5": {
       "first_seen": "2026-11-06T15:17:29Z",
       "search_score": 0,
@@ -7417,6 +7479,11 @@
       "first_seen": "2026-11-05T19:03:52Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-6969372226afa432a689"
+    },
+    "76d9c21c6ee24b6e37d50a9d": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/g-mos"
     },
     "7703ddeda66cd51a102ab3f7": {
       "first_seen": "2026-10-07T16:48:32Z",
@@ -7805,6 +7872,11 @@
       "first_seen": "2026-10-27T18:23:54Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2115131295319662938"
+    },
+    "7c3809984474bfaf6e0e7954": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/kea-by-heard-labs"
     },
     "7c90221d90c9aee658867f72": {
       "first_seen": "2026-10-09T07:47:51Z",
@@ -8951,6 +9023,12 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-c2f97c056df2001a7108"
     },
+    "8f1db2bf036f3ecc552b0de1": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/clypy"
+    },
     "8f3380f9ca8ba0a6dcc026d8": {
       "first_seen": "2026-10-16T21:47:28Z",
       "status": "queued",
@@ -9811,6 +9889,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/pocketwebtools"
     },
+    "9cba64b468023bfd28a0d477": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/aidesigner"
+    },
     "9d019397c19237b4507d7763": {
       "first_seen": "2026-11-17T00:23:47Z",
       "status": "queued",
@@ -9826,6 +9909,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/google-labs"
+    },
+    "9d63cf052e0c7a677958d4eb": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "queued",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "9d77b23d2cd4a15f0f4308dc": {
       "first_seen": "2026-10-03T00:45:59Z",
@@ -12012,6 +12100,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/eat-train-feel"
     },
+    "c12bcd273ad2f2930fe38b3d": {
+      "first_seen": "2026-12-16T17:05:26Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/final-call"
+    },
     "c1499eb51ba3ed7505b59c3b": {
       "first_seen": "2026-10-24T11:25:53Z",
       "search_score": 0,
@@ -13173,6 +13266,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/cedric"
     },
+    "d496ad1a1e4338d516854fca": {
+      "first_seen": "2026-12-16T17:05:30Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133245114751295970"
+    },
     "d4984a176d51d4412d31f4d7": {
       "first_seen": "2026-11-18T16:39:40Z",
       "status": "queued",
@@ -13666,6 +13764,11 @@
       "first_seen": "2026-11-22T01:43:26Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/21/muru/"
+    },
+    "dcb4ff69fff51dc560895e8f": {
+      "first_seen": "2026-12-16T17:05:30Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133245112713109840"
     },
     "dcb8257201c7b1551d587d16": {
       "first_seen": "2026-10-26T05:28:25Z",

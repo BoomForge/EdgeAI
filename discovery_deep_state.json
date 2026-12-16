@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-15T12:15:36Z",
+    "at": "2026-12-16T06:03:25Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 4,
-    "queued": 18,
+    "queued": 25,
     "sources_ok": 15,
-    "too_old": 11,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 284,
+  "runs": 285,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -239,6 +239,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/squadroom"
+    },
+    "03ec37c0c45c57a886c58a2b": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report?utm_source=futuretools.io&utm_medium=newspage"
     },
     "03f0760c003867d18f450fab": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -820,6 +825,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/notch-radio"
     },
+    "0ce78cf7bb532d3b463c2270": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/vilog"
+    },
     "0d7a39b4768e4a09a517f07b": {
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
@@ -915,6 +926,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/poko"
     },
+    "0ef87ddfd6aaa87194bb0166": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/proxyrouter"
+    },
     "0ef9150d64f8dd2ccc3f6ea9": {
       "first_seen": "2026-10-24T11:25:53Z",
       "status": "queued",
@@ -924,6 +941,11 @@
       "first_seen": "2026-12-05T09:52:11Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4a24fa6dea7e1b93682d"
+    },
+    "0f5a3602d9de792745aaeeed": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "0f64db6dcf2906f85b240939": {
       "first_seen": "2026-11-17T08:20:02Z",
@@ -1531,6 +1553,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/beam-13"
     },
+    "185080442fe29985190c7935": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/"
+    },
     "185a125024302bc39dd98bc7": {
       "first_seen": "2026-11-17T08:20:02Z",
       "status": "queued",
@@ -1604,6 +1631,11 @@
       "first_seen": "2026-10-11T09:11:21Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/poke-finder-catch-em-on-the-web"
+    },
+    "1905fcbd4be341f8b2e0cfde": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-ce4dc01ef7d3c355e05a"
     },
     "193210e92b6bf9a5d0e29a3a": {
       "first_seen": "2026-11-26T15:36:45Z",
@@ -2129,6 +2161,11 @@
       "first_seen": "2026-12-12T21:06:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/floodlight"
+    },
+    "21dab2d0cacded33a2c8a315": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free?utm_source=futuretools.io&utm_medium=newspage"
     },
     "21e86ba4278f1f541078a56d": {
       "first_seen": "2026-11-18T23:10:00Z",
@@ -2667,6 +2704,12 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2119573404990771238"
     },
+    "2c552adaf1909540122d0e4e": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tabbit-3"
+    },
     "2c6da5dfbd719fd4752aa4aa": {
       "first_seen": "2026-11-18T00:02:21Z",
       "status": "queued",
@@ -2702,6 +2745,12 @@
       "first_seen": "2026-10-28T15:20:02Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/28/terk-terkowitz/"
+    },
+    "2d01b3a1d1d5b3b4ea8ff65a": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/interarchy"
     },
     "2d2256c26edfbdb2907cf30a": {
       "first_seen": "2026-10-21T11:41:37Z",
@@ -2744,6 +2793,11 @@
       "first_seen": "2026-12-03T19:29:16Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/athletedata-mcp"
+    },
+    "2dbb9753b75dac8923d69ad2": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "2ddc0288d75763a63856ab5a": {
       "first_seen": "2026-11-20T11:34:00Z",
@@ -3044,6 +3098,11 @@
       "first_seen": "2026-10-08T21:27:34Z",
       "status": "queued",
       "url": "https://www.theverge.com/tech/1007985/google-ai-notetaking-app-transcribe-offline?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "31830cd05843dd750b7771ac": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://newsletter.futurepedia.io/p/gemini-4-neon-turned-a-sketch-into-a-working-app-12-15-2026"
     },
     "31c605be90e5048418f9b879": {
       "first_seen": "2026-12-09T02:31:42Z",
@@ -3726,6 +3785,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-0369a86b942bf2d2c7f1"
     },
+    "3d89877f4e84386733ccaf22": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "3d8a5abd6a048d9c44217e9d": {
       "first_seen": "2026-10-21T23:32:25Z",
       "status": "queued",
@@ -3760,6 +3824,11 @@
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/1/ty/"
+    },
+    "3e1236172b7ba39a78d04c79": {
+      "first_seen": "2026-12-16T06:03:24Z",
+      "status": "queued",
+      "url": "https://bfl.ai/industries/ecommerce-retail"
     },
     "3e13b4ed65e692177c15afef": {
       "first_seen": "2026-11-06T15:17:29Z",
@@ -4829,6 +4898,11 @@
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+    },
+    "4f2db7d58c6615c998698bc0": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
     },
     "4f311d683191ff1f7e9c0008": {
       "first_seen": "2026-11-10T12:32:54Z",
@@ -6017,6 +6091,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/qualitylayer"
     },
+    "60ff8fae56cd80171cc04eee": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://openai.com/index/enterprise-ai-in-2027/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "6138ec733e3c4420aa012e01": {
       "first_seen": "2026-10-03T00:46:04Z",
       "status": "queued",
@@ -6175,6 +6254,11 @@
       "first_seen": "2026-11-13T21:40:47Z",
       "status": "queued",
       "url": "https://claude.com/resources/articles/building-always-on-agents?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "633c619ff6b1500af639c559": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/claude-science-easier-to-use-and-share?utm_source=futuretools.io&utm_medium=newspage"
     },
     "633e26bd2f883780f6e3b565": {
       "first_seen": "2026-12-04T18:59:56Z",
@@ -7211,6 +7295,11 @@
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "74d255a1c32cdbed35c51fbf": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+    },
     "74dfc0664d3601e1fe29e3d3": {
       "first_seen": "2026-11-18T23:09:59Z",
       "status": "queued",
@@ -7432,6 +7521,11 @@
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/"
+    },
+    "78499f37fbd9433deca6517f": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "785254e1e17806ef84f1355d": {
       "first_seen": "2026-12-09T15:35:28Z",
@@ -7907,6 +8001,11 @@
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-b2a311c8e43d1116e90b"
+    },
+    "7f554dd4a59d708467f9f605": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/klex-bots"
     },
     "7f577f4b01c6fc58e5ce0f31": {
       "first_seen": "2026-10-28T15:20:02Z",
@@ -9111,6 +9210,11 @@
       "status": "queued",
       "url": "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "934838420d972cdfba3432db": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ctrlops"
+    },
     "935e36f9d992c05dd86fdbdd": {
       "first_seen": "2026-11-23T12:22:03Z",
       "search_score": 1,
@@ -9408,6 +9512,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/bugsnap-2"
     },
+    "9777d7225c856a8e325c88b1": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://blog.comma.ai/openpilot1.0/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "9792fbb896fe9c609a4d8fd9": {
       "first_seen": "2026-10-29T13:31:50Z",
       "search_score": 0,
@@ -9691,6 +9800,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/spacesheep"
     },
+    "9c9bb81146c6ef9be55942d3": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "9cb2ddd10e3e61780dd91b16": {
       "first_seen": "2026-10-10T16:21:13Z",
       "search_score": 1,
@@ -9717,6 +9831,11 @@
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
       "url": "https://www.wsj.com/tech/ai/openai-parts-ways-with-researchers-who-allegedly-shared-confidential-information-aebac528?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "9db3d85536542a170ecf5dbf": {
+      "first_seen": "2026-12-16T06:03:24Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2132923802677907762"
     },
     "9de0df4ad05d596726cd696a": {
       "first_seen": "2026-12-04T10:00:12Z",
@@ -9880,6 +9999,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/heyarlo"
+    },
+    "9ffe27ef094a6aa343efc1d6": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
     },
     "a000a761e1c361c70f66f6de": {
       "first_seen": "2026-10-19T10:44:24Z",
@@ -10299,6 +10423,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2123135537087181191"
     },
+    "a6468020bf9802aba2e121b2": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+    },
     "a67bf6309d84231b0469cd47": {
       "first_seen": "2026-11-24T10:15:53Z",
       "search_score": 0,
@@ -10648,6 +10777,11 @@
       "first_seen": "2026-10-28T20:28:26Z",
       "status": "queued",
       "url": "https://www.apple.com/newsroom/2026/10/apple-unveils-new-imac-with-m6/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "ac0fe27a4b15fe1a916c32eb": {
+      "first_seen": "2026-12-16T06:03:24Z",
+      "status": "queued",
+      "url": "https://bfl.ai/industries/media-entertainment"
     },
     "ac19a4dba7d203b79fb7efa1": {
       "first_seen": "2026-11-27T08:18:32Z",
@@ -11285,6 +11419,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/meetpaw"
     },
+    "b84ea4c7f761c909cbbc0328": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/"
+    },
     "b854073f1822836ee0ab8ee6": {
       "first_seen": "2026-10-09T14:44:12Z",
       "search_score": 0,
@@ -11702,6 +11841,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-06280a8951ae94fc18e3"
     },
+    "bf2a65296584840935fe2844": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "bf54f36d6ecbf3a8efe39831": {
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
@@ -11742,6 +11886,11 @@
       "first_seen": "2026-12-07T16:25:24Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/featurebase"
+    },
+    "bf935bf60dee0967a0e2b1f3": {
+      "first_seen": "2026-12-16T06:03:22Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-3678e759a1128ccd7559"
     },
     "bfb837f42b37841f7a5e3f83": {
       "first_seen": "2026-10-19T10:44:24Z",
@@ -12009,6 +12158,11 @@
       "first_seen": "2026-10-22T21:35:20Z",
       "status": "queued",
       "url": "https://microsoft.ai/news/building-medical-superintelligence/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "c40efb41360c84cb7d260bf3": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/agentjam"
     },
     "c4179f55310568ba5109203c": {
       "first_seen": "2026-11-06T20:59:29Z",
@@ -13701,6 +13855,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/higgsfield"
     },
+    "e004b661f4e4fdd32364349a": {
+      "first_seen": "2026-12-16T06:03:21Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/recallnor"
+    },
     "e01699418682ed5521b2c47a": {
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "queued",
@@ -14991,6 +15150,11 @@
       "first_seen": "2026-12-01T04:07:55Z",
       "status": "queued",
       "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f55b5e2111498d27e769dfeb": {
+      "first_seen": "2026-12-16T06:03:24Z",
+      "status": "queued",
+      "url": "https://bfl.ai/research"
     },
     "f56911aff91074f7a1e5a75b": {
       "first_seen": "2026-12-09T15:35:23Z",

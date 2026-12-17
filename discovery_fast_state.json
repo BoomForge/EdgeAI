@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T15:12:18Z",
+    "at": "2026-12-17T19:48:24Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
+    "prefiltered": 3,
     "queued": 15,
-    "sources_ok": 27,
+    "sources_ok": 28,
     "too_old": 0,
-    "warnings": 4
+    "warnings": 3
   },
-  "runs": 292,
+  "runs": 293,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -176,6 +176,11 @@
       "first_seen": "2026-11-12T03:08:48Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.109.1"
+    },
+    "025ec9e9e6272cca68cbad4a": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25461"
     },
     "026070c9613ba4139f9fc2ab": {
       "first_seen": "2026-12-11T21:24:15Z",
@@ -2055,6 +2060,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.06898"
     },
+    "1a8d3ec6ae55cde725b037ff": {
+      "first_seen": "2026-12-17T19:48:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433"
+    },
     "1a95542d46c479e42593ca33": {
       "first_seen": "2026-11-16T11:43:50Z",
       "status": "queued",
@@ -2908,6 +2918,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40728"
     },
+    "25a2654ebddd19bd64711688": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25443"
+    },
     "25a562d39f0af4246d659903": {
       "first_seen": "2026-11-09T05:25:55Z",
       "status": "queued",
@@ -3141,6 +3156,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/15-years-investing-colombia-talent-future/"
+    },
+    "284ebeeb5dce35849ccc4dc5": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25428"
     },
     "285e2a7964b05cb3f9b5cd1e": {
       "first_seen": "2026-11-18T20:41:53Z",
@@ -5507,6 +5527,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.25126"
     },
+    "4696e0bab83b9593bb34a316": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25477"
+    },
     "46ab3d05931e11e543059691": {
       "first_seen": "2026-10-12T09:24:08Z",
       "status": "queued",
@@ -5701,6 +5726,11 @@
       "first_seen": "2026-11-08T15:51:35Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12204"
+    },
+    "497c1a04ccc97b176066e9e5": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25438"
     },
     "498ac4c49c7505e652f34ecc": {
       "first_seen": "2026-11-05T14:19:51Z",
@@ -6815,6 +6845,11 @@
       "first_seen": "2026-10-07T09:14:31Z",
       "status": "queued",
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fcore%2Fv0.0.91"
+    },
+    "573b9c4505cf02a0f74aee5b": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "status": "queued",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
     },
     "57452890ed81bae246b3934b": {
       "first_seen": "2026-12-04T07:47:08Z",
@@ -9505,6 +9540,12 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.15615"
     },
+    "7ac795cbc19badeff004e7bc": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/"
+    },
     "7ad44f990f0c53ef2e2a5377": {
       "first_seen": "2026-11-20T23:11:07Z",
       "status": "queued",
@@ -9927,6 +9968,11 @@
       "first_seen": "2026-11-23T22:13:51Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-perplexity%3D%3D1.5.0"
+    },
+    "808acf29cd40247392f0453b": {
+      "first_seen": "2026-12-17T19:48:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435"
     },
     "80a0587e11304020bc77a7df": {
       "first_seen": "2026-12-08T23:39:04Z",
@@ -10485,6 +10531,11 @@
       "first_seen": "2026-10-12T19:18:33Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11574"
+    },
+    "87588e29dd0215bb95082882": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "status": "queued",
+      "url": "https://openai.com/index/global-post-election-report"
     },
     "875afc0433c705144bca709d": {
       "first_seen": "2026-11-11T07:35:55Z",
@@ -11328,6 +11379,11 @@
       "first_seen": "2026-11-29T01:58:09Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843"
+    },
+    "928a1ed3c98153439bfd584d": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "status": "queued",
+      "url": "https://blog.google/products-and-platforms/platforms/google-play/2026-wrapped/"
     },
     "929adda0efb128e5cb01a423": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -13701,6 +13757,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.26"
     },
+    "b09a5834e3b19c3f9e8dea1a": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25566"
+    },
     "b0b07d38d260ae924303a7e5": {
       "first_seen": "2026-11-03T23:01:09Z",
       "status": "queued",
@@ -14585,6 +14646,12 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12988"
     },
+    "bbeffd786efe155fe77490a8": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/wellstar-small-talk-georgia-literacy/"
+    },
     "bc04e68ea0738a77a4404dd8": {
       "first_seen": "2026-10-08T20:34:17Z",
       "status": "queued",
@@ -15340,6 +15407,11 @@
       "first_seen": "2026-11-20T23:11:15Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17-rc4"
+    },
+    "c55ac896ce09b9587d801a45": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     "c56a9b81f11e6602776b3dbd": {
       "first_seen": "2026-11-23T22:13:46Z",
@@ -16293,6 +16365,11 @@
       "first_seen": "2026-10-26T05:16:55Z",
       "status": "queued",
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fagents%2Fv0.2.0"
+    },
+    "d28168283fc4f914ea76ef6e": {
+      "first_seen": "2026-12-17T19:48:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13436"
     },
     "d288a90f22f7891f32d77e0e": {
       "first_seen": "2026-11-20T01:12:28Z",
@@ -17445,6 +17522,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.06323"
     },
+    "e0064415be5d066761be7b78": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25450"
+    },
     "e00c8dd11b7cb4b1e4bebb79": {
       "first_seen": "2026-10-03T00:45:57Z",
       "status": "too_old",
@@ -17751,6 +17833,11 @@
       "status": "queued",
       "url": "https://github.com/browser-use/browser-use/releases/tag/0.13.12"
     },
+    "e48f12dcfd6870bd770d050d": {
+      "first_seen": "2026-12-17T19:47:57Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.25259"
+    },
     "e4972e0860d96b6c6f884663": {
       "first_seen": "2026-11-17T21:54:12Z",
       "search_score": 0,
@@ -17811,6 +17898,12 @@
       "first_seen": "2026-12-08T01:35:28Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13053"
+    },
+    "e5453592470cc1dfb238e90b": {
+      "first_seen": "2026-12-17T19:47:56Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
     },
     "e556efe7a5e36f5a0f48bfef": {
       "first_seen": "2026-12-15T04:03:48Z",

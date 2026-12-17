@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T10:27:29Z",
+    "at": "2026-12-17T16:52:40Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 6,
-    "queued": 7,
+    "prefiltered": 2,
+    "queued": 5,
     "sources_ok": 15,
-    "too_old": 6,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 289,
+  "runs": 290,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -1999,6 +1999,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/cullman"
     },
+    "1eb0f9e5412e3f15e5f9e10e": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/sidechime"
+    },
     "1eb9694d7827865d4e95ff08": {
       "first_seen": "2026-10-10T20:14:07Z",
       "status": "queued",
@@ -2809,6 +2815,11 @@
       "status": "queued",
       "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "2d94650398a0dfb78615bf74": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/metergraph"
+    },
     "2d9b2b8de4028adf7548f3ab": {
       "first_seen": "2026-11-24T20:45:19Z",
       "status": "queued",
@@ -3128,6 +3139,11 @@
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "queued",
       "url": "https://newsletter.futurepedia.io/p/gemini-4-neon-turned-a-sketch-into-a-working-app-12-15-2026"
+    },
+    "31a3fc179266e82f656f7380": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/madiroom-studio"
     },
     "31c605be90e5048418f9b879": {
       "first_seen": "2026-12-09T02:31:42Z",
@@ -5888,6 +5904,11 @@
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/databox"
+    },
+    "5c8a6ff079f85a8afbb2ce31": {
+      "first_seen": "2026-12-17T16:52:36Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-42982e34da9b4f21a560"
     },
     "5c98b69c446552546ce6d49c": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -10837,6 +10858,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/klang"
     },
+    "a8f6e8bf74fa6f810fea2aef": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/clueso"
+    },
     "a905e2dc78e0acc5e245fd13": {
       "first_seen": "2026-10-26T11:34:46Z",
       "status": "too_old",
@@ -11858,6 +11884,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "bac2ff17914a83bdb41568b1": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-d32f6c4e9e38b14aae4d"
+    },
     "bae57772675d5663574b10fc": {
       "first_seen": "2026-11-21T08:14:21Z",
       "status": "too_old",
@@ -11883,6 +11914,11 @@
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/friday-work"
+    },
+    "bb6110c349b9194baa00907b": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/gemini-decision-2"
     },
     "bb7150edc0d0d7dee3d98143": {
       "first_seen": "2026-12-01T22:39:04Z",
@@ -14803,6 +14839,12 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/mister-blocks"
+    },
+    "eae64341beb48d627c228b49": {
+      "first_seen": "2026-12-17T16:52:35Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/evalrouter-by-kimpton-2"
     },
     "eafc1a922e5c78b5a255ce41": {
       "first_seen": "2026-11-03T09:27:30Z",

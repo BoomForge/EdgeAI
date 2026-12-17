@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T03:27:55Z",
+    "at": "2026-12-17T10:27:29Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 3,
+    "prefiltered": 6,
+    "queued": 7,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 6,
     "warnings": 0
   },
-  "runs": 288,
+  "runs": 289,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -882,6 +882,11 @@
       "first_seen": "2026-11-18T07:17:49Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-d2978c466fa9633237da"
+    },
+    "0e33873ddfee1bf3234a11c9": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/ateve"
     },
     "0e365028518c38e91ece0fda": {
       "first_seen": "2026-11-10T20:02:33Z",
@@ -1938,6 +1943,11 @@
       "first_seen": "2026-11-30T13:26:02Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/episode-2"
+    },
+    "1dcff5d03e3af91c9a846b0c": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/infercloud"
     },
     "1de160fdef697ea04daf286c": {
       "first_seen": "2026-12-13T09:07:01Z",
@@ -3222,6 +3232,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/thebold"
     },
+    "337a0b8ac1fc3ebd3aa18dfb": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/maptera"
+    },
     "33916f2d41206686ffcac7de": {
       "first_seen": "2026-12-03T19:29:16Z",
       "search_score": 1,
@@ -3976,6 +3992,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/arcjet"
     },
+    "3f70861db09b3363f463bb1e": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/keyplar"
+    },
     "3f8abf82bd643f9564db08c6": {
       "first_seen": "2026-11-01T13:14:08Z",
       "status": "too_old",
@@ -4698,6 +4719,11 @@
       "first_seen": "2026-10-22T07:30:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/claire-mail"
+    },
+    "4ada3dd7d02c65a6f36b5ec5": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/onestats"
     },
     "4aec34f217c070879c31004a": {
       "first_seen": "2026-12-11T11:49:23Z",
@@ -6245,6 +6271,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/music-dawn"
     },
+    "61d5179b34d4b910b2b1ab62": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/dune-4"
+    },
     "61dd00201fe85b074c6cfea6": {
       "first_seen": "2026-11-30T02:53:25Z",
       "status": "queued",
@@ -6891,6 +6922,11 @@
       "status": "queued",
       "url": "https://newsletter.futurepedia.io/p/one-message-builds-your-whole-product-launch-in-claude-12-11-2026"
     },
+    "6c6c4a065d2f413227ce575b": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/hermes-4"
+    },
     "6c9a3778997db3fc25b1b0b9": {
       "first_seen": "2026-10-27T12:46:49Z",
       "search_score": 0,
@@ -7201,6 +7237,11 @@
       "first_seen": "2026-11-17T08:20:02Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/recall-ai"
+    },
+    "7155538c26638ad235a7a61e": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps"
     },
     "7157c7d19069852befd5724a": {
       "first_seen": "2026-10-03T00:46:04Z",
@@ -7876,6 +7917,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/umbra-mail"
+    },
+    "7af2580c42d3d05fd9f8862f": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/google-maps-driving-simulator"
     },
     "7af48a3cbaa19c506e59d2e9": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -9062,6 +9109,11 @@
       "status": "queued",
       "url": "https://qwenlm.github.io/blog/page/2/"
     },
+    "8dfd323c45da32db873a1a47": {
+      "first_seen": "2026-12-17T10:27:28Z",
+      "status": "queued",
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+    },
     "8e1f3261dca77971c98b7c0a": {
       "first_seen": "2026-12-10T05:58:49Z",
       "status": "queued",
@@ -9295,6 +9347,12 @@
       "first_seen": "2026-11-11T00:37:31Z",
       "status": "queued",
       "url": "https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "92100bd8aff70d2f4ab73df9": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/mailspring"
     },
     "921bd3f501f17f11b29fbf1b": {
       "first_seen": "2026-12-12T05:47:22Z",
@@ -10532,6 +10590,11 @@
       "first_seen": "2026-12-12T05:47:22Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/solar-mini-4-5-by-upstage"
+    },
+    "a46b51f5b563ed552d0221bb": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/layer-4"
     },
     "a48e52007960d5cfdfe36b4d": {
       "first_seen": "2026-10-21T20:18:30Z",
@@ -11973,6 +12036,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
     },
+    "bdc7f645e72b1dd5cbbc05a4": {
+      "first_seen": "2026-12-17T10:27:25Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-0ce97deee296ba1eb430"
+    },
     "bdccd1b2e1deb4b775d390e6": {
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
@@ -12003,6 +12071,12 @@
       "first_seen": "2026-10-10T00:00:12Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/voicera-3"
+    },
+    "be18e8fac4ff71fdf6b97156": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tonen"
     },
     "be1b86c481c302c68260f79f": {
       "first_seen": "2026-12-04T10:00:12Z",
@@ -12673,6 +12747,11 @@
       "first_seen": "2026-10-13T10:55:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/meta-ai"
+    },
+    "c8e31a298627a4eb9961f7c9": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/caramel-2-3"
     },
     "c8fda061ae8e72055669bb24": {
       "first_seen": "2026-10-29T13:31:50Z",
@@ -13457,6 +13536,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/resurf-2"
     },
+    "d56a4c88cbd45964a2f757d1": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/asa-calendar"
+    },
     "d586a5e7cdfd5c0e54b766e1": {
       "first_seen": "2026-10-30T09:55:37Z",
       "search_score": 0,
@@ -13980,6 +14065,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/reika"
     },
+    "dd9cfbfe2c3ba1a392e411d2": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/vibe-buddy"
+    },
     "dda80ddeff6ba44350898844": {
       "first_seen": "2026-10-10T11:25:13Z",
       "status": "queued",
@@ -14241,6 +14331,11 @@
       "first_seen": "2026-12-02T17:53:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/landbase"
+    },
+    "e1ce14cb0811884836ba783c": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/plumbline"
     },
     "e1d1690b462a275fe49d5bd1": {
       "first_seen": "2026-10-05T18:53:47Z",
@@ -14763,6 +14858,12 @@
       "first_seen": "2026-10-29T13:31:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/gemini-4-carbon"
+    },
+    "ebe728786bbb33f42859fe49": {
+      "first_seen": "2026-12-17T10:27:24Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/zplayer"
     },
     "ebfdb4247c3f515295b4a597": {
       "first_seen": "2026-11-07T13:56:47Z",

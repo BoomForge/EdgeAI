@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-16T20:54:10Z",
+    "at": "2026-12-17T01:44:16Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 1,
-    "queued": 33,
+    "queued": 12,
     "sources_ok": 28,
     "too_old": 0,
     "warnings": 3
   },
-  "runs": 289,
+  "runs": 290,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3162,6 +3162,11 @@
       "first_seen": "2026-11-25T02:01:46Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12697"
+    },
+    "2923d1f857657b3e080c0c04": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13399"
     },
     "292f4f804763bb12fdbf166d": {
       "first_seen": "2026-11-26T12:52:14Z",
@@ -7660,6 +7665,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.12906"
     },
+    "63669e6c8d4b5b845ee53f76": {
+      "first_seen": "2026-12-17T01:44:08Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.1"
+    },
     "6371c9c0ccef63e7d957a9fd": {
       "first_seen": "2026-11-04T02:58:30Z",
       "status": "queued",
@@ -8113,6 +8123,11 @@
       "first_seen": "2026-10-03T00:46:13Z",
       "status": "too_old",
       "url": "https://github.com/Aider-AI/aider/releases/tag/v0.86.2"
+    },
+    "68b4a516fea64a70efd0d62b": {
+      "first_seen": "2026-12-17T01:44:16Z",
+      "status": "queued",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0"
     },
     "68b700eb418103b90727f478": {
       "first_seen": "2026-12-11T21:24:09Z",
@@ -9277,6 +9292,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.31728"
     },
+    "7906ab145e5e73447f1ebd1d": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393"
+    },
     "790aa0147c130bb6e5c92d45": {
       "first_seen": "2026-11-05T05:50:06Z",
       "status": "queued",
@@ -9534,6 +9554,12 @@
       "first_seen": "2026-12-03T12:02:38Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.02599"
+    },
+    "7d0c9a2a72bb75093d8bc1d5": {
+      "first_seen": "2026-12-17T01:43:48Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
     },
     "7d0ed3cb5cb4581ac2aae88c": {
       "first_seen": "2026-10-15T15:06:59Z",
@@ -10508,6 +10534,11 @@
       "first_seen": "2026-12-08T23:38:56Z",
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+    },
+    "894511dee8fc1dc1195883c0": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13395"
     },
     "8947925b32aeb49e379fdfc5": {
       "first_seen": "2026-12-08T12:21:21Z",
@@ -12924,6 +12955,11 @@
       "first_seen": "2026-12-16T20:53:46Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13388"
+    },
+    "a86476cfee0925aad625b20e": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13398"
     },
     "a86d24c59c826150d16deb11": {
       "first_seen": "2026-10-30T19:57:06Z",
@@ -15776,6 +15812,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11550"
     },
+    "cdf8c2adbc520803a8a1c490": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13397"
+    },
     "ce04749f815e453957bf86b2": {
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
@@ -16267,6 +16308,11 @@
       "first_seen": "2026-11-18T12:14:24Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.21622"
+    },
+    "d43fb9f901ee73c09ce899d5": {
+      "first_seen": "2026-12-17T01:43:56Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
     },
     "d479c9a88cf521215d7ca156": {
       "first_seen": "2026-12-16T00:31:53Z",
@@ -17363,6 +17409,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12180"
     },
+    "e19bfad4c253d8986566056d": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13394"
+    },
     "e19c9e6ee550c24438cc92ab": {
       "first_seen": "2026-10-05T18:34:46Z",
       "status": "queued",
@@ -18023,6 +18074,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/james-beard-foundation/"
     },
+    "eaaafdef214a70c873b28388": {
+      "first_seen": "2026-12-17T01:44:09Z",
+      "status": "queued",
+      "url": "https://github.com/cline/cline/releases/tag/v4.1.30"
+    },
     "eac4d84ef949975e755c40f9": {
       "first_seen": "2026-11-11T22:15:42Z",
       "search_score": 0,
@@ -18133,6 +18189,11 @@
       "first_seen": "2026-10-13T21:32:33Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc2"
+    },
+    "ec295d4fb452f1d0369e3b1d": {
+      "first_seen": "2026-12-17T01:43:55Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13396"
     },
     "ec2d2fa26339699c7b1307f7": {
       "first_seen": "2026-12-05T04:43:11Z",
@@ -18923,6 +18984,11 @@
       "first_seen": "2026-11-02T20:30:37Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12057"
+    },
+    "f6ccd34c0e4f46bead9b8319": {
+      "first_seen": "2026-12-17T01:43:48Z",
+      "status": "queued",
+      "url": "https://blog.google/products/marketingplatform/360/google-marketing-platform-drop-december-2026/"
     },
     "f6cdbe2f16bc3202303a74d5": {
       "first_seen": "2026-10-22T07:18:23Z",

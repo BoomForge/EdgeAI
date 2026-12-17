@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-17T19:12:30Z",
-    "eligible": 105,
+    "at": "2026-12-17T22:48:34Z",
+    "eligible": 111,
     "evaluated": 2,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -801,6 +801,11 @@
       "at": "2026-11-11T10:47:37Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12200"
+    },
+    "0bc13771c62be15038b9e553": {
+      "at": "2026-12-17T22:48:18Z",
+      "status": "expired",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
     },
     "0be66981e5a9848bfc3141a4": {
       "at": "2026-10-05T07:01:46Z",
@@ -2515,6 +2520,20 @@
       "at": "2026-11-21T21:14:02Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/"
+    },
+    "2844e06924e87a07e9301cf4": {
+      "at": "2026-12-17T22:48:25Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-december-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e"
     },
     "284c66926bceb3efb2d4f537": {
       "at": "2026-11-26T03:13:16Z",
@@ -9058,6 +9077,20 @@
       },
       "url": "https://qwenlm.github.io/blog/page/2/"
     },
+    "8dfd323c45da32db873a1a47": {
+      "at": "2026-12-17T22:48:34Z",
+      "bootstrap": false,
+      "score": 90,
+      "status": "published",
+      "story_key": "stability-ai-stable-audio-signature-models",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
+        "source": "Stability AI News"
+      },
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+    },
     "8e1f3261dca77971c98b7c0a": {
       "at": "2026-12-13T15:56:36Z",
       "status": "expired",
@@ -9598,6 +9631,11 @@
         "source": "Kimi Research"
       },
       "url": "https://www.kimi.com/en/products/kimi-work"
+    },
+    "974ad9b2839a5e5f6e747d1b": {
+      "at": "2026-12-17T22:48:18Z",
+      "status": "expired",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
     },
     "9766caeadd39068f493b7770": {
       "at": "2026-11-22T01:29:09Z",
@@ -11573,6 +11611,11 @@
       "at": "2026-11-06T14:38:58Z",
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.14"
+    },
+    "b578db562ab9174439cd8b22": {
+      "at": "2026-12-17T22:48:18Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/"
     },
     "b57e64628791ddea39c53cdf": {
       "at": "2026-12-08T22:06:52Z",
@@ -16759,19 +16802,20 @@
     "artificial-analysis-changelog-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-december-2026.jpg",
-      "last_updated": "2026-12-17T01:08:03Z",
+      "last_updated": "2026-12-17T22:48:25Z",
       "post_id": "8531574047647320677",
       "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-benchmark.html",
-      "score": 85,
+      "score": 92,
       "source_image_source": "Artificial Analysis Changelog",
       "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
       "source_urls": [
         "https://artificialanalysis.ai/changelog#edgeai-486eda6c8dbd5fe555a1",
         "https://artificialanalysis.ai/changelog#edgeai-2f079a5dcdcce3c88282",
-        "https://artificialanalysis.ai/changelog#edgeai-a8b9518df5f6d7dcf46d"
+        "https://artificialanalysis.ai/changelog#edgeai-a8b9518df5f6d7dcf46d",
+        "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e"
       ],
       "status": "CONFIRMED",
-      "title": "Artificial Analysis Changelog Expands With DeepSeek V4.1 Flash and Nemotron 3.5 Decision Updates",
+      "title": "Artificial Analysis Changelog Adds GPT-6.3 Astra, Mistral 5 Flash, and Salesforce Koa Decisions Evaluations",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -24402,6 +24446,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 93,
+        "source": "Stability AI News"
+      }
+    },
+    "stability-ai-stable-audio-signature-models": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/stability-ai-stable-audio-signature-models.jpg",
+      "last_updated": "2026-12-17T22:48:34Z",
+      "post_id": "4839298921499551908",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/stability-ai-introduces-signature.html",
+      "score": 90,
+      "source_image_source": "Stability AI News",
+      "source_image_url": "http://static1.squarespace.com/static/6213c340453c3f502425776e/62f2452bc121595f4d87c713/6b22f0a295458e789f9a5f73/1797545004573/Stable_Audio_Signature_Models_Intro_Blog_Thumbnail_1x1.png?format=1500w",
+      "source_urls": [
+        "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+      ],
+      "status": "CONFIRMED",
+      "title": "Stability AI Introduces Signature Models for Custom Audio Generation in Stable Audio 3",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 95,
         "source": "Stability AI News"
       }
     },

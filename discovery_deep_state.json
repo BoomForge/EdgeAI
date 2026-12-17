@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T16:52:40Z",
+    "at": "2026-12-17T21:10:19Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 2,
-    "queued": 5,
+    "prefiltered": 0,
+    "queued": 9,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 290,
+  "runs": 291,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -962,6 +962,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4a24fa6dea7e1b93682d"
     },
+    "0f1c2793c82a49643f8334ad": {
+      "first_seen": "2026-12-17T21:10:18Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133630763287634321"
+    },
     "0f5a3602d9de792745aaeeed": {
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "queued",
@@ -1682,6 +1687,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/coemic"
+    },
+    "19757adf6fd03615982633fa": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://mistral.ai/news/mistral-5/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "1977358a53e0880f62ddfbc5": {
       "first_seen": "2026-10-06T00:46:20Z",
@@ -2497,6 +2507,11 @@
       "first_seen": "2026-11-18T16:39:40Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/"
+    },
+    "2844e06924e87a07e9301cf4": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e"
     },
     "284c66926bceb3efb2d4f537": {
       "first_seen": "2026-11-22T22:27:52Z",
@@ -5655,6 +5670,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-ee87714c63f079e807e9"
     },
+    "58b7ee6843c35b5d25ad24e9": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/conjectures?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "58cacbea92d686c370a5d37d": {
       "first_seen": "2026-12-01T04:07:55Z",
       "status": "queued",
@@ -6974,6 +6994,11 @@
       "first_seen": "2026-10-03T00:46:02Z",
       "status": "queued",
       "url": "https://qwenlm.github.io/blog/qwen-image/"
+    },
+    "6d3f253e9c78190152b3136b": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-f7047f72d0b1aed2d6f6"
     },
     "6d467d6c43f83349b65a68dc": {
       "first_seen": "2026-10-15T19:05:42Z",
@@ -10988,6 +11013,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/open-inspector"
     },
+    "aa9cae94de6b73fbe1d813b0": {
+      "first_seen": "2026-12-17T21:10:18Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133667947591979184"
+    },
     "aaa4e847bdb50df46c629421": {
       "first_seen": "2026-10-28T15:20:01Z",
       "status": "too_old",
@@ -11465,6 +11495,11 @@
       "first_seen": "2026-10-24T11:25:53Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/agentvalley"
+    },
+    "b325cd3d4c695f38bb104061": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses?utm_source=futuretools.io&utm_medium=newspage"
     },
     "b3443a75898d25da3e7e9dbb": {
       "first_seen": "2026-12-13T09:07:01Z",
@@ -14622,6 +14657,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-2893e3e805aad49dbb6a"
     },
+    "e65550c9cba58a9020b2815f": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://docs.leonardo.ai/docs/lucid-motion?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "e656d65ebccdc4a55debde71": {
       "first_seen": "2026-11-25T14:13:49Z",
       "search_score": 0,
@@ -15961,6 +16001,11 @@
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/scroogefrog-ai-antifraud"
+    },
+    "fbe359bfb9b2a4a9c60a5df6": {
+      "first_seen": "2026-12-17T21:10:15Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/vocci"
     },
     "fc152ff68513727f347182c9": {
       "first_seen": "2026-10-03T00:46:03Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T19:48:24Z",
+    "at": "2026-12-17T23:26:28Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
-    "queued": 15,
+    "prefiltered": 1,
+    "queued": 6,
     "sources_ok": 28,
     "too_old": 0,
     "warnings": 3
   },
-  "runs": 293,
+  "runs": 294,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -573,6 +573,11 @@
       "first_seen": "2026-10-21T05:49:00Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26979"
+    },
+    "08b3e15d10146f16ed3d4e5d": {
+      "first_seen": "2026-12-17T23:26:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437"
     },
     "08c74d349556440c37186911": {
       "first_seen": "2026-10-27T06:24:40Z",
@@ -2264,6 +2269,12 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.101.6"
     },
+    "1c87461fab3fd830e15031ba": {
+      "first_seen": "2026-12-17T23:26:02Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-ask-a-scientist-video/"
+    },
     "1c948c95b065977a6cda6fea": {
       "first_seen": "2026-10-23T00:01:58Z",
       "status": "queued",
@@ -3691,6 +3702,11 @@
       "first_seen": "2026-11-06T01:38:46Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12138"
+    },
+    "2fdc32967491e2edfc9a8cda": {
+      "first_seen": "2026-12-17T23:26:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438"
     },
     "2ffb2d4390ec3e1f250c6a18": {
       "first_seen": "2026-12-11T04:31:11Z",
@@ -6877,6 +6893,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    "579919bd5c0d04b42ab53725": {
+      "first_seen": "2026-12-17T23:26:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13441"
     },
     "57a41162ec1b7dc97179496a": {
       "first_seen": "2026-11-10T20:29:56Z",
@@ -12309,6 +12330,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.9.0"
     },
+    "9dd315e7d2693f6e31578187": {
+      "first_seen": "2026-12-17T23:26:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445"
+    },
     "9de27cffa1f4262df9dc4672": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -16724,6 +16750,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.15599"
     },
+    "d69cdbde3651b61c2b5a6a90": {
+      "first_seen": "2026-12-17T23:26:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442"
+    },
     "d6aae032ad2f2498103a4404": {
       "first_seen": "2026-11-20T08:40:14Z",
       "status": "queued",
@@ -19767,6 +19798,11 @@
       "first_seen": "2026-10-28T07:28:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.35904"
+    },
+    "fceabfe70e34b6329aeb34d0": {
+      "first_seen": "2026-12-17T23:26:09Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"
     },
     "fcec1b84be933ab3ab3589c7": {
       "first_seen": "2026-11-04T02:58:30Z",

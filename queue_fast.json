@@ -2438,6 +2438,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "fceabfe70e34b6329aeb34d0",
+      "discovered_at": "2026-12-17T23:26:09Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-17T22:05:01Z",
+      "search_score": 14,
+      "source_name": "Ollama Releases",
+      "summary": "What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by @pdevine in #20635 mlxrunner: leave a qwen4 head that is not 8-bit to the target by @jaingaurav in #20592 model/renderers: support MolmoWeb2 browser actions by @pdevine in #20604 New Contributors @Sampsonyu made their first contribution in #20564 @Lanqiao-Luca made their first contribution in #19897 @jayd609 made their first contribution in #20606 Full Changelog : v0.40.23...v0.40.24-rc0",
+      "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "48242e957d38a961d52a5e03",
       "discovered_at": "2026-12-09T07:56:45Z",
       "kind": "local-ai",
@@ -3054,20 +3068,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "7759d03c585cff389b63dc06",
-      "discovered_at": "2026-12-04T07:47:18Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-03T23:12:15Z",
-      "search_score": 8,
-      "source_name": "llama.cpp Releases",
-      "summary": "rpc : fix stale alloc_size cache entry reused for larger src tensor ( #33611 ) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or FLASH_ATTN_EXT on CUDA/Metal with the KV length. A size cached for a small src could be reused for a larger one, overrunning the server-side compute buffer. Key the cache on the full layout of the tensor and its srcs, reusing the supports_op key (renamed to op_layout_key), and move the cache and its mutex from function-level statics into ggml_backend_rpc_buffer_type_context. ref: #30794 Testing done (on Apple M4 Max): TEST_RPC_DEVICE=MTL0 bash tests/test-rpc-multi-server.sh build/bin/ggml-rpc-server build/bin/test-rpc-multi-server Assisted-by: Claude Opus 5.5 Co-authored-by: Brian Woods me@brian.biz Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76073241 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12971",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "3120f5216081c77d392a26b3",
       "discovered_at": "2026-12-16T20:53:46Z",
       "kind": "local-ai",
@@ -3502,6 +3502,6 @@
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-17T19:48:24Z",
+  "updated_at": "2026-12-17T23:26:28Z",
   "version": 2
 }

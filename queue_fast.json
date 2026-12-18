@@ -3040,20 +3040,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "1b56cdecb384b4affc6808f9",
-      "discovered_at": "2026-12-04T16:43:15Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-04T09:18:34Z",
-      "search_score": 8,
-      "source_name": "llama.cpp Releases",
-      "summary": "metal : accumulate the bf16 flash attention O in bfloat The bf16 prefill kernel kept the O accumulator in half while Q/K/V are bfloat, which mixed the accumulator type with the operands. Accumulate in bfloat and rescale the O matrix in float, since Metal does not allow bfloat4 *= float. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : fix flash attention kv_rows with partial K/V chunks The kv_rows path assumed the row lists are padded to the kernel chunk (256/64/32) and asserted it, so a partial last chunk was mishandled: the pad kernel copied cache columns instead of the gathered rows, and the pad buffer was sized/indexed per cache stream (ne13) instead of per q slice (ne03), so slices >= 1 read the wrong region the vec path did not gather the partial chunk through the row list and read V at the wrong pad offset, dropping the last chunk direct row reads applied the cache stream stride to a shared cache Gather the partial chunk through the row list, size the pad per slice, and zero the stream stride for direct row reads. Also allow BF16 K/V with kv_rows: the non-vec gather converts to F16 and the tensor path uses the f16 kernel over the gathered rows. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : use bfloat shared memory for the bf16 vec FA kernels The bf16 vec instantiations used the half shared-memory type set, so K/V were converted bfloat->half on load. Add FA_TYPES_BF with bfloat Q/K/V in shared memory so the vec kernels read bfloat directly through the direct K/V path, and convert Q from f32 to bfloat as the prefill bf16 kernel does. Add the tuned _q%d_ne%d bf16 variants to match the f16/quantized sets, since the fa_vec tuning selects them, and use a float4 broadcast for the zero-fill casts that bfloat4 does not accept. Add bf16 to the FA vec slice test types to cover the new path. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : gather the kv_rows K/V in their own type The non-vec kv_rows path always gathered the referenced rows into an F16 buffer, so a BF16 cache was converted to F16 and the attention ran the f16 kernels. Replace the use_kv_f16 flag with the type of the buffer that the attention reads: quantized K/V is still dequantized to F16, but the cache type is otherwise kept, so BF16 stays BF16 through the gather and the partial-chunk pad. The gather kernel is now same-type (template on T, no cast), the gather and pad sizes/strides use ggml_type_size(kv_type), and the tensor, half8x8 and vec pipeline selectors take kv_type instead of the boolean. Add BF16 gather tests for the half8x8 path with and without the pad. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : use clearer names for the FA kernel paths Replace the historical half8x8/half4x4 labels with the 8x8 simdgroup kernel and the vec kernel, matching the actual kernel families. Comment only, no functional change. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : trim redundant flash attention comments Update the kv_rows support check that still claimed a contiguous F16 copy with BF16 converted to F16, drop the duplicated kv_type, pad-per-slice, dense-op and column-order explanations, and keep only the comments that explain non-obvious behavior. Comment only, no functional change. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) metal : simplify the flash attention K/V type helpers Make kv_type the single source of truth for the type the flash attention kernels read, and derive dequant_kv from it (quantized cache and kv_type F16). Remove use_kv_f16 - its heuristic moves into kv_type - and use kv_type in the tensor path check and the is_q flag. This also enables the tensor path for a quantized rows gather whose shape fills the GPU. Remove the stale commented-out use_kv_f16/use_vec lines as well. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB)",
-      "title": "b12980: metal : support bf16 K/V and fix the FA kv_rows partial chunks (#33608)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12980"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "873ff7627a454154e328eaf5",
       "discovered_at": "2026-12-18T09:17:06Z",
       "kind": "local-ai",
@@ -3191,6 +3177,20 @@
       "summary": "server: remove legacy mmproj_model loading event ( #33676 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76461488 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b12991",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12991"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "182ff1cbef59848416b4a7af",
+      "discovered_at": "2026-12-18T15:51:17Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-18T12:33:01Z",
+      "search_score": 6,
+      "source_name": "llama.cpp Releases",
+      "summary": "The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-hip.so started failing with \"relocation out of range\" errors. Add GGML_HIP_OFFLOAD_COMPRESS (default ON), passing clang's --offload-compress to ggml-hip. This shrinks the embedded bundles by roughly 8x, keeping every kernel variant compiled while restoring plenty of headroom for the PC32 reach. Mirrors the CUDA backend, which already compresses its device code by default (GGML_CUDA_COMPRESSION_MODE). Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
+      "title": "b13465: ggml-hip : compress the embedded device code by default (#35094)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465"
     },
     {
       "bootstrap": false,
@@ -3502,6 +3502,6 @@
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-18T09:17:19Z",
+  "updated_at": "2026-12-18T15:51:40Z",
   "version": 2
 }

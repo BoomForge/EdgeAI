@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-18T01:49:27Z",
+    "at": "2026-12-18T07:20:26Z",
     "eligible": 121,
-    "evaluated": 5,
+    "evaluated": 2,
     "mode": "live",
-    "new_posts": 1,
-    "publish_actions": 1,
+    "new_posts": 2,
+    "publish_actions": 2,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -2631,6 +2631,11 @@
       "at": "2026-10-07T19:56:51Z",
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0-rc2"
+    },
+    "297804c941d40c1c012f72d7": {
+      "at": "2026-12-18T07:20:17Z",
+      "status": "expired",
+      "url": "https://openai.com/index/enterprise-ai-in-2027"
     },
     "2a095791e12a8566198b0285": {
       "at": "2026-10-15T20:18:52Z",
@@ -7534,6 +7539,20 @@
       "at": "2026-11-09T02:04:49Z",
       "status": "expired",
       "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "74de434fdd307c46a226590e": {
+      "at": "2026-12-18T07:20:21Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "salesforce-koa-decisions-preview-artificial-analysis",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-388273cc77649837a900"
     },
     "74dfc0664d3601e1fe29e3d3": {
       "at": "2026-11-22T01:29:09Z",
@@ -14907,6 +14926,20 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12306"
     },
+    "e86aae62215a24bc76a7862c": {
+      "at": "2026-12-18T07:20:26Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "openai-dynamic-weird-machine-programming-nginx",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
+        "source": "OpenAI News"
+      },
+      "url": "https://openai.com/index/dynamic-weird-machine-programming"
+    },
     "e8a95e9b22df9875a5142cea": {
       "at": "2026-10-17T17:58:33Z",
       "bootstrap": false,
@@ -21749,6 +21782,27 @@
         "source": "OpenAI News"
       }
     },
+    "openai-dynamic-weird-machine-programming-nginx": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openai-dynamic-weird-machine-programming-nginx.jpg",
+      "last_updated": "2026-12-18T07:20:26Z",
+      "post_id": "4718755959540068",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/openai-demonstrates-dynamic-weird.html",
+      "score": 92,
+      "source_image_source": "OpenAI News",
+      "source_image_url": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "source_urls": [
+        "https://openai.com/index/dynamic-weird-machine-programming"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenAI Demonstrates 'Dynamic Weird Machine Programming' Using GPT-6 Cyber Against NGINX Vulnerability",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
+        "source": "OpenAI News"
+      }
+    },
     "openai-eu-agentic-ai-adoption-report-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/openai-eu-agentic-ai-adoption-report-2026.png",
@@ -24369,6 +24423,27 @@
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 93,
         "source": "Sakana AI Blog"
+      }
+    },
+    "salesforce-koa-decisions-preview-artificial-analysis": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/salesforce-koa-decisions-preview-artificial-analysis.jpg",
+      "last_updated": "2026-12-18T07:20:21Z",
+      "post_id": "313037135094705976",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/salesforces-koa-decisions-preview.html",
+      "score": 88,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-388273cc77649837a900"
+      ],
+      "status": "CONFIRMED",
+      "title": "Salesforce's Koa Decisions (Preview) Debuts at #1 on Artificial Analysis Decision Index",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
       }
     },
     "sglang-v0-5-21-release": {

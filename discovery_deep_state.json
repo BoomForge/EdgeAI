@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-18T00:54:23Z",
+    "at": "2026-12-18T06:30:28Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 17,
+    "prefiltered": 0,
+    "queued": 2,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 292,
+  "runs": 293,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -6063,6 +6063,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/latch-7"
     },
+    "5e8136e677b706635357a5f5": {
+      "first_seen": "2026-12-18T06:30:25Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69"
+    },
     "5e826dcc3d0ab1d0dd259967": {
       "first_seen": "2026-12-11T11:49:23Z",
       "status": "queued",
@@ -7556,6 +7561,11 @@
       "first_seen": "2026-12-16T06:03:22Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/"
+    },
+    "74de434fdd307c46a226590e": {
+      "first_seen": "2026-12-18T06:30:24Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-388273cc77649837a900"
     },
     "74dfc0664d3601e1fe29e3d3": {
       "first_seen": "2026-11-18T23:09:59Z",

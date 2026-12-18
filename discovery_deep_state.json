@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-17T21:10:19Z",
+    "at": "2026-12-18T00:54:23Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 9,
+    "prefiltered": 1,
+    "queued": 17,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 291,
+  "runs": 292,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2249,6 +2249,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/deal-pilot"
     },
+    "230eafbba6c0a2801abee3f1": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "23178e6a594364e04f6a76d3": {
       "first_seen": "2026-10-15T22:14:55Z",
       "status": "queued",
@@ -2518,6 +2523,12 @@
       "status": "queued",
       "url": "https://openai.com/index/perplexity-and-intelligence/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "2861fb360ba6475d914eae86": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/bezelcut"
+    },
     "2868f0eaf01a650f5954579d": {
       "first_seen": "2026-10-18T10:57:54Z",
       "status": "too_old",
@@ -2766,6 +2777,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-0c571b26db3fe2459e7c"
     },
+    "2cab766c5d6e1464600fd660": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/"
+    },
     "2cac5fffb268480cb1ec8885": {
       "first_seen": "2026-10-26T21:56:09Z",
       "status": "queued",
@@ -2947,6 +2963,11 @@
       "first_seen": "2026-10-22T18:07:07Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/22/armin-ronacher/"
+    },
+    "2ee0b351fa8c3e736e4d65fb": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "2ef3646bb17e1ab0ade5620e": {
       "first_seen": "2026-10-20T10:21:00Z",
@@ -5274,6 +5295,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/infaiw"
     },
+    "53318c3623ab4c3efa522027": {
+      "first_seen": "2026-12-18T00:54:23Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133679235982131546"
+    },
     "534288042090c3e47547ff44": {
       "first_seen": "2026-10-30T09:55:37Z",
       "status": "too_old",
@@ -5630,6 +5656,11 @@
       "first_seen": "2026-12-10T22:29:29Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/baton-10"
+    },
+    "58235a723f57ad75c22a477a": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://openai.com/index/pbc-impact-report-2026/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "582acc501becaba4fff59638": {
       "first_seen": "2026-10-08T08:53:54Z",
@@ -6735,6 +6766,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/theysaid"
     },
+    "68f02f91380d134663fca9d9": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "68f59b89b4d78cf84a0cdf21": {
       "first_seen": "2026-10-03T00:46:05Z",
       "status": "queued",
@@ -7431,6 +7467,11 @@
       "first_seen": "2026-10-14T18:00:57Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/exodus-by-elim-io"
+    },
+    "73d42aebec9febe02738550c": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
     },
     "73d6684f69e16267a8161d30": {
       "first_seen": "2026-10-14T18:01:01Z",
@@ -8844,6 +8885,11 @@
       "first_seen": "2026-10-17T08:44:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/caldera"
+    },
+    "88c5f62753ce04da8e261c5e": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage"
     },
     "88dbac989446ec7bf0a06415": {
       "first_seen": "2026-10-04T12:47:33Z",
@@ -10528,6 +10574,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/cloakpane"
     },
+    "a32ab4c4bb72111426e5310f": {
+      "first_seen": "2026-12-18T00:54:23Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133687973107405202"
+    },
     "a3323ce37a6dcf1415e1b97e": {
       "first_seen": "2026-10-08T21:27:34Z",
       "status": "queued",
@@ -11119,6 +11170,11 @@
       "first_seen": "2026-12-08T17:01:14Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/wakerig"
+    },
+    "ac56995a57c51b97e9cd86a1": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/"
     },
     "ac585c8332eec669c07540b5": {
       "first_seen": "2026-12-16T23:25:32Z",
@@ -12900,6 +12956,11 @@
       "status": "queued",
       "url": "https://bfl.ai/licensing"
     },
+    "ca0cc44128d2831f37f29993": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-d6b5454529383633847f"
+    },
     "ca154376a9b0f3a20225e3a3": {
       "first_seen": "2026-12-08T05:21:38Z",
       "status": "too_old",
@@ -13151,6 +13212,11 @@
       "first_seen": "2026-12-12T05:47:22Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+    },
+    "ceaf4990da91a2e5ede45595": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type?utm_source=futuretools.io&utm_medium=newspage"
     },
     "cebaf65a29c395b5531be001": {
       "first_seen": "2026-12-16T23:25:32Z",
@@ -13619,6 +13685,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/axonnic"
     },
+    "d59201b254790908f59623c2": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "d5a178a028e4b6fd4c0da3f0": {
       "first_seen": "2026-10-04T12:47:33Z",
       "status": "too_old",
@@ -14079,6 +14150,11 @@
       "first_seen": "2026-10-26T11:34:46Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/minimax-4"
+    },
+    "dce0ab647157e7257defd73e": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice?utm_source=futuretools.io&utm_medium=newspage"
     },
     "dceae6d73e85f8310f2b6c5f": {
       "first_seen": "2026-12-02T17:53:04Z",
@@ -15215,6 +15291,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/hoverine"
     },
+    "f04031cd102b196ccccc4abc": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
+    },
     "f046fa1f0c2a4483a15cbd04": {
       "first_seen": "2026-10-22T01:57:55Z",
       "status": "queued",
@@ -15434,6 +15515,11 @@
       "first_seen": "2026-12-09T02:31:43Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-f5202148f78c2612ffe7"
+    },
+    "f300b319eab13a047bdbe244": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-f3d7a10b8dde72f2043c"
     },
     "f3088a6a94e4dd3182606126": {
       "first_seen": "2026-11-13T21:40:47Z",
@@ -16033,6 +16119,11 @@
       "search_score": -4,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/hiring-right-now"
+    },
+    "fc91640e9e6e4ffc0772cf3a": {
+      "first_seen": "2026-12-18T00:54:20Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/"
     },
     "fca408f4a6c439e1c5ea4037": {
       "first_seen": "2026-11-21T08:14:20Z",

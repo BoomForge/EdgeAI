@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-18T15:51:40Z",
+    "at": "2026-12-18T20:24:25Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 30,
+    "queued": 11,
     "sources_ok": 28,
     "too_old": 0,
     "warnings": 3
   },
-  "runs": 297,
+  "runs": 298,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2024,6 +2024,11 @@
       "first_seen": "2026-11-05T05:50:00Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.06489"
+    },
+    "19d635a98d3ebde458803b7c": {
+      "first_seen": "2026-12-18T20:23:58Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467"
     },
     "19faa5f65bbd69f24b3dbe06": {
       "first_seen": "2026-10-16T05:36:28Z",
@@ -7215,6 +7220,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11851"
     },
+    "59a3bc9939b05d6be576fd5b": {
+      "first_seen": "2026-12-18T20:23:47Z",
+      "status": "queued",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
     "59a8a5dd3afc5312ddaeaf7c": {
       "first_seen": "2026-11-10T20:29:49Z",
       "status": "queued",
@@ -7510,6 +7520,11 @@
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.26731"
+    },
+    "5deaeedc4f145dbf66cdcd68": {
+      "first_seen": "2026-12-18T20:23:48Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     "5df3271a9d94a9ebd28a7168": {
       "first_seen": "2026-12-16T00:32:01Z",
@@ -10793,10 +10808,20 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.10563"
     },
+    "88025a066ce02832c2d2747d": {
+      "first_seen": "2026-12-18T20:23:58Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468"
+    },
     "880359f1f5825e28b64743ae": {
       "first_seen": "2026-11-21T19:46:40Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12614"
+    },
+    "88243b2551bd3a7bd598ae39": {
+      "first_seen": "2026-12-18T20:23:47Z",
+      "status": "queued",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     "8824a722fbbd4c31d76b2acd": {
       "first_seen": "2026-10-03T05:43:25Z",
@@ -10842,6 +10867,11 @@
       "first_seen": "2026-11-06T08:29:21Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12164"
+    },
+    "88f5bfc0a828ea1a25fbd3da": {
+      "first_seen": "2026-12-18T20:23:47Z",
+      "status": "queued",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
     },
     "88fcfb910d75dfb8c41176e8": {
       "first_seen": "2026-12-08T01:35:40Z",
@@ -16782,6 +16812,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11684"
     },
+    "d3f6cf895b4ce8c810f6c0ae": {
+      "first_seen": "2026-12-18T20:23:56Z",
+      "status": "queued",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3"
+    },
     "d419e01c6d985788362d145e": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -16959,6 +16994,11 @@
       "first_seen": "2026-11-23T10:28:49Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.26730"
+    },
+    "d5f66f509930544b5d8f0171": {
+      "first_seen": "2026-12-18T20:23:48Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
     },
     "d5fd2a650be5b15efcb9d96c": {
       "first_seen": "2026-12-09T07:56:39Z",
@@ -17183,6 +17223,11 @@
       "first_seen": "2026-12-16T00:31:54Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.19157"
+    },
+    "d83a856607b58afde171dc27": {
+      "first_seen": "2026-12-18T20:23:47Z",
+      "status": "queued",
+      "url": "https://openai.com/index/market-beyond-your-means"
     },
     "d845b2f63f5fd357895773c4": {
       "first_seen": "2026-11-19T10:08:59Z",
@@ -18577,6 +18622,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/georgia-forestry-foundation-mass-timber/"
     },
+    "e9ab9595921c2159781dda00": {
+      "first_seen": "2026-12-18T20:24:21Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.53"
+    },
     "e9ad1bdc518b3917e6423641": {
       "first_seen": "2026-11-05T05:50:00Z",
       "status": "queued",
@@ -19132,6 +19182,11 @@
       "first_seen": "2026-10-14T10:22:27Z",
       "status": "queued",
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/impact-challenge-ai-science-recipients/"
+    },
+    "f0c583b9a84d8382d6316162": {
+      "first_seen": "2026-12-18T20:24:11Z",
+      "status": "queued",
+      "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.3"
     },
     "f0e35a5b9983adee52f87753": {
       "first_seen": "2026-11-10T20:29:56Z",

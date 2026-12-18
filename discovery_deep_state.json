@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-18T18:19:59Z",
+    "at": "2026-12-18T22:18:33Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 6,
-    "queued": 6,
+    "prefiltered": 4,
+    "queued": 12,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 295,
+  "runs": 296,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -973,6 +973,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2133630763287634321"
     },
+    "0f22949f74f837e6a99e8deb": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://openai.com/index/market-beyond-your-means/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "0f5a3602d9de792745aaeeed": {
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "queued",
@@ -1295,6 +1300,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/gotemail"
+    },
+    "1352beee62da947c624208ee": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "13833d51a95fc1aa6b4ad125": {
       "first_seen": "2026-12-02T17:53:04Z",
@@ -1803,6 +1813,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/sunsed"
+    },
+    "1b0c2b633f46fc3615033a36": {
+      "first_seen": "2026-12-18T22:18:31Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2133997777839604022"
     },
     "1b234b21dc2b6b0e10937479": {
       "first_seen": "2026-11-03T09:27:30Z",
@@ -3334,6 +3349,11 @@
       "first_seen": "2026-10-25T10:01:09Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/agentgrid-io"
+    },
+    "33c5e0af4795b598ac859680": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
     },
     "33e6d85a919c229f00ead8e5": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -6806,6 +6826,11 @@
       "status": "queued",
       "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "683a16dbf075035dc6a5f0cf": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "684177c7474e1f2690e84f7e": {
       "first_seen": "2026-11-17T00:23:44Z",
       "status": "too_old",
@@ -7720,6 +7745,11 @@
       "first_seen": "2026-11-29T13:15:59Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/deskvac"
+    },
+    "76169da04f56e26709fc669f": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "7618a72c6d5b7c6c063d938e": {
       "first_seen": "2026-12-12T05:47:22Z",
@@ -8817,6 +8847,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/never-boring-ai"
     },
+    "86a4ba9400a1eae1f333229f": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/ichi-go"
+    },
     "86b4ba3155e4ca0c3b2ffc22": {
       "first_seen": "2026-11-10T03:50:46Z",
       "status": "queued",
@@ -9076,6 +9112,12 @@
       "status": "queued",
       "url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "8a58e5db9dd8eb6075a69960": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/yakatale"
+    },
     "8a6239e23f7f708c6af7ca8b": {
       "first_seen": "2026-11-10T20:02:30Z",
       "status": "too_old",
@@ -9250,6 +9292,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tunnl-gg"
+    },
+    "8cd04e2153bd0d91e83e1b41": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "8d06d0c0faa09480bd962985": {
       "first_seen": "2026-11-19T21:52:25Z",
@@ -9860,6 +9907,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/athletica-3"
     },
+    "966aee8465b3830a138d8b14": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "967141e571a3a88a0b6520bf": {
       "first_seen": "2026-11-11T22:18:56Z",
       "status": "queued",
@@ -10308,6 +10360,11 @@
       "first_seen": "2026-12-04T10:00:12Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/chrupio"
+    },
+    "9dea9e38fd86e0985071c2ea": {
+      "first_seen": "2026-12-18T22:18:29Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-76fe44ceb2f3497c8cc7"
     },
     "9df3690531ba025df30aee96": {
       "first_seen": "2026-11-06T07:11:40Z",
@@ -11344,10 +11401,21 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/mrraudit"
     },
+    "ad325d6bbd2b0dd0eea04c92": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/spitball"
+    },
     "ad5871a4062185859b31a30f": {
       "first_seen": "2026-12-05T09:52:11Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/dockdoor-pro"
+    },
+    "ad6d8dd29b9408d04495a789": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "ad7da2b71173bdf8093730b1": {
       "first_seen": "2026-12-10T22:29:29Z",
@@ -15128,6 +15196,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/csuite"
     },
+    "ea316aaea16ea17d3aacf5c9": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "status": "queued",
+      "url": "https://youtu.be/shv234jzvXY?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "ea5393988595240846dbf311": {
       "first_seen": "2026-10-07T16:48:32Z",
       "status": "too_old",
@@ -15928,6 +16001,12 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2114753914939863260"
     },
+    "f68c2103005dc680b306487e": {
+      "first_seen": "2026-12-18T22:18:28Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/featuretape"
+    },
     "f68e4130196e02821447341e": {
       "first_seen": "2026-10-09T01:22:21Z",
       "status": "queued",
@@ -15980,6 +16059,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/epherem"
+    },
+    "f78f8c5c08658910f801e8f8": {
+      "first_seen": "2026-12-18T22:18:29Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-0cda983d7c5e12ced73b"
     },
     "f7bb5711ff42fff91747302f": {
       "first_seen": "2026-11-12T11:41:10Z",

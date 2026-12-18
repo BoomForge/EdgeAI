@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-17T22:48:34Z",
-    "eligible": 111,
-    "evaluated": 2,
+    "at": "2026-12-18T01:49:27Z",
+    "eligible": 121,
+    "evaluated": 5,
     "mode": "live",
     "new_posts": 1,
-    "publish_actions": 2,
+    "publish_actions": 1,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -3905,6 +3905,11 @@
       "at": "2026-12-05T13:50:59Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12917"
+    },
+    "3d130829cffe16e6733ff2fa": {
+      "at": "2026-12-18T01:49:16Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
     },
     "3d4aeac88b69acfaa9cd944c": {
       "at": "2026-11-19T04:08:21Z",
@@ -8653,6 +8658,14 @@
       "status": "expired",
       "url": "https://hermes-agent.nousresearch.com/docs/getting-started/installation#without-hermes-desktop"
     },
+    "87588e29dd0215bb95082882": {
+      "at": "2026-12-18T01:49:27Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "openai-global-post-election-report-2026",
+      "url": "https://openai.com/index/global-post-election-report"
+    },
     "875b1578b97ec40ee1f4e4e9": {
       "at": "2026-11-14T16:40:33Z",
       "status": "expired",
@@ -10821,6 +10834,11 @@
       },
       "url": "https://github.com/cline/cline/releases/tag/v4.1.24"
     },
+    "a80f56f832cd8f29b50f3807": {
+      "at": "2026-12-18T01:49:16Z",
+      "status": "expired",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
+    },
     "a8426dcdf9a2dd0dc3f668f9": {
       "at": "2026-10-09T21:39:00Z",
       "bootstrap": false,
@@ -10998,6 +11016,14 @@
         "source": "OpenRouter Rankings"
       },
       "url": "https://openrouter.ai/rankings#edgeai-6b8fc4b4458dcf0719ec"
+    },
+    "a9e79e8ade0e86345d99eb78": {
+      "at": "2026-12-18T01:49:22Z",
+      "bootstrap": false,
+      "score": 45,
+      "status": "ignored",
+      "story_key": "openai-perfectted-customer-story",
+      "url": "https://openai.com/business/customer-stories/perfectted"
     },
     "aa2d93de1ae70902a23c7bf5": {
       "at": "2026-10-05T07:01:46Z",
@@ -11833,6 +11859,14 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11510"
     },
+    "b9e09e746230010f2793a560": {
+      "at": "2026-12-18T01:49:25Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "deutsche-telekom-magenta-ai-assistant-openai",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+    },
     "ba1d377f69ab9ac9fdc93d09": {
       "at": "2026-10-29T21:19:42Z",
       "status": "expired",
@@ -12036,6 +12070,11 @@
       "at": "2026-12-07T23:57:10Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+    },
+    "bd333cb29006a72d3f6f0816": {
+      "at": "2026-12-18T01:49:16Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
     },
     "bd39e85492f319ef10266126": {
       "at": "2026-12-05T21:35:56Z",
@@ -12755,6 +12794,20 @@
       "at": "2026-11-13T22:55:05Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/10/muse-ember/"
+    },
+    "c814485db0743dcdf90e0e9f": {
+      "at": "2026-12-18T01:49:21Z",
+      "bootstrap": false,
+      "score": 93,
+      "status": "published",
+      "story_key": "sakana-code-and-fugu-max-v2",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 93,
+        "source": "Sakana AI Blog"
+      },
+      "url": "https://sakana.ai/sakana-code-release/"
     },
     "c84785b7885bca32a7cbe6b5": {
       "at": "2026-10-03T04:46:31Z",
@@ -15504,6 +15557,14 @@
       "at": "2026-12-13T15:56:36Z",
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-f5202148f78c2612ffe7"
+    },
+    "f300b319eab13a047bdbe244": {
+      "at": "2026-12-18T01:49:17Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-f3d7a10b8dde72f2043c"
     },
     "f3088a6a94e4dd3182606126": {
       "at": "2026-11-17T23:59:47Z",
@@ -24150,6 +24211,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 95,
+        "source": "Sakana AI Blog"
+      }
+    },
+    "sakana-code-and-fugu-max-v2": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/sakana-code-and-fugu-max-v2.jpg",
+      "last_updated": "2026-12-18T01:49:21Z",
+      "post_id": "2289807151886138196",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/sakana-ai-releases-sakana-code-agent_01626696350.html",
+      "score": 93,
+      "source_image_source": "Sakana AI Blog",
+      "source_image_url": "https://sakana.ai/assets/home/sakana_ogp.png",
+      "source_urls": [
+        "https://sakana.ai/sakana-code-release/"
+      ],
+      "status": "CONFIRMED",
+      "title": "Sakana AI Releases Sakana Code Agent and Fugu Max v2 Orchestration Model",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 93,
         "source": "Sakana AI Blog"
       }
     },

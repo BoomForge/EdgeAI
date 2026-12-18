@@ -1836,6 +1836,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "30bc467cf00aa22895aa281c",
+      "discovered_at": "2026-12-18T23:53:11Z",
+      "kind": "official",
+      "lane": "fast",
+      "priority": 1,
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "search_score": 14,
+      "source_name": "OpenAI News",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "cf43bdf1328935a67eb62f09",
       "discovered_at": "2026-12-15T04:03:29Z",
       "kind": "official",
@@ -2214,6 +2228,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "cafa28babd98a68fd2cb6f83",
+      "discovered_at": "2026-12-18T23:53:11Z",
+      "kind": "official",
+      "lane": "fast",
+      "priority": 1,
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "search_score": 0,
+      "source_name": "OpenAI News",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "620dd4cd8a62a45fc0100628",
       "discovered_at": "2026-12-16T20:53:38Z",
       "kind": "official",
@@ -2281,6 +2309,20 @@
       "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "a93b65704871ea83f608dfa6",
+      "discovered_at": "2026-12-18T23:53:24Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-18T23:37:30Z",
+      "search_score": 38,
+      "source_name": "LocalAI Releases",
+      "summary": "LocalAI 5.3.0 is out! llama.cpp reads prompts faster on supported hardware and now drafts in more situations without extra setup. Saved agents can take work from a chat, ask you a question, and wait for your answer, while the new Workers pages show what your machines are doing as they do it. Highlights: \u26a1 Our own llama.cpp backend: upstream plus a patchset we maintain, with faster prompts, more drafting and three speed controls in the model editor. \ud83e\udd1d Hand a job to a saved agent from a messaging app, answer its questions, and approve its changes. \ud83d\udcca Watch live tokens per second, GPU use and power on the redesigned Workers and This machine pages. \ud83d\udcbe Set disk limits and reclaim space. Distributed workers now do this by default. \ud83d\udd10 Sign in to personal MCP connectors with OAuth, and limit GitHub sign-in to your organizations. \ud83d\uddbc\ufe0f Edit images through POST /v1/images/edits . \ud83d\udccc TL;DR Area Summary Inference LocalAI's own patched llama.cpp backend: faster prompt processing on selected GPUs, drafting from the text by default, MTP with several streams. Agents Background jobs from messaging apps, run limits with a waiting line, pause and resume. Cluster Live telemetry and history, staged file reclaim, node weights, LAN pairing, sharing groups. API Image edits, a loaded-model flag, fixes for Anthropic, Responses, Ollama and grammar handling. Add-ons Forgejo connector, Talking Head, portable encrypted backups, trusted publishers. Models Qwen4 35B APEX builds, Sophon Realtime v2, AvatarForcing. Many old gallery entries are removed. Before you upgrade Distributed workers delete idle staged model copies when less than 10% of the disk is free. The frontend keeps its own copy and sends it again at the next load. Only files that a worker receives after the upgrade can be deleted. To turn this off, set LOCALAI_RECLAIM_MODELS_ENABLED=false or --reclaim-models-enabled=false on the worker. If two clusters share one model directory and one of them is older, turn it off. Storage reclaim docs Some llama.cpp outputs can differ from 5.2.0. Several speed changes that are on by default on NVIDIA GB10, Jetson Thor or RTX 5090 change the numbers slightly. To compare with upstream behaviour, select Use plain upstream llama.cpp in the model editor. This also turns off the speedups that do not change output. The int8 prompt path uses about 1 GiB more GPU memory where it is on (GB10, Jetson Thor, RTX 5090). Messaging bots are stricter. MCP tools and LocalAI client tools now need the sender to have permission to make changes. Only a direct chat from an account you marked This is me can hand work to a saved agent. Turns with no sender, such as loop wake-ups, get neither tool group. Gallery entries were removed: the Llama 2 and Llama 3.x generation (238 entries, #13797 ), 23 pre-2025 entries ( #13798 ), Olala, and the models of the retired backends. Installed models stay in place, but scripts and preload lists can no longer install these names. Change them before you upgrade. Retired backends: ace-step, neutts, outetts, the Python qwen-tts and vibevoice, TurboQuant and Olala. vibevoice-cpp and faster-qwen3-tts remain. NATS with JWT authentication: create the frontend credentials again with scripts/nats-auth-setup.sh . The frontend needs access to p2p.> . ( #13821 ) CORS proxy: it refuses requests that are not browser fetches, and only JSON, SSE and plain text keep their content type. ( #13809 ) API responses: an invalid image size or a json_schema that cannot become a grammar now returns 400 . Ollama /api/show returns 404 for an unknown tag. Sandbox add-on: upgrade every LocalAI frontend before you upgrade the add-on. \ud83d\ude80 New Features & Major Enhancements \u26a1 llama.cpp: faster prompts and more drafting This is our own llama.cpp backend. LocalAI builds upstream llama.cpp with a patchset that we maintain on top: 71 patches in this release. It adds our kernels, paged serving, streaming for models larger than memory and more, and carries some upstream pull requests before they are merged, with credit to their authors. It is not a hard fork: we keep the patches rebased on upstream, and Use plain upstream llama.cpp in the model editor switches the speedups off. See every patch . Prompt processing. New CUDA kernels cover dense projections, the recurrent layers of Qwen4 and the steps between matrix multiplications. Which ones are on depends on your GPU. These measurements use Qwen4-35B-A3B and compare each switch on against off on the same machine. They are separate tests, so do not add them. Change Hardware Measured prompt speed Output int8 dense, GDN and glue kernels together RTX 5090 4K tokens +10.3% to +19%, 16K +15.0% to +16.8% Changes slightly int8 dense projections Jetson Thor / GB10 16K tokens 12% / 6% faster Changes slightly Fused glue kernels (16K tokens) GB10 / Jetson Thor +6.1% (2922 to 3100 tok/s) / +3.6% Identical Drafting from the text. With no draft model and no MTP head, llama.cpp now drafts from the tokens it has already seen, and stops where this does not help. The output does not change. On GB10, Qwen3-8B at one stream gained 306% on code, 170% on edits and 444% on quoting against no drafting; prompts with nothing to draft ranged from -0.9% to +0.7%. Mixture-of-experts models do not get this by default with several slots. Turn it off with localai_ngram_auto:false . MTP with several streams. MTP no longer pauses when a second request arrives. On GB10 and Jetson Thor it drafts two tokens from two streams up. On GB10 with Qwen4-35B-A3B, this default gained 3% to 9% on average with two streams and 1% to 5% with four, compared with the adaptive controller. Some single cells were slower. Models that set spec_p_min above 0 still pause MTP above one stream. On Jetson Thor, a separate draft model now uses fixed-length drafts. Speed rows. Open Runtime tuning \u2192 Quick setup in the model editor. Set Faster prompts , Faster replies and, for models that stream from disk, Larger than memory . Maximum turns on options that change output. An advanced list shows each switch and whether it keeps output exact. Concurrency adds 2, 4 and a custom value. Serving. A finished prompt is saved while the server is idle: on a DGX Spark, median first token for 512-token prompts went from 337 to 311 ms with drafting off. Disk prompt cache restores no longer stop other streams for the whole read: with 8 streams on GB10, the longest gap at 128K tokens went from 3.5 s to 1.0 s, and the restored request starts later. Models larger than memory. Mixture-of-experts streaming fills its cache at load and uses the page cache when free memory allows. On a 16 GB Apple M4, a larger prompt batch read prompts 1.55x to 1.60x faster and cut the first token on a 6K document from 117 s to 73 s, with decoding 2% to 6% slower. Choose how far to tune prompts and replies. Patch inventory and measurements \u00b7 \ud83d\udd17 PR: #13950 \ud83e\udd1d Give agents work and stay in control Jobs from a chat. Ask a bot in a messaging app to hand work to a saved agent. LocalAI stores the job, gives you a short code, and sends the result and its files back to the conversation. The worker can ask you a question and wait. You can approve or deny a write it holds. In the web UI, background saved agents survive a restart and show their questions under Sub-agents and in the Inbox. A conversation can have four unfinished jobs, and a question expires after 24 hours. Run limits. Set how many runs each agent may have, plus a server limit (32 by default). Extra runs wait in line, and you can stop waiting. Pause an agent to stop new runs from chats, triggers, loops, workflows, add-ons and messaging apps. Turns that are already running finish. Destinations. Choose where an agent can send messages. Sending during automations is off by default. Connector files. Files returned by MCP tools are saved in the chat's work folder (10 files and 64 MiB per result, 1 GiB per chat). A worker asks a question and waits. Sub-agents and handover docs \ud83d\udcca See what your machines are doing The redesigned Workers pages show tokens per second, time to first token, prefill rate, GPU use, power and temperature where the platform reports them. A single machine gets the same view under This machine . Live total and per-stream rates come from the llama.cpp backend only, so update it on each worker. LocalAI keeps five-minute history for 7 days and daily history for 90 days, without model names or request content. You can also give a faster worker more traffic with LOCALAI_NODE_WEIGHT or Routing weight on its page. A strong prompt cache match still wins. On computers with both discrete and integrated GPUs, LocalAI now picks between them consistently; override this with LOCALAI_GPU_PREFERENCE . Live output rates and memory for one machine (a CPU-only one here). \ud83d\udd17 PRs: #13786 , #13832 , #13838 \ud83d\udcbe Keep disks from filling up Set a size limit, a free-space floor or an age limit for models and generated outputs under Settings \u2192 Storage , and preview what would be removed. The installed models list shows when each model was last used. On a single server, model and output reclaim are off until you turn them on. Turning on model reclaim deletes weights and configuration permanently, so pin the models you want to keep. Distributed workers reclaim staged copies by default (see the upgrade notes). Storage reclaim docs \ud83d\udda7 Pair and share between instances LAN pairing lets two instances find each other on the local network. Admins on both sides compare four words before they pair. It is off by default: enable --p2p-lan-pairing on both, or use the switch in the desktop launcher. Pairing alone grants no model access. Sharing groups collect paired devices and local accounts, and you can assign remotes and federation groups to them. Backend workers can now stay off the public DHT with --p2p-no-public-dht . If you run your own relay, it can require signed, short-lived tokens with per-tenant quotas (off by default, you provide the token issuer). \ud83d\udd17 PRs: #13915 , #13919 , #13773 \u00b7 P2P docs \ud83d\udd10 Sign-in, scanning and API OAuth for personal MCP connectors with PKCE, for Streamable HTTP servers over HTTPS. You may need to set LOCALAI_BASE_URL . ( #13962 ) GitHub organizations: set LOCALAI_GITHUB_ALLOWED_ORGS to limit who can sign in. Existing sessions and API keys are not revoked. ( #13889 ) Password reset from the CLI: local-ai auth reset-password --email <address> also ends the account's sessions. GGUF scanner: downloads are checked for suspicious content, and local-ai models scan <path> checks files you already have. It warns and does not block. ( #13771 , #13793 ) Image edits: POST /v1/images/edits works with image editing models such as Flux Kontext and Qwen-Image-Edit. White areas of a mask are repainted. One image per request. vLLM priority: service_tier and role priority reach vLLM when the model sets scheduling_policy: priority . /v1/models/capabilities now reports \"loaded\": true for loaded models. \ud83e\udde9 Add-ons and workflows Forgejo connector (new): agents read code, issues and pull requests, and with writes allowed open them and comment. It cannot merge or push. It has not yet been tested against a real Forgejo server, so please report what you find. ( #13986 ) Portable backups: move add-on data to another owner or instance in a passphrase-encrypted file. Sandbox data cannot move, and connectors stay paused until you hand them off. ( #13891 ) Trusted publishers: trust a signing identity for chosen OCI repositories, or review a file from an unknown signer once. ( #13689 ) Automations gain Data extractor and Decision steps, to turn text into your schema and branch on a model's answer. ( #13901 ) Sandbox: sandboxes can start from one shared copy of the files ( Shared files , off by default). Deleted files in a shared copy are not hidden from root inside the guest. Search: agents can search all their collections at once, and the Web add-on supports Sofya as a provider. Plugins can ask each person for settings such as a server address and token. Add-on authors also get new host features, including reminders, Home widgets and add-on messages in chats. \ud83e\udde0 Models, voice and video Qwen4 35B A3B APEX builds. I-Balanced is now the recommended pick for large GPUs, and I-Mini is an alternative for smaller ones. Context presets now go up to 1M. ( #13764 , #13782 , #13768 ) Sophon Realtime v2 (new): speech or text conversations with spoken replies through /v1/realtime , one conversation at a time. The download is 21.8 GB. A complete conversation with all four files on a GPU has not been verified yet. ( #13886 ) Talking Head (new add-on and avatarforcing-cpp backend): a portrait plus speech becomes a lip-synced 512x512 MP4, on CPU or NVIDIA CUDA. The AvatarForcing weights are licensed for non-commercial use only (CC BY-NC 4.0). On a 16-core x86 CPU, one second of speech takes about 15 s. In the setup, choose gemma-3-1b-it or another installed model for chat: the preselected Llama model is no longer in the gallery. ( #13508 ) \ud83d\udda5\ufe0f Interface and packaging Chats show when each message was written, and running chats stay at the top of the recent list. Pages share one layout with consistent widths. The server image is also published to ghcr.io/mudler/localai , and localai-proxy is now built for Windows. ( #13816 , #13836 , #13827 , #13804 ) \ud83d\udc1b Bug Fixes (recap) fix(anthropic) : Tool results are sent as tool messages. #13942 fix(openai) : Responses and Realtime link tool results to their calls, and background responses continue after the request ends. fix(ollama) : options.seed applies, done_reason reports length , and exact tags are honored. fix(grammars) : Local $ref pointers and type lists work, and invalid subschemas return an error instead of crashing. fix(llama-cpp) : Automatic drafting no longer stays off until reload. Decision models with joint or packed sets now work in SystemOne. #13950 , #13842 fix(llama-cpp) : reasoning_effort: none no longer fails on Qwen4, grpc_servers entries with host:port are used, and audio in other formats is converted. fix(vllm) : A reply with only reasoning no longer shows raw reasoning tags. fix(images) : Inpainting returns a working URL and honors size . fix(mcp) : Long tool, prompt and resource lists are read in full, and a slow server is skipped after 15 seconds. fix(distributed) : Disk space checks count files a worker already has, and finished output files no longer pile up. #13754 fix(install) : A failed model import from a URL can be retried. #13799 fix(launcher) : Server downloads resume, and Restart to update installs on macOS. fix(chat) : An unchanged message edit can be sent again, and Telegram passes quoted reply text to the model. #13800 , #13783 fix(docker) : The image includes git , so plugins install from Git repositories. #13760 \ud83d\udc52 Dependencies llama.cpp moves from a4e5552 to 80ca635 . The automated updates include five each for ds4 and ik_llama.cpp , three each for whisper.cpp and audio.cpp , two each for NeMo-Speech.cpp, sam3.cpp and omnivoice.cpp , and one each for CrispASR, colibri, stable-diffusion.cpp and the vLLM CUDA wheel. \ud83d\udcd6 Documentation New pages cover storage reclaim , model usage , the Forgejo, Talking Head and NostrFace search add-ons, and add-on reminders. Old go-skynet links now point to mudler/LocalAI . #13840 \ud83d\ude4c New Contributors Thanks to these first-time contributors: @AshrafAhmed9 : audio format conversion ( #13738 ) @appleguy : embeddings, rerank, vLLM and JSON response fixes ( #13682 , #13641 ) @gertjanal : colibri settings ( #13731 ) @hcharbonnier : inpainting and image size ( #13772 , #13780 ) @kstanghere : grammar, Responses, Realtime and user access fixes @Laihu08 : fish-speech WAV output ( #13887 ) @Mertbaturg : add-on directory links ( #13860 ) @nausicaea : qwen3-tts on Apple Silicon ( #13900 ) @pcbeingused33 : Ollama seed and MCP list paging ( #13740 , #13741 ) @pcfreak30 : Strata documentation ( #13955 ) @pgqihere : decision models and grammar errors ( #13842 ) @PHLIH : Strata packaging ( #13737 ) @qingyang0322-ai : documentation links ( #13840 ) @RealThanhNguyxn : Ollama model tags ( #13825 ) @SergeAx : background responses ( #13687 ) @siglesiasg : Anthropic tool results and drafting ( #13942 , #13950 ) @xianshujun : distributed model config revisions ( #13670 ) @yusufgurdogan : Sofya search ( #13894 ) @Zhuoxi2000 : Ollama done_reason ( #13906 ) Full Changelog : v5.2.0...v5.3.0",
+      "title": "v5.3.0",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0"
     },
     {
       "bootstrap": false,
@@ -2561,20 +2603,6 @@
       "summary": "model : fix grovemoe adjugate experts input and routing weights ( #33071 ) grovemoe : fix adjugate experts input and routing weights Assisted-by: Claude Code grovemoe : validate groups and preserve adjugate top-k Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77925802 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13067",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "39e846e57779fe91cddafde3",
-      "discovered_at": "2026-12-04T23:33:02Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-04T21:43:14Z",
-      "search_score": 11,
-      "source_name": "llama.cpp Releases",
-      "summary": "chat : apply named tool_choice in the qwen3-coder parser ( #33701 ) chat : apply named tool_choice in the qwen3-coder parser Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon chat : drop the qwen3-coder named tool_choice test Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76603489 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b12999",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999"
     },
     {
       "bootstrap": false,
@@ -3068,20 +3096,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "2de7d5763a6faf075493894f",
-      "discovered_at": "2026-12-04T23:33:02Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-04T23:10:12Z",
-      "search_score": 8,
-      "source_name": "llama.cpp Releases",
-      "summary": "hexagon: FlashAttention optimizations and a quick MatMul quant-scales follow-up   ( #33741 ) docs : document Hexagon worker stack budget, ddr_spad, and vextract Add developer guidelines for avoiding HVX-to-scalar vextract in hot loops and using ddr_spad_base to stay within the 16 KB worker stack budget. Assisted-by: Gemini hexagon : add strip-chunked FA mask scan and tile cmask skipping Chunk fa_scan_active_blocks over VTCM strips so large Br/n_kv masks no longer bail out to full-square attention, cap FP16 Br/Bc at 256, skip masked 32x32 tiles across HMX QK/O-update and HVX softmax, and outline softmax helpers. Assisted-by: Gemini hexagon : add 4-row-quad L1D softmax, fused Q8_0 KV, deep HMX, and fused O-norm Process 4 rows per quad with L1D buffers and binary-mask detection in FP16 softmax, fuse Q8_0 KV dequant+interleave, use HMX_LOAD_MPY_DEEP_F16 for QK and O-update, and fuse O-normalization into HVX O-store to drop the HMX O-norm pass. Assisted-by: Gemini hexagon : remove HVX-to-scalar vextract roundtrips from FA hot loops Keep row maxima, scales, and masks in HVX vectors via rotates, broadcasts, and predicated vector stores across FP16 and W8A8 FlashAttention loops, cutting Q6_R_vextract_VR count from 38 to 7 (0 in compute loops). Assisted-by: Gemini hexagon: make inspect options additive hexagon: remove sw-divs in fa code hexagon: fuse and eliminate separate passes for norm/... hexagon: further optimize fa tile mask hexagon: fix F8_E4M3 test failures due to INFs in the quant scales Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76634653 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b13001",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "873ff7627a454154e328eaf5",
       "discovered_at": "2026-12-18T09:17:06Z",
       "kind": "local-ai",
@@ -3362,6 +3376,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "b67d7ca81b63b1ea228af009",
+      "discovered_at": "2026-12-18T23:53:18Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-18T20:21:40Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (MacBook, M5 Max, 128GB)",
+      "title": "b13487: release : disable Ubuntu ROCm and revert HIP compression (#35140)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "e99ab91a6db5fad816f7c94e",
       "discovered_at": "2026-12-17T15:11:53Z",
       "kind": "local-ai",
@@ -3471,37 +3499,9 @@
       "summary": "tests: Make test-backend-tensor non-system-ggml-dependent ( #32432 ) Because of ../ggml/src/ggml-backend-impl.h Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82557663 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13394",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13394"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "a2b26572e9548974e8582c84",
-      "discovered_at": "2026-12-16T20:53:46Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-16T15:07:55Z",
-      "search_score": 5,
-      "source_name": "llama.cpp Releases",
-      "summary": "The bindings mapped each host expert tensor to one cached view. The loop passes of inkling2_loop read the expert tensors of the physical layers, and with a layer split a loop pass can be on another device than its physical layer. Each device then caches the same tensors in its own group, and the second binding replaced the first: the physical layer read the bank of the other device with the slot map of its own, so it computed with the wrong experts. Keep one binding per device. get_experts, get_scales and set_matmul_backend take the layer and pick the binding of its device, build_lora_mm_id passes the layer down from build_moe_ffn, and copy_experts picks the binding of the backend it copies to. The Hadamard check of the graph takes the cached views of all the devices. Fixes the inkling2_loop \"MoE cache, layer split\" case of test-llama-archs (rpc-cpu and metal model checks).",
-      "title": "b13383: moe-cache : bind the cached experts of each device separately (#34911)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13383"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "d3f6cf895b4ce8c810f6c0ae",
-      "discovered_at": "2026-12-18T20:23:56Z",
-      "kind": "open-source-creative",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-18T19:03:43Z",
-      "search_score": 3,
-      "source_name": "ComfyUI Releases",
-      "summary": "ComfyUI v0.49.3",
-      "title": "v0.49.3",
-      "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-18T20:24:25Z",
+  "updated_at": "2026-12-18T23:53:36Z",
   "version": 2
 }

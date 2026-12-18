@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-18T20:24:25Z",
+    "at": "2026-12-18T23:53:36Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 11,
+    "queued": 5,
     "sources_ok": 28,
     "too_old": 0,
     "warnings": 3
   },
-  "runs": 298,
+  "runs": 299,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3865,6 +3865,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/models-and-research/quantum-computing/magic-state-cultivation-quantum-computing/"
+    },
+    "30bc467cf00aa22895aa281c": {
+      "first_seen": "2026-12-18T23:53:11Z",
+      "status": "queued",
+      "url": "https://openai.com/index/faster-inference-with-etched"
     },
     "30c38a4f4bf9960ad2b06834": {
       "first_seen": "2026-10-09T06:41:16Z",
@@ -8324,6 +8329,11 @@
       "first_seen": "2026-10-26T21:51:38Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11909"
+    },
+    "67faf16e0978bc7964daac01": {
+      "first_seen": "2026-12-18T23:53:35Z",
+      "status": "queued",
+      "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.1"
     },
     "67ffc0a982f5d23d65bf5b92": {
       "first_seen": "2026-10-15T15:06:59Z",
@@ -13425,6 +13435,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.08811"
     },
+    "a93b65704871ea83f608dfa6": {
+      "first_seen": "2026-12-18T23:53:24Z",
+      "status": "queued",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0"
+    },
     "a94cf55dda58e660c947b7ed": {
       "first_seen": "2026-10-27T18:16:11Z",
       "status": "queued",
@@ -14493,6 +14508,11 @@
       "first_seen": "2026-10-17T08:48:33Z",
       "status": "queued",
       "url": "https://openai.com/index/benefit-street-partners"
+    },
+    "b67d7ca81b63b1ea228af009": {
+      "first_seen": "2026-12-18T23:53:18Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487"
     },
     "b696ffcebabf456a3b0a2e76": {
       "first_seen": "2026-12-08T01:35:20Z",
@@ -16104,6 +16124,11 @@
       "first_seen": "2026-10-15T05:40:20Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.19028"
+    },
+    "cafa28babd98a68fd2cb6f83": {
+      "first_seen": "2026-12-18T23:53:11Z",
+      "status": "queued",
+      "url": "https://openai.com/business/customer-stories/qodo"
     },
     "cb0a640f808b77e77b1219c5": {
       "first_seen": "2026-10-03T00:45:59Z",

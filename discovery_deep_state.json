@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-19T17:47:16Z",
+    "at": "2026-12-19T20:37:08Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 2,
+    "queued": 1,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 300,
+  "runs": 301,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -13125,6 +13125,11 @@
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    "c77a081a6e73b695d5062a62": {
+      "first_seen": "2026-12-19T20:37:04Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-fe390dfb768bd31f69d4"
     },
     "c79b0dba6b9d5b950876ea48": {
       "first_seen": "2026-11-29T13:15:59Z",

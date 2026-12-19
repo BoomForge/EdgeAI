@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-19T20:37:08Z",
+    "at": "2026-12-19T23:36:15Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 2,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 301,
+  "runs": 302,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -11778,6 +11778,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/feelmymac"
     },
+    "b16de3201428ef6fa26f6a6c": {
+      "first_seen": "2026-12-19T23:36:11Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-07c69e41ff567c204073"
+    },
     "b17a3a1d1c7c97e247db6f61": {
       "first_seen": "2026-11-12T03:15:57Z",
       "status": "queued",
@@ -13074,6 +13079,11 @@
       "first_seen": "2026-12-18T13:27:16Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/agentcall-3"
+    },
+    "c67c8d9b0a496c7d00c29cc2": {
+      "first_seen": "2026-12-19T23:36:11Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     },
     "c68c09911d8d7e6536d6ff08": {
       "first_seen": "2026-10-23T00:13:06Z",

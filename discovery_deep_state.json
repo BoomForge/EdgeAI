@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-18T22:18:33Z",
+    "at": "2026-12-19T01:31:14Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 12,
+    "prefiltered": 2,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 2,
     "warnings": 0
   },
-  "runs": 296,
+  "runs": 297,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -662,6 +662,11 @@
       "first_seen": "2026-11-19T04:24:06Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4e0e1f92fd6c13e5a423"
+    },
+    "09fb99a05fb8d2acfc1c021d": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/clipwing"
     },
     "09fd0368f651ff388312bcc2": {
       "first_seen": "2026-12-12T05:47:22Z",
@@ -3292,6 +3297,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/archie-3"
     },
+    "328fc2112934f61bd7cbd49d": {
+      "first_seen": "2026-12-19T01:31:13Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2134065741783773694"
+    },
     "32b1b407a33f8067297c2e92": {
       "first_seen": "2026-10-14T21:37:22Z",
       "status": "queued",
@@ -5027,6 +5037,11 @@
       "first_seen": "2026-11-06T20:59:28Z",
       "status": "queued",
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "4d8380876abb3c0767d604dd": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/murshid-browser"
     },
     "4daaf12faf959d5353bbf40c": {
       "first_seen": "2026-11-30T02:53:26Z",
@@ -7280,6 +7295,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tripps"
     },
+    "6f4683dd6ea1b78d7fe16f7a": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/cubicles-lol"
+    },
     "6f6084433480be6ed79c0a4b": {
       "first_seen": "2026-10-08T08:53:54Z",
       "search_score": 0,
@@ -8648,6 +8669,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/saparo"
+    },
+    "832c9f49a46a62f06091e39f": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-71da11c893a7d00f78f9"
     },
     "8333c89d9d7c203a0369214c": {
       "first_seen": "2026-10-27T22:30:10Z",
@@ -10056,6 +10082,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/ulpaso-2"
     },
+    "9824db62dd78fb24b4be3c40": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/kads"
+    },
     "98394ea4805a314ba3c211df": {
       "first_seen": "2026-11-01T13:14:08Z",
       "search_score": 0,
@@ -10670,6 +10701,11 @@
       "first_seen": "2026-11-21T08:14:20Z",
       "status": "queued",
       "url": "https://openai.com/index/introducing-medchembench/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "a1d5156aea52d709ab04dd66": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
     },
     "a1d5ccc7ec1e107bc1471e3e": {
       "first_seen": "2026-12-01T22:39:04Z",
@@ -13826,6 +13862,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/sonura"
     },
+    "d4285496f8e413a4c55d9ed9": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+    },
     "d43019accfd19e1ed1c4ed4b": {
       "first_seen": "2026-10-06T00:46:21Z",
       "status": "queued",
@@ -14156,6 +14197,11 @@
       "first_seen": "2026-11-05T11:39:14Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/paws"
+    },
+    "d93f4de4d095be2dfddaf0f7": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
     },
     "d94cd04a631fd97017a0a40f": {
       "first_seen": "2026-12-11T11:49:23Z",
@@ -14579,6 +14625,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/"
     },
+    "dfed14ff9fe8d32fd88410bc": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+    },
     "e001b07f22b2cbd775049f8c": {
       "first_seen": "2026-11-09T11:23:00Z",
       "search_score": 0,
@@ -14829,6 +14880,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/draper"
+    },
+    "e36704de2fd2ff9c729f1976": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-aa545eb4b4f7a477e13d"
     },
     "e36d863a9d3c6dc86931295a": {
       "first_seen": "2026-12-15T12:15:32Z",
@@ -15990,6 +16046,12 @@
       "first_seen": "2026-11-21T08:14:20Z",
       "status": "queued",
       "url": "https://www.anthropic.com/news/ipo-close?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f62f6742c4d7df766ff98d2a": {
+      "first_seen": "2026-12-19T01:31:10Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/vaultite"
     },
     "f64760cb3b0b805990347685": {
       "first_seen": "2026-11-24T10:15:52Z",

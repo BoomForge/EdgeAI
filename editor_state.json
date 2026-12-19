@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-19T17:35:51Z",
-    "eligible": 101,
-    "evaluated": 2,
+    "at": "2026-12-19T20:35:34Z",
+    "eligible": 100,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 2,
     "publish_actions": 2,
@@ -3202,6 +3202,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11425"
     },
+    "3120f5216081c77d392a26b3": {
+      "at": "2026-12-19T20:35:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13385"
+    },
     "3130050cf2c2e50924d71346": {
       "at": "2026-11-22T01:29:09Z",
       "status": "expired",
@@ -3989,6 +3994,20 @@
       "at": "2026-12-18T01:49:16Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/"
+    },
+    "3d1cf82af7758022e8461855": {
+      "at": "2026-12-19T20:35:29Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "elevenlabs-dubbing-v2-5-translation-model",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 93,
+        "source": "ElevenLabs Research"
+      },
+      "url": "https://elevenlabs.io/blog/dubbing-translation"
     },
     "3d4aeac88b69acfaa9cd944c": {
       "at": "2026-11-19T04:08:21Z",
@@ -6054,6 +6073,14 @@
       "at": "2026-12-05T13:50:59Z",
       "status": "expired",
       "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    "5bd559d3620895a8d14f1b8d": {
+      "at": "2026-12-19T20:35:26Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "openai-customer-story-abundance-wealth-counselors",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     "5bff97097bcbb0d091187f44": {
       "at": "2026-11-23T11:21:00Z",
@@ -14140,6 +14167,20 @@
       },
       "url": "https://x.com/NousResearch/status/2107874963382538469"
     },
+    "d83a856607b58afde171dc27": {
+      "at": "2026-12-19T20:35:34Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "openai-chatgpt-for-marketing-plugin",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
+        "source": "OpenAI News"
+      },
+      "url": "https://openai.com/index/market-beyond-your-means"
+    },
     "d83ce1592a98de747e2b6161": {
       "at": "2026-11-12T07:47:18Z",
       "bootstrap": false,
@@ -14229,6 +14270,11 @@
       "at": "2026-10-05T22:35:25Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11352"
+    },
+    "d95962e1238212fc1ffa5a06": {
+      "at": "2026-12-19T20:35:24Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382"
     },
     "d960e64d06d5c7517347cd61": {
       "at": "2026-10-06T02:32:14Z",
@@ -19087,6 +19133,27 @@
         "source": "ElevenLabs Research"
       }
     },
+    "elevenlabs-dubbing-v2-5-translation-model": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/elevenlabs-dubbing-v2-5-translation-model.png",
+      "last_updated": "2026-12-19T20:35:29Z",
+      "post_id": "7824750110103009882",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/elevenlabs-releases-eleven-dubbing-v25.html",
+      "score": 88,
+      "source_image_source": "ElevenLabs Research",
+      "source_image_url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/earhy7qf21d-dubbing-translation-model-espera.webp",
+      "source_urls": [
+        "https://elevenlabs.io/blog/dubbing-translation"
+      ],
+      "status": "CONFIRMED",
+      "title": "ElevenLabs Releases Eleven Dubbing v2.5 with Single-Shot Translation Model",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 93,
+        "source": "ElevenLabs Research"
+      }
+    },
     "elevenlabs-eleven-v3-generally-available": {
       "image_kind": "mirrored_source",
       "image_prepared_at": "2026-10-04T19:31:14Z",
@@ -21900,6 +21967,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 96,
+        "source": "OpenAI News"
+      }
+    },
+    "openai-chatgpt-for-marketing-plugin": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openai-chatgpt-for-marketing-plugin.jpg",
+      "last_updated": "2026-12-19T20:35:34Z",
+      "post_id": "6164907768074403379",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/openai-introduces-chatgpt-for-marketing.html",
+      "score": 82,
+      "source_image_source": "OpenAI News",
+      "source_image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "source_urls": [
+        "https://openai.com/index/market-beyond-your-means"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenAI Introduces ChatGPT for Marketing and Partner Plugins",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 94,
         "source": "OpenAI News"
       }
     },

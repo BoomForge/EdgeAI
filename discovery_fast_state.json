@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-19T19:17:25Z",
+    "at": "2026-12-19T22:19:32Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 7,
-    "sources_ok": 26,
+    "queued": 2,
+    "sources_ok": 28,
     "too_old": 0,
-    "warnings": 5
+    "warnings": 3
   },
-  "runs": 303,
+  "runs": 304,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -4113,6 +4113,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists/"
+    },
+    "335f9d6fd3d12e7273fc9cb5": {
+      "first_seen": "2026-12-19T22:19:12Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526"
     },
     "336a6a8c433b2fc0f5bb2be9": {
       "first_seen": "2026-11-16T11:43:50Z",
@@ -15096,6 +15101,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05512"
+    },
+    "bbb8c416511fd2aa7a013e36": {
+      "first_seen": "2026-12-19T22:19:13Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
     },
     "bbd492caba72ca544b8bac32": {
       "first_seen": "2026-11-06T01:38:37Z",

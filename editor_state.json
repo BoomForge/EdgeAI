@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-18T22:43:52Z",
-    "eligible": 129,
+    "at": "2026-12-19T01:44:01Z",
+    "eligible": 125,
     "evaluated": 2,
     "mode": "live",
     "new_posts": 2,
@@ -5123,6 +5123,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
     },
+    "4f2db7d58c6615c998698bc0": {
+      "at": "2026-12-19T01:43:53Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    },
     "4f36a48fa9096d65b0260699": {
       "at": "2026-10-04T11:20:52Z",
       "status": "expired",
@@ -6089,6 +6094,11 @@
       "status": "expired",
       "url": "https://belfortlabs.com/blog/bel-0?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "5df3271a9d94a9ebd28a7168": {
+      "at": "2026-12-19T01:43:53Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356"
+    },
     "5e1ea6f6a22d4132a3b52624": {
       "at": "2026-12-13T15:56:36Z",
       "status": "expired",
@@ -6347,6 +6357,11 @@
         "source": "llama.cpp Releases"
       },
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11714"
+    },
+    "620dd4cd8a62a45fc0100628": {
+      "at": "2026-12-19T01:43:53Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     "6218e0219f6856f2edb6a893": {
       "at": "2026-10-08T05:57:12Z",
@@ -10255,6 +10270,11 @@
       "status": "expired",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments"
     },
+    "9ffe27ef094a6aa343efc1d6": {
+      "at": "2026-12-19T01:43:53Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    },
     "a000a761e1c361c70f66f6de": {
       "at": "2026-10-19T14:37:52Z",
       "bootstrap": false,
@@ -10792,6 +10812,11 @@
       "at": "2026-11-22T01:29:09Z",
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2123135537087181191"
+    },
+    "a6468020bf9802aba2e121b2": {
+      "at": "2026-12-19T01:43:53Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
     },
     "a68194e3fdd4077c8c92c488": {
       "at": "2026-11-08T07:15:58Z",
@@ -13809,6 +13834,20 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12274"
     },
+    "d6cc5457ef0679cf38f15ee0": {
+      "at": "2026-12-19T01:44:01Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-gemini-helium-intelligence-index",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-1b299ebb40d2d4f226cb"
+    },
     "d716e08cd23c30890d3fdce6": {
       "at": "2026-10-06T02:32:14Z",
       "status": "expired",
@@ -14659,6 +14698,20 @@
         "source": "Kimi Research"
       },
       "url": "https://www.kimi.com/en/products/kimi-office"
+    },
+    "e36704de2fd2ff9c729f1976": {
+      "at": "2026-12-19T01:43:57Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "google-gemini-helium-artificial-analysis-v5-1",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-aa545eb4b4f7a477e13d"
     },
     "e3b8761031d237fbf22ff123": {
       "at": "2026-10-03T05:49:31Z",
@@ -17062,6 +17115,27 @@
         "source": "Artificial Analysis Changelog"
       }
     },
+    "artificial-analysis-changelog-gemini-helium-intelligence-index": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-gemini-helium-intelligence-index.jpg",
+      "last_updated": "2026-12-19T01:44:01Z",
+      "post_id": "6173832447130453846",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-benchmarks-googles.html",
+      "score": 88,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-1b299ebb40d2d4f226cb"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Benchmarks Google's Gemini Helium, Matching Claude Opus 5.5 at Lower Cost",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
     "artificial-analysis-changelog-google-deepmind-mka-benchmark-nov-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-google-deepmind-mka-benchmark-nov-2026.jpg",
@@ -19103,6 +19177,27 @@
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score. This item originated from a discovery source, which lowers confidence until primary evidence is available.",
         "score": 64,
         "source": "FutureTools AI News"
+      }
+    },
+    "google-gemini-helium-artificial-analysis-v5-1": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/google-gemini-helium-artificial-analysis-v5-1.jpg",
+      "last_updated": "2026-12-19T01:43:57Z",
+      "post_id": "7224551101838137533",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/googles-gemini-helium-debuts-on.html",
+      "score": 92,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-aa545eb4b4f7a477e13d"
+      ],
+      "status": "CONFIRMED",
+      "title": "Google's Gemini Helium Debuts on Artificial Analysis Index v5.1, Matching Claude Opus 5.5",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
       }
     },
     "google-project-suncatcher-satellite-tpu-orbit": {

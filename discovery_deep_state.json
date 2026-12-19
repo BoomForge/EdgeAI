@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-19T07:01:52Z",
+    "at": "2026-12-19T13:10:44Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
-    "queued": 4,
+    "prefiltered": 1,
+    "queued": 2,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 7,
     "warnings": 0
   },
-  "runs": 298,
+  "runs": 299,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -5128,6 +5128,12 @@
       "status": "queued",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "4f20b198a3f17658909d49b3": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/wring"
+    },
     "4f23a24025ba47dbee64bde9": {
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "queued",
@@ -5202,6 +5208,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/iwantmy-app"
+    },
+    "4feaa0c7eab6d9fbab47c322": {
+      "first_seen": "2026-12-19T13:10:41Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-cf4086becb95988d9cd5"
     },
     "4fedba8b70d9334f487a5d2a": {
       "first_seen": "2026-10-05T09:33:48Z",
@@ -7179,6 +7190,11 @@
       "status": "queued",
       "url": "https://qwenlm.github.io/blog/qwen-image/"
     },
+    "6d3772167cbcc951cf154427": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/agentrail-2"
+    },
     "6d3f253e9c78190152b3136b": {
       "first_seen": "2026-12-17T21:10:15Z",
       "status": "queued",
@@ -7322,6 +7338,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/cubicles-lol"
+    },
+    "6f5e5908f6ba2c3d61ee1bb0": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma"
     },
     "6f6084433480be6ed79c0a4b": {
       "first_seen": "2026-10-08T08:53:54Z",
@@ -7828,6 +7849,11 @@
       "first_seen": "2026-10-22T07:30:04Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/claude"
+    },
+    "76b9bca4588f9bc0e52dfb7f": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/abbyy-fineparser"
     },
     "76c58bbf37be931e42694651": {
       "first_seen": "2026-10-05T09:33:48Z",
@@ -9825,6 +9851,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/genpage"
     },
+    "9485e4897bb097b7107ac614": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/deepseek"
+    },
     "9494ba9b7656f700b723e0d1": {
       "first_seen": "2026-10-15T05:00:27Z",
       "status": "too_old",
@@ -10998,6 +11029,11 @@
       "first_seen": "2026-10-08T21:27:35Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/offstage"
+    },
+    "a5ed8aafd011e72a53cd893a": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/botato-2"
     },
     "a6054229054fd448f5759a57": {
       "first_seen": "2026-10-29T13:31:50Z",
@@ -13126,6 +13162,11 @@
       "status": "queued",
       "url": "https://sakana.ai/sakana-code-release/"
     },
+    "c8338e98c88f19d2ee08f012": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/helix-gtm"
+    },
     "c838cd3c7a9f609fe1829c8c": {
       "first_seen": "2026-10-26T11:34:46Z",
       "search_score": 0,
@@ -13458,6 +13499,11 @@
       "first_seen": "2026-11-24T10:15:53Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/"
+    },
+    "cde5cc5a14a1733b66e57e50": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/needlevox"
     },
     "ce14bebd0a3ea8c0b4e917af": {
       "first_seen": "2026-11-30T13:26:02Z",
@@ -14025,6 +14071,11 @@
       "first_seen": "2026-10-27T12:46:49Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/off-grid-ai"
+    },
+    "d5e817e2abe336f4f05b5d25": {
+      "first_seen": "2026-12-19T13:10:40Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ginnel"
     },
     "d5e829a5eea1d015b2bcdd6f": {
       "first_seen": "2026-11-24T10:15:52Z",

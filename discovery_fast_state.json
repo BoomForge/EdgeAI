@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-19T04:29:59Z",
+    "at": "2026-12-19T10:18:29Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 20,
-    "sources_ok": 28,
+    "queued": 7,
+    "sources_ok": 26,
     "too_old": 0,
-    "warnings": 3
+    "warnings": 5
   },
-  "runs": 300,
+  "runs": 301,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -393,6 +393,11 @@
       "first_seen": "2026-12-05T21:47:47Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015"
+    },
+    "05bdb5f2c640af3df2518987": {
+      "first_seen": "2026-12-19T10:18:09Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13502"
     },
     "05e49555d6885421fdc12949": {
       "first_seen": "2026-10-03T00:45:54Z",
@@ -4892,6 +4897,11 @@
       "first_seen": "2026-11-17T04:22:27Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12449"
+    },
+    "3db5a452fa2a1039bf9808a0": {
+      "first_seen": "2026-12-19T10:18:10Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
     },
     "3dbf0fdc2c833cc85ce255d1": {
       "first_seen": "2026-11-18T12:14:24Z",
@@ -14224,6 +14234,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/products/education/guided-learning-uk-japan/"
     },
+    "b1d51638d5fe021a940e47c5": {
+      "first_seen": "2026-12-19T10:18:09Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504"
+    },
     "b1d7eb2dedce5839f5898b83": {
       "first_seen": "2026-10-26T17:27:08Z",
       "status": "queued",
@@ -15322,6 +15337,11 @@
       "first_seen": "2026-10-14T19:29:47Z",
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.107.0-dev.1"
+    },
+    "bf7641c5806723abd9361260": {
+      "first_seen": "2026-12-19T10:18:09Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13501"
     },
     "bf83c384384f829e84650ceb": {
       "first_seen": "2026-12-17T08:11:36Z",
@@ -18310,6 +18330,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12212"
     },
+    "e4ba5d115e129fc7b8186b5d": {
+      "first_seen": "2026-12-19T10:18:09Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13505"
+    },
     "e4c34a60fa6e9314307b8b1a": {
       "first_seen": "2026-10-25T17:13:48Z",
       "status": "queued",
@@ -18465,6 +18490,11 @@
       "first_seen": "2026-11-12T03:08:35Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12302"
+    },
+    "e684e21f509f867698bbcd21": {
+      "first_seen": "2026-12-19T10:18:21Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.938-beta"
     },
     "e6a46f1a93c855bd6a32603b": {
       "first_seen": "2026-11-21T04:02:25Z",
@@ -20055,6 +20085,11 @@
       "first_seen": "2026-10-28T23:55:43Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11972"
+    },
+    "fa07e2640e1e5486b473161a": {
+      "first_seen": "2026-12-19T10:18:21Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.939-beta"
     },
     "fa2689f1fbd1cba21c2863ae": {
       "first_seen": "2026-11-19T19:03:25Z",

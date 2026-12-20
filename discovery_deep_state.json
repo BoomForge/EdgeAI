@@ -1,6 +1,6 @@
 {
   "last_run": {
-    "at": "2026-12-19T23:36:15Z",
+    "at": "2026-12-20T02:26:38Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
@@ -9,7 +9,7 @@
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 302,
+  "runs": 303,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -672,6 +672,11 @@
       "first_seen": "2026-11-19T04:24:06Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4e0e1f92fd6c13e5a423"
+    },
+    "09f4f39bbaa4d32cc99b1aef": {
+      "first_seen": "2026-12-20T02:26:34Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
     },
     "09fb99a05fb8d2acfc1c021d": {
       "first_seen": "2026-12-19T01:31:10Z",
@@ -11792,6 +11797,11 @@
       "first_seen": "2026-10-17T08:44:04Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/nitrostack"
+    },
+    "b1c3fd098a677a280b675fd0": {
+      "first_seen": "2026-12-20T02:26:34Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-ee1be95fdb096c9e9975"
     },
     "b1defbbfea91daf795390ab7": {
       "first_seen": "2026-10-20T19:29:47Z",

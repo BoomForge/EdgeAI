@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T12:51:54Z",
+    "at": "2026-12-20T17:38:51Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
-    "sources_ok": 27,
+    "queued": 2,
+    "sources_ok": 28,
     "too_old": 0,
-    "warnings": 4
+    "warnings": 3
   },
-  "runs": 307,
+  "runs": 308,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3721,6 +3721,11 @@
       "first_seen": "2026-11-09T23:28:15Z",
       "status": "queued",
       "url": "https://openai.com/index/kuken"
+    },
+    "2e3e88990e695f299eee1659": {
+      "first_seen": "2026-12-20T17:38:32Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549"
     },
     "2e63afff050cbe1ca9580a30": {
       "first_seen": "2026-10-20T19:22:56Z",
@@ -9068,6 +9073,11 @@
       "first_seen": "2026-10-03T00:46:13Z",
       "status": "queued",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta"
+    },
+    "6e3ab1131948a39b6d299d47": {
+      "first_seen": "2026-12-20T17:38:32Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548"
     },
     "6e720a665ec56d087e1ee869": {
       "first_seen": "2026-12-08T23:38:56Z",

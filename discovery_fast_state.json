@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T01:08:52Z",
+    "at": "2026-12-20T06:37:17Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
-    "sources_ok": 28,
+    "queued": 2,
+    "sources_ok": 26,
     "too_old": 0,
-    "warnings": 3
+    "warnings": 5
   },
-  "runs": 305,
+  "runs": 306,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -5431,6 +5431,11 @@
       "first_seen": "2026-11-02T10:42:43Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40721"
+    },
+    "42ba2ec1e1ca4cf264f73742": {
+      "first_seen": "2026-12-20T06:37:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528"
     },
     "42bffd18f024d576f088c7aa": {
       "first_seen": "2026-12-16T20:53:38Z",
@@ -14308,6 +14313,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/products-and-platforms/products/education/guided-learning-uk-japan/"
+    },
+    "b1b6fefe9d1c838d8c418d05": {
+      "first_seen": "2026-12-20T06:37:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537"
     },
     "b1d51638d5fe021a940e47c5": {
       "first_seen": "2026-12-19T10:18:09Z",

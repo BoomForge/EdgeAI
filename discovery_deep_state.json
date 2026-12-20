@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T02:26:38Z",
+    "at": "2026-12-20T08:41:00Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 2,
+    "prefiltered": 3,
+    "queued": 3,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 10,
     "warnings": 0
   },
-  "runs": 303,
+  "runs": 304,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -379,6 +379,12 @@
       "status": "queued",
       "url": "https://openai.com/index/expanding-ai-access-california-government/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "05b762905d84a6e0ef0a3f09": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tarry"
+    },
     "05c2557b5ef06ce7ee22fb5f": {
       "first_seen": "2026-10-26T11:34:46Z",
       "search_score": 0,
@@ -662,6 +668,12 @@
       "first_seen": "2026-10-14T21:37:22Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/pancake-6"
+    },
+    "09b63de22f51b1c22db98aa3": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/folderklick"
     },
     "09d9685ecd507e1e1b780e67": {
       "first_seen": "2026-11-02T09:24:18Z",
@@ -1562,6 +1574,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/spyfolio"
     },
+    "1731c3a7b68b38b2776f5fa0": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/upwind"
+    },
     "17349a0e8ca5306833ca2e56": {
       "first_seen": "2026-11-23T12:22:03Z",
       "search_score": 0,
@@ -2388,6 +2405,11 @@
       "status": "queued",
       "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "24714ab0c5187b2b34c78eef": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/helmo"
+    },
     "24b85554b69f505b9ddfa50a": {
       "first_seen": "2026-11-07T07:03:43Z",
       "search_score": 1,
@@ -3107,6 +3129,11 @@
       "first_seen": "2026-10-21T16:08:20Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/nimbalyst-wiki"
+    },
+    "2f94b8e9fe77f40bafc82657": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/circul"
     },
     "2fac68a665996a722dec192f": {
       "first_seen": "2026-11-08T19:40:53Z",
@@ -5201,6 +5228,11 @@
       "status": "queued",
       "url": "https://interoperable-context.org/letter?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "4fc1d392f9a4e74261b3e282": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/boop-diary"
+    },
     "4fc41f3374cfeb413163c846": {
       "first_seen": "2026-10-22T07:30:04Z",
       "search_score": 0,
@@ -5867,6 +5899,12 @@
       "first_seen": "2026-10-07T21:57:54Z",
       "status": "queued",
       "url": "https://runway.com/enterprise-contact?utm_source=runway&utm_medium=homepagebanner&utm_campaign=twomonthsentfree"
+    },
+    "591abffd48fa050bb9a6ab25": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/aureum-3"
     },
     "591fbbf60cbe3639c857b9ee": {
       "first_seen": "2026-12-04T10:00:12Z",
@@ -6805,6 +6843,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ngram"
+    },
+    "66b2120501412b326b5758b8": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/awake-6"
     },
     "66df145f1bf2ecb65766ac97": {
       "first_seen": "2026-10-16T21:47:28Z",
@@ -8111,6 +8154,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42"
     },
+    "79a271c12af93911cd10c61e": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-21b4bdcb93115a5f728a"
+    },
     "79aef65f0c707597dad33b42": {
       "first_seen": "2026-10-15T09:50:31Z",
       "status": "queued",
@@ -8765,6 +8813,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "838c2f24d318497ce6147e66": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/zizka-ai"
+    },
     "838edf7754ddc0bced08f352": {
       "first_seen": "2026-11-17T00:23:43Z",
       "status": "queued",
@@ -8995,6 +9048,11 @@
       "first_seen": "2026-10-03T00:46:04Z",
       "status": "queued",
       "url": "https://hermes-agent.nousresearch.com/docs/getting-started/installation#without-hermes-desktop"
+    },
+    "874da4d98c8756ea5c8665db": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/codetik"
     },
     "875b1578b97ec40ee1f4e4e9": {
       "first_seen": "2026-11-12T11:41:10Z",
@@ -10754,6 +10812,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2130794072285553120"
     },
+    "a1c2bb04b674e6a9a213ab80": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/perch-15"
+    },
     "a1c3614f9f04bf282d6eb487": {
       "first_seen": "2026-10-19T10:44:24Z",
       "search_score": 1,
@@ -11975,6 +12038,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/gemini-1-5-pro"
     },
+    "b51b5db5a87f89caf622af0c": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/hue-5"
+    },
     "b578db562ab9174439cd8b22": {
       "first_seen": "2026-12-15T12:15:32Z",
       "status": "queued",
@@ -12426,6 +12494,11 @@
       "first_seen": "2026-12-14T15:34:15Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/website-conversion-audit"
+    },
+    "bd06ff48e5880b6264f5be80": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/morgen"
     },
     "bd0ffed6c3c64be386d3ac42": {
       "first_seen": "2026-11-20T11:34:00Z",
@@ -14058,6 +14131,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/resurf-2"
+    },
+    "d523ee63a1cf4f2980828457": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/rebound-mixtape"
     },
     "d565a6967cec6fc427cf4077": {
       "first_seen": "2026-12-18T13:27:16Z",
@@ -16724,6 +16802,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/andromon"
+    },
+    "fe950e830f67acc649e3cb6c": {
+      "first_seen": "2026-12-20T08:40:56Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/rocky-2"
     },
     "fedef723b1959221b5c5a68b": {
       "first_seen": "2026-10-20T00:43:52Z",

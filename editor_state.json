@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-20T14:54:38Z",
-    "eligible": 71,
-    "evaluated": 4,
+    "at": "2026-12-20T19:16:46Z",
+    "eligible": 65,
+    "evaluated": 2,
     "mode": "live",
     "new_posts": 0,
     "publish_actions": 2,
@@ -854,6 +854,20 @@
         "source": "Nous Research Announcements"
       },
       "url": "https://x.com/NousResearch/status/2115220372228612579"
+    },
+    "0c4a8de0c09086c90d9aade8": {
+      "at": "2026-12-20T19:16:36Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-december-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-f8652e9144170082a019"
     },
     "0c6540c722ae53b1e1b3a1e4": {
       "at": "2026-11-18T23:10:06Z",
@@ -1850,6 +1864,11 @@
       "at": "2026-10-08T23:51:05Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11433"
+    },
+    "1a8d3ec6ae55cde725b037ff": {
+      "at": "2026-12-20T19:16:25Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433"
     },
     "1a916faf4c4b83bee2b812f9": {
       "at": "2026-12-11T19:58:05Z",
@@ -6202,6 +6221,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/dex-by-exmergo"
     },
+    "5c8a6ff079f85a8afbb2ce31": {
+      "at": "2026-12-20T19:16:25Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-42982e34da9b4f21a560"
+    },
     "5cc373dbe3421a7a10b79579": {
       "at": "2026-12-09T21:48:08Z",
       "bootstrap": false,
@@ -8540,6 +8564,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-adb2cf6b75991c09a664"
     },
+    "808acf29cd40247392f0453b": {
+      "at": "2026-12-20T19:16:25Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435"
+    },
     "809d5ea15c65ed5e7d259cb5": {
       "at": "2026-12-17T01:07:43Z",
       "status": "expired",
@@ -8723,6 +8752,20 @@
       "status": "ignored",
       "story_key": "llama-cpp-b11680-hexagon-updates",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11680"
+    },
+    "832c9f49a46a62f06091e39f": {
+      "at": "2026-12-20T19:16:46Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026-usage-shift",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 81,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-71da11c893a7d00f78f9"
     },
     "8333c89d9d7c203a0369214c": {
       "at": "2026-10-30T19:44:46Z",
@@ -23987,22 +24030,23 @@
     "openrouter-rankings-dec-2026-usage-shift": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026-usage-shift.jpg",
-      "last_updated": "2026-12-20T14:54:28Z",
+      "last_updated": "2026-12-20T19:16:46Z",
       "post_id": "6394754383823601641",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-real-world-usage-data.html",
-      "score": 85,
+      "score": 82,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
         "https://openrouter.ai/rankings#edgeai-273ade26e8c59fcb7305",
-        "https://openrouter.ai/rankings#edgeai-be9155b562d42deb1ccf"
+        "https://openrouter.ai/rankings#edgeai-be9155b562d42deb1ccf",
+        "https://openrouter.ai/rankings#edgeai-71da11c893a7d00f78f9"
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Usage Data Shows DeepSeek Traffic Surge and Shift in Coding Agent Activity",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 83,
+        "score": 81,
         "source": "OpenRouter Rankings"
       }
     },
@@ -24030,7 +24074,7 @@
     "openrouter-rankings-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-december-2026.jpg",
-      "last_updated": "2026-12-20T02:26:26Z",
+      "last_updated": "2026-12-20T19:16:36Z",
       "post_id": "8714987874349270847",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-real-world-rankings.html",
       "score": 82,
@@ -24041,14 +24085,15 @@
         "https://openrouter.ai/rankings#edgeai-44c4a84b64bf34fd114d",
         "https://openrouter.ai/rankings#edgeai-40623038b50f65bc1add",
         "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070",
-        "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69"
+        "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69",
+        "https://openrouter.ai/rankings#edgeai-f8652e9144170082a019"
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Telemetry Update Shows DeepSeek Flash Dominance and Surging Agent Workloads",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 81,
+        "score": 83,
         "source": "OpenRouter Rankings"
       }
     },

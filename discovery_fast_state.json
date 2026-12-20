@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T17:38:51Z",
+    "at": "2026-12-20T20:43:45Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 2,
+    "queued": 5,
     "sources_ok": 28,
     "too_old": 0,
     "warnings": 3
   },
-  "runs": 308,
+  "runs": 309,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -9921,6 +9921,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.15615"
     },
+    "7ac54f9127d49a86d86784ae": {
+      "first_seen": "2026-12-20T20:43:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555"
+    },
     "7ac795cbc19badeff004e7bc": {
       "first_seen": "2026-12-17T19:47:56Z",
       "search_score": 0,
@@ -11765,6 +11770,11 @@
       "first_seen": "2026-10-16T05:36:28Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.20685"
+    },
+    "91a0b0132a701cacb416ae86": {
+      "first_seen": "2026-12-20T20:43:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550"
     },
     "91b8b4f92b3ba20157716972": {
       "first_seen": "2026-12-08T01:35:21Z",
@@ -13892,6 +13902,11 @@
       "status": "queued",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans"
     },
+    "acbe32381b2641aa50abe45c": {
+      "first_seen": "2026-12-20T20:43:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552"
+    },
     "acd761c740c5ce014c75e607": {
       "first_seen": "2026-11-24T17:56:45Z",
       "status": "queued",
@@ -14398,6 +14413,11 @@
       "first_seen": "2026-12-03T12:02:12Z",
       "status": "queued",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    "b2a33e05c5d7adbd42675ed9": {
+      "first_seen": "2026-12-20T20:43:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554"
     },
     "b2c0e929055c03a01dd9f605": {
       "first_seen": "2026-11-06T16:15:30Z",
@@ -16469,6 +16489,11 @@
       "first_seen": "2026-10-15T10:18:29Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11642"
+    },
+    "cc2ec8897be049b9355a04a6": {
+      "first_seen": "2026-12-20T20:43:28Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551"
     },
     "cc3c5bc5abdedd070d9c4f78": {
       "first_seen": "2026-12-07T02:20:44Z",

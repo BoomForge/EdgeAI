@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T08:41:00Z",
+    "at": "2026-12-20T14:54:26Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
-    "queued": 3,
+    "prefiltered": 0,
+    "queued": 1,
     "sources_ok": 15,
-    "too_old": 10,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 304,
+  "runs": 305,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -841,6 +841,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/invited-ai-reminder-scanner"
+    },
+    "0c4a8de0c09086c90d9aade8": {
+      "first_seen": "2026-12-20T14:54:22Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-f8652e9144170082a019"
     },
     "0c6dedaec7191d127d0babe2": {
       "first_seen": "2026-10-23T15:23:25Z",

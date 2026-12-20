@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-19T23:36:37Z",
-    "eligible": 82,
-    "evaluated": 2,
+    "at": "2026-12-20T02:26:26Z",
+    "eligible": 77,
+    "evaluated": 3,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 0,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -3799,6 +3799,14 @@
       },
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12208"
     },
+    "3a36920ffefa95100571bcf1": {
+      "at": "2026-12-20T02:26:13Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-a14732a54ad7c21a068c"
+    },
     "3a390cc255a4c02502111933": {
       "at": "2026-10-06T16:08:03Z",
       "status": "expired",
@@ -3946,6 +3954,11 @@
         "source": "OpenRouter Rankings"
       },
       "url": "https://openrouter.ai/rankings#edgeai-79fdefb646daabcc08ad"
+    },
+    "3c7778c1c260bd4cc4148465": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
     },
     "3c7ad66c425f89b091210eaf": {
       "at": "2026-10-07T13:59:34Z",
@@ -6249,6 +6262,20 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/dots-phone"
     },
+    "5e8136e677b706635357a5f5": {
+      "at": "2026-12-20T02:26:26Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-december-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 81,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69"
+    },
     "5e935d071b0a3fbccfac6255": {
       "at": "2026-11-27T04:25:30Z",
       "status": "expired",
@@ -7995,6 +8022,11 @@
       "at": "2026-10-09T21:38:57Z",
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-eb975ed2c7e8867d6111"
+    },
+    "7906ab145e5e73447f1ebd1d": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393"
     },
     "79326e62ecc4a5d82e44ef35": {
       "at": "2026-10-31T02:39:02Z",
@@ -12124,6 +12156,20 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/omi-cli"
     },
+    "b769fa3d72f891e416d0f242": {
+      "at": "2026-12-20T02:26:19Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 81,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45"
+    },
     "b778f0165434de015b1547ec": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -13548,6 +13594,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11550"
     },
+    "cdf8c2adbc520803a8a1c490": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13397"
+    },
     "ce3bef4c29f308650e3c9973": {
       "at": "2026-10-03T04:47:08Z",
       "bootstrap": true,
@@ -13945,6 +13996,11 @@
       "at": "2026-10-09T03:09:32Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/5/felix-rieseberg/"
+    },
+    "d43fb9f901ee73c09ce899d5": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
     },
     "d4410be473a272347654bd4d": {
       "at": "2026-11-12T00:35:12Z",
@@ -15653,6 +15709,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-dd5eaa81847525eb6f10"
     },
+    "ec295d4fb452f1d0369e3b1d": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13396"
+    },
     "ec32ca81df7965933f239d03": {
       "at": "2026-12-15T02:27:17Z",
       "status": "expired",
@@ -15878,6 +15939,11 @@
       "status": "ignored",
       "story_key": "agent-hunt-product-hunt",
       "url": "https://www.producthunt.com/products/monid"
+    },
+    "f04031cd102b196ccccc4abc": {
+      "at": "2026-12-20T02:26:11Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/"
     },
     "f046fa1f0c2a4483a15cbd04": {
       "at": "2026-10-25T06:58:10Z",
@@ -23775,16 +23841,17 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-15T02:27:32Z",
+      "last_updated": "2026-12-20T02:26:19Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
-      "score": 88,
+      "score": 82,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
         "https://openrouter.ai/rankings#edgeai-641c413686e30d9463d5",
         "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb",
-        "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2"
+        "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2",
+        "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45"
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Usage Data Confirms DeepSeek Scale and Emerging Agentic Tooling Shift",
@@ -23819,7 +23886,7 @@
     "openrouter-rankings-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-december-2026.jpg",
-      "last_updated": "2026-12-15T02:27:26Z",
+      "last_updated": "2026-12-20T02:26:26Z",
       "post_id": "8714987874349270847",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-real-world-rankings.html",
       "score": 82,
@@ -23829,14 +23896,15 @@
         "https://openrouter.ai/rankings#edgeai-064b314865ac44c9891a",
         "https://openrouter.ai/rankings#edgeai-44c4a84b64bf34fd114d",
         "https://openrouter.ai/rankings#edgeai-40623038b50f65bc1add",
-        "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070"
+        "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070",
+        "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Leaderboard Update Tracks Shift Toward Agentic Workloads and Flash Variants",
+      "title": "OpenRouter Telemetry Update Shows DeepSeek Flash Dominance and Surging Agent Workloads",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 83,
+        "score": 81,
         "source": "OpenRouter Rankings"
       }
     },

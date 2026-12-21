@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-20T22:40:05Z",
+    "at": "2026-12-21T01:36:29Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 3,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 307,
+  "runs": 308,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -909,6 +909,11 @@
       "first_seen": "2026-10-04T17:06:51Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/blume-3"
+    },
+    "0d8f2214298c3c234c8a1312": {
+      "first_seen": "2026-12-21T01:36:26Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-70ec9959f84cd1aee989"
     },
     "0d943cc7869275c25f5823e6": {
       "first_seen": "2026-12-01T22:39:04Z",
@@ -8875,6 +8880,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-1a3500a24dac2f72eb60"
     },
+    "84bf25454c09de7b9eaa1059": {
+      "first_seen": "2026-12-21T01:36:25Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-1977f6f15227e41adb90"
+    },
     "84e01a8553a87598d4170806": {
       "first_seen": "2026-10-09T14:44:12Z",
       "status": "queued",
@@ -14852,6 +14862,11 @@
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/recallnor"
+    },
+    "e006ff0f05c8082c611505f4": {
+      "first_seen": "2026-12-21T01:36:25Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
     },
     "e01699418682ed5521b2c47a": {
       "first_seen": "2026-10-03T00:46:00Z",

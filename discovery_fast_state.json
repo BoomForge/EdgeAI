@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-21T14:37:33Z",
+    "at": "2026-12-21T22:14:06Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 46,
+    "prefiltered": 2,
+    "queued": 9,
     "sources_ok": 29,
     "too_old": 0,
     "warnings": 2
   },
-  "runs": 312,
+  "runs": 313,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -6595,6 +6595,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.19052"
     },
+    "4fd107315596a0306ee976e8": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584"
+    },
     "4fdaae4f267f78b814f1b196": {
       "first_seen": "2026-11-03T17:54:39Z",
       "status": "queued",
@@ -7283,6 +7288,11 @@
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.06953"
+    },
+    "57d46ffeb085379b096113e7": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583"
     },
     "57da777c4c2700254495a538": {
       "first_seen": "2026-10-09T06:41:18Z",
@@ -9406,6 +9416,12 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11736"
     },
+    "71e961dcc15b7cd5546b3f8e": {
+      "first_seen": "2026-12-21T22:13:42Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
     "71ea9e29d6f79869c396ce40": {
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
@@ -10126,6 +10142,11 @@
       "first_seen": "2026-11-12T19:07:15Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12322"
+    },
+    "7bcfd617ed679f324479c874": {
+      "first_seen": "2026-12-21T22:13:42Z",
+      "status": "queued",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     "7bf864fb84afee764bd9474e": {
       "first_seen": "2026-10-07T09:14:07Z",
@@ -13549,6 +13570,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.22655"
     },
+    "a55011594a9a00e2b8a344ce": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576"
+    },
     "a5b261eb143af56bd6486344": {
       "first_seen": "2026-11-30T22:53:48Z",
       "status": "queued",
@@ -14307,6 +14333,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/granular-certificates-clean-energy-2026/"
+    },
+    "af17cf36a55489531d0cbf57": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574"
     },
     "af32992385ce2839bd1684f8": {
       "first_seen": "2026-11-17T21:54:19Z",
@@ -15301,6 +15332,11 @@
       "first_seen": "2026-10-26T05:16:26Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.31789"
+    },
+    "bb1fc3089857abb0a3bdfb7e": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13581"
     },
     "bb253e482ee102ec67adb1f7": {
       "first_seen": "2026-12-17T08:11:56Z",
@@ -17525,6 +17561,12 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018"
     },
+    "d622394c5bd0913408ddaff3": {
+      "first_seen": "2026-12-21T22:13:42Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/"
+    },
     "d62252dbf15a462f8b15f141": {
       "first_seen": "2026-10-21T05:49:01Z",
       "status": "queued",
@@ -17645,6 +17687,11 @@
       "first_seen": "2026-10-20T22:27:10Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11759"
+    },
+    "d72ef15027dcc77681b40db3": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13580"
     },
     "d73ba1c5ca7dc0b3316d87f0": {
       "first_seen": "2026-10-07T16:39:04Z",
@@ -19677,6 +19724,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40834"
     },
+    "f01f455a91ffe4369138f21d": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578"
+    },
     "f026a6eb58aab3b53e5c4ece": {
       "first_seen": "2026-10-03T00:46:15Z",
       "status": "too_old",
@@ -19696,6 +19748,11 @@
       "first_seen": "2026-10-28T19:52:45Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11966"
+    },
+    "f04ec6c45209908409aa2536": {
+      "first_seen": "2026-12-21T22:13:49Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579"
     },
     "f059d0148ed6d42b606d85e7": {
       "first_seen": "2026-10-21T05:49:00Z",

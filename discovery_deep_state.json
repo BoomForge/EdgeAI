@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-21T07:57:02Z",
+    "at": "2026-12-21T17:51:43Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 1,
+    "prefiltered": 4,
+    "queued": 7,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 8,
     "warnings": 0
   },
-  "runs": 309,
+  "runs": 310,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -36,6 +36,12 @@
       "first_seen": "2026-11-23T12:22:04Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-8199f5a5aa3a1a61f626"
+    },
+    "00565ba6b621755c8d479103": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/readwise"
     },
     "00920469db395b16d6483dd4": {
       "first_seen": "2026-11-26T15:36:45Z",
@@ -192,6 +198,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/trulata"
     },
+    "0358ab6b752a7a562b442032": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/whatsup"
+    },
     "035f6f223ed7ad47ab68a054": {
       "first_seen": "2026-10-12T22:33:11Z",
       "status": "queued",
@@ -264,6 +275,11 @@
       "first_seen": "2026-10-03T00:46:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/veltrix-ai"
+    },
+    "03f9242f68180379fe0b1041": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/take-take-take"
     },
     "0401dd5d09d4fe38b58b68d7": {
       "first_seen": "2026-10-28T08:23:12Z",
@@ -1321,6 +1337,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/notehouse-2"
     },
+    "12c28aca3f138630fbc34a18": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/add-to-sheets"
+    },
     "12e1dac22404b2e5d78f073b": {
       "first_seen": "2026-10-14T21:37:22Z",
       "status": "queued",
@@ -1557,6 +1579,11 @@
       "first_seen": "2026-11-13T00:38:28Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-23d6fc803612b3ba7d50"
+    },
+    "16cd5157008391fc7faca031": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/elyx-2"
     },
     "16e337b96c2a78400914d310": {
       "first_seen": "2026-10-17T04:18:30Z",
@@ -2872,6 +2899,12 @@
       "status": "queued",
       "url": "https://openai.com/index/astra-law-6-2/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "2c85c2c363b9015e317e6127": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/year-of-travel"
+    },
     "2c8b555f89725b795ac88b8d": {
       "first_seen": "2026-10-08T01:53:43Z",
       "status": "queued",
@@ -3584,6 +3617,11 @@
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Oct/16/sqlite-sparql-rust/"
     },
+    "35fe90ca9a0d5edb399b31c7": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/screpy"
+    },
     "36291597a81b84baab8bacb4": {
       "first_seen": "2026-12-05T09:52:11Z",
       "status": "queued",
@@ -4152,6 +4190,11 @@
       "first_seen": "2026-10-23T10:24:14Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/bloblings"
+    },
+    "3ef772314c74a45a4791fee1": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/raycast"
     },
     "3f101269b4ec4bea4bbf3355": {
       "first_seen": "2026-11-17T00:23:44Z",
@@ -4758,6 +4801,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/excaliclaw"
+    },
+    "485a864f92aa113e62618c8d": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/lake-browser"
     },
     "485ec329c8b74027b381458d": {
       "first_seen": "2026-11-11T22:18:56Z",
@@ -5775,6 +5823,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-1be0ec74423f527dda58"
     },
+    "56f9cc6149d972f11aa73929": {
+      "first_seen": "2026-12-21T17:51:39Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-756bc02f79c3ac8fecda"
+    },
     "5722d6d2937c17322ab2e1a7": {
       "first_seen": "2026-10-20T15:17:21Z",
       "status": "queued",
@@ -6312,6 +6365,11 @@
       "first_seen": "2026-10-06T14:08:54Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-6d25e977ed7a7140f88e"
+    },
+    "5f1b610e398ce3488c45bd0a": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/cape-2"
     },
     "5f2c39cb65f67272566ef193": {
       "first_seen": "2026-11-04T17:58:20Z",
@@ -6858,6 +6916,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ngram"
+    },
+    "66aea8e3f3f783d157270c9d": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/foremerge"
     },
     "66b2120501412b326b5758b8": {
       "first_seen": "2026-12-20T08:40:56Z",
@@ -7679,6 +7742,11 @@
       "first_seen": "2026-10-21T23:32:24Z",
       "status": "queued",
       "url": "https://news.zoom.com/zoomtopia-2026-security/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "72def5c7ce077f297c5a9265": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/agentweb-3"
     },
     "72ea4b0d2196fd2e0cbd039e": {
       "first_seen": "2026-11-19T13:44:48Z",
@@ -9380,6 +9448,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/11/tools-tags/"
     },
+    "8baa9c4071189d1a7af8b5c0": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tembo-bots"
+    },
     "8bbf178f60b3e55702196a14": {
       "first_seen": "2026-12-03T19:29:15Z",
       "status": "queued",
@@ -9469,6 +9542,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/early-access-bearconnect-io"
+    },
+    "8d0c50c105e90c382a1c82fc": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/openwaka"
     },
     "8d28766e7ba5e0cab3974fb4": {
       "first_seen": "2026-10-03T00:46:02Z",
@@ -11273,6 +11351,12 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-8b5b01ea7bc3da2c426f"
     },
+    "a82a01fff5027c0e8f55d483": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance"
+    },
     "a841acebf3dd13cf6ba6f961": {
       "first_seen": "2026-11-06T15:17:29Z",
       "search_score": 0,
@@ -11812,6 +11896,11 @@
       "first_seen": "2026-11-17T00:23:43Z",
       "status": "queued",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "b0a82deac12f4b9d160a8e43": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/boski"
     },
     "b0c1b6250591975f9e1e8428": {
       "first_seen": "2026-11-23T03:02:08Z",
@@ -13875,6 +13964,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/daymoon"
+    },
+    "d1037306a6d062c3aacc0dd5": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform"
     },
     "d124fd46f2c2cd1827755219": {
       "first_seen": "2026-11-05T11:39:14Z",
@@ -16705,6 +16799,11 @@
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/medium"
+    },
+    "fc3e7c7d815a8d1784d6bb14": {
+      "first_seen": "2026-12-21T17:51:38Z",
+      "status": "queued",
+      "url": "https://openai.com/index/next-generation-game-development/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "fc82da3d3c3ca4cecadc5d82": {
       "first_seen": "2026-11-25T14:13:49Z",

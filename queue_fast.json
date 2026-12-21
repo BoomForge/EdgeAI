@@ -2774,6 +2774,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "249bd46fc37396637eede21f",
+      "discovered_at": "2026-12-21T00:16:38Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-20T22:24:03Z",
+      "search_score": 8,
+      "source_name": "llama.cpp Releases",
+      "summary": "model : add Quark (QuarkForCausalLM) ( #34041 ) model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated residual from the values of layer 0. The global layers of the 1M-context checkpoints use YaRN, stored as rope_freqs by the converter. Uses the hybrid iSWA memory (SWA KV + conv state for the local layers, full KV for the global layers) and reuses the LFM2 short conv. model : quark : address review check the key/value head sizes of every layer in load_arch_hparams and throw instead of asserting in the graph converter: check that the stop token ids are inside the vocabulary RoPE: force plain RoPE only on the local layers and the YaRN override only on global layers that have rope_freqs; other global layers use the base parameters, so runtime/GGUF rope scaling applies to them keep tensor split disabled, with the reason: the value residual mixes all KV heads of layer 0 into the values of every layer test-llama-archs: add a quark fixture (SWA pattern, SWA rope base) gguf-py: fix enum alignment Assisted-by: manta-m1-preview [abacus-workspace 0.9.0-nightly] model : quark : require tied embeddings, explain the rope_parameters override converter: raise if tie_word_embeddings is false, lm_head.weight is dropped and the output reuses token_embd clarify why init sets rope_parameters: the 1M checkpoints carry the YaRN dict there with the transformers default rope_theta Assisted-by: Kojo 2 convert : quark : put the pre-tokenizer hash where the update script generates it Assisted-by: Kojo 2 tests : fusion : add the quark row to the Metal baseline Assisted-by: Kojo 2 convert : quark : drop the pre-tokenizer hash duplicated by the rebase Assisted-by: Kojo 2 Flash Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84307502 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13559",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "97ff3229afae567c40f225ff",
       "discovered_at": "2026-12-20T12:51:33Z",
       "kind": "local-ai",
@@ -3208,20 +3222,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "cc3c5bc5abdedd070d9c4f78",
-      "discovered_at": "2026-12-07T02:20:44Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-06T23:56:13Z",
-      "search_score": 8,
-      "source_name": "llama.cpp Releases",
-      "summary": "server : add named tool support for anthropic ( #33931 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77227483 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b13040",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "b2a33e05c5d7adbd42675ed9",
       "discovered_at": "2026-12-20T20:43:28Z",
       "kind": "local-ai",
@@ -3345,6 +3345,20 @@
       "summary": "sycl : fix get_rows int overflow ( #33657 ) Inkling models have a lookup step that builds a table of position biases - for every token in the current batch it fetches a small row for every token in the current context: TableSize = tokensInContext * tokensInBatch. With a 16k prompt & 512 batch size - that's about 8.4 million rows. The rows are small - just one number/attn head, but a lot of them and SYCL does the lookup with the GET_ROWS kernel. That splits the work into groups of 256 workers and gives every row at least one full group. For this case the job size becomes 8.4 10^6 256 = 2.15*10^9 workers, which overflows the 'int' here and results in a job failure. This fix splits the job into smaller chunks under the size limit and runs them sequentially. spacing fix Make the test use smaller rows to reduce time/memory needed to demonstrate the fix Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77696066 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13050",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13050"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "b9d250238f3380f8cfdadd47",
+      "discovered_at": "2026-12-21T00:16:38Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-20T21:15:58Z",
+      "search_score": 6,
+      "source_name": "llama.cpp Releases",
+      "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13556",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556"
     },
     {
       "bootstrap": false,
@@ -3485,23 +3499,9 @@
       "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
       "title": "proto-v0.7.0: vllm-proto 0.7.0",
       "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "9c7bb4d79a1a639c1ac1dcfb",
-      "discovered_at": "2026-12-16T11:56:12Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-16T06:47:07Z",
-      "search_score": 6,
-      "source_name": "Ollama Releases",
-      "summary": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next sparse attention by @dhiltgen in #20342 inkling2: support Inkling 2 Small by @jaingaurav in #20371 MLX: version bump by @dhiltgen in #20488 llama.cpp: version bump b13269 by @dhiltgen in #20489 New Contributors @ltianyi992 made their first contribution in #16218 Full Changelog : v0.40.22...v0.40.23-rc0",
-      "title": "v0.40.23",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-20T20:43:45Z",
+  "updated_at": "2026-12-21T00:16:56Z",
   "version": 2
 }

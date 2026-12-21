@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-21T00:16:56Z",
+    "at": "2026-12-21T05:54:50Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 4,
-    "sources_ok": 30,
+    "queued": 1,
+    "sources_ok": 25,
     "too_old": 0,
-    "warnings": 1
+    "warnings": 6
   },
-  "runs": 310,
+  "runs": 311,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -4519,6 +4519,11 @@
       "first_seen": "2026-11-16T11:43:50Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.17461"
+    },
+    "389a37c0607c81982b02a1d5": {
+      "first_seen": "2026-12-21T05:54:27Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560"
     },
     "38a350827d764ea8491b50a1": {
       "first_seen": "2026-12-16T11:56:12Z",

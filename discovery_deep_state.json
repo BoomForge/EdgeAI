@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-22T06:58:38Z",
+    "at": "2026-12-22T14:56:42Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 6,
+    "prefiltered": 3,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 11,
     "warnings": 0
   },
-  "runs": 312,
+  "runs": 313,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -1220,6 +1220,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/magic-wonders"
     },
+    "1195c2c295679d7358dc924c": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/prohostings"
+    },
     "11a53a4842e884ce06986a17": {
       "first_seen": "2026-11-18T23:09:59Z",
       "status": "queued",
@@ -1871,6 +1877,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/pastily"
     },
+    "1ac109bce190d9ecf51e98a4": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/tastelab-2"
+    },
     "1ac866d660fa1366abb4ba66": {
       "first_seen": "2026-10-21T23:32:24Z",
       "status": "queued",
@@ -1892,6 +1903,11 @@
       "first_seen": "2026-12-18T22:18:31Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2133997777839604022"
+    },
+    "1b22d5c74c0949293d77b486": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tidy-pane"
     },
     "1b234b21dc2b6b0e10937479": {
       "first_seen": "2026-11-03T09:27:30Z",
@@ -3719,6 +3735,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/research/investigating-vault-particles-with-claude?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "3761e25a224f56aecac181d5": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-f206f129ab6423dd3f82"
+    },
     "376d0c81956afb62f601cfab": {
       "first_seen": "2026-10-24T11:25:53Z",
       "status": "too_old",
@@ -4436,6 +4457,11 @@
       "first_seen": "2026-12-18T13:27:16Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/stackblaze"
+    },
+    "41a4de058d56598d3c8cd17c": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/claude-opus-5-6"
     },
     "41aaed3a7ec03d9596bf1d41": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -5551,6 +5577,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/infaiw"
     },
+    "532b2b6883da57bb00cf855c": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/motionuikit"
+    },
     "53318c3623ab4c3efa522027": {
       "first_seen": "2026-12-18T00:54:23Z",
       "status": "queued",
@@ -6318,6 +6349,12 @@
       "status": "queued",
       "url": "https://bfl.ai/blog/flux-3-1-video?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "5e21220602c73234757bed4b": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/matty-2"
+    },
     "5e4b58556368ff151236a2bd": {
       "first_seen": "2026-10-23T15:23:24Z",
       "status": "queued",
@@ -6511,6 +6548,11 @@
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
       "url": "https://microsoft.ai/news/our-first-streaming-transcription-model/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "6043f6db8d3969a9924cf429": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/abralo"
     },
     "6046f59ed280d04ab2c3b03d": {
       "first_seen": "2026-11-07T13:56:47Z",
@@ -6894,6 +6936,11 @@
       "first_seen": "2026-10-29T13:31:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/radar-7"
+    },
+    "656965265eed1b3a09e2b26f": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/gpt-ada"
     },
     "65882ee49dd3bdda47b9f4a2": {
       "first_seen": "2026-10-21T20:18:30Z",
@@ -8439,6 +8486,11 @@
       "first_seen": "2026-12-01T22:39:03Z",
       "status": "queued",
       "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "7bb3e4e1e3637b15a145daf0": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ample-computer"
     },
     "7bbb1a192048392f44f5de7d": {
       "first_seen": "2026-10-06T14:08:51Z",
@@ -10305,6 +10357,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2123145750833995878"
     },
+    "976c0fdc6eab67daefd2f4a6": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/string-3"
+    },
     "976d0abb6f1b234925fccae7": {
       "first_seen": "2026-12-12T21:06:04Z",
       "status": "too_old",
@@ -10511,6 +10568,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "9a5d622bcb345a4d3690755b": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/call-md"
+    },
     "9ab433de0f8262ff60bdfce1": {
       "first_seen": "2026-10-21T20:18:30Z",
       "status": "queued",
@@ -10603,6 +10665,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/smooth-recorder"
+    },
+    "9c677063e1dbba42fb4aa694": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/hinode"
     },
     "9c862cba234d3e3571ef3a1c": {
       "first_seen": "2026-11-06T00:11:04Z",
@@ -12567,6 +12634,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/research/designing-efficient-quantum-circuits?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "bac0a3e6181b4ab591d0335d": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/rumio-assets"
+    },
     "bac2ff17914a83bdb41568b1": {
       "first_seen": "2026-12-17T16:52:35Z",
       "status": "queued",
@@ -12931,6 +13003,11 @@
       "first_seen": "2026-12-16T06:03:22Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-3678e759a1128ccd7559"
+    },
+    "bfa07a90ba4a003ffa75e78e": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/recupra"
     },
     "bfb837f42b37841f7a5e3f83": {
       "first_seen": "2026-10-19T10:44:24Z",
@@ -13714,6 +13791,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/research/finding-logic-bugs?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "cc72d092836f3963a4af1bb3": {
+      "first_seen": "2026-12-22T14:56:37Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "cc730ee1c2a7fd07b6a4e86c": {
       "first_seen": "2026-11-07T07:03:43Z",
       "status": "too_old",
@@ -14460,6 +14542,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/expert-chase-deleted-1107920"
     },
+    "d6ecb52f376e38449cc8e36c": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/shopify"
+    },
     "d716e08cd23c30890d3fdce6": {
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
@@ -15080,6 +15168,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/openllm"
     },
+    "e04a1394e0f883e4ef4e13be": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/pointy-3"
+    },
     "e0577f40419a647d93e25429": {
       "first_seen": "2026-11-26T05:18:58Z",
       "status": "queued",
@@ -15500,6 +15593,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/lepoly"
     },
+    "e67d2d5d710166c5401543c7": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/gainflow-2"
+    },
     "e6d250947032efc40b7f590a": {
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
@@ -15825,6 +15923,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/8/carson-gross/"
     },
+    "ed1a9a2beade01f7415d5819": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tinct-ai"
+    },
     "ed1ee031cdb3547cba0d7014": {
       "first_seen": "2026-10-29T13:31:50Z",
       "search_score": 1,
@@ -16115,6 +16218,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/buildferry"
+    },
+    "f128936e8faea0a970f10f4c": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/noodle-seed"
     },
     "f147cc309eda505449e37e4b": {
       "first_seen": "2026-12-07T16:25:24Z",
@@ -16685,6 +16793,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tiny-little-office"
+    },
+    "f949ff90255c4ad2770700a6": {
+      "first_seen": "2026-12-22T14:56:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/kimi-ai-assistant"
     },
     "f94fc1079b48428af42fd447": {
       "first_seen": "2026-11-29T13:15:59Z",

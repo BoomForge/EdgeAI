@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-22T00:26:55Z",
+    "at": "2026-12-22T06:58:38Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 2,
-    "queued": 10,
+    "prefiltered": 0,
+    "queued": 6,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 311,
+  "runs": 312,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -3367,6 +3367,11 @@
       "status": "queued",
       "url": "https://microsoft.ai/news/introducing-mai-realtime-1/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "3239be1fb205bba2692e9b8a": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-93e939865c0fb5255049"
+    },
     "323ec171f8d23570a78d8aa0": {
       "first_seen": "2026-11-05T11:39:13Z",
       "status": "queued",
@@ -3391,6 +3396,11 @@
       "first_seen": "2026-11-08T08:01:52Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/archie-3"
+    },
+    "3286d9d9bc89263ffbd43aa6": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration?utm_source=futuretools.io&utm_medium=newspage"
     },
     "328fc2112934f61bd7cbd49d": {
       "first_seen": "2026-12-19T01:31:13Z",
@@ -9537,6 +9547,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/project-nexus-2"
     },
+    "8c06894a5bfe89a5d0ffcd6d": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/pitch"
+    },
     "8c3475b4c4e46013f666d8aa": {
       "first_seen": "2026-11-03T22:28:15Z",
       "search_score": 0,
@@ -10145,6 +10160,11 @@
       "first_seen": "2026-10-29T19:17:18Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/29/ben-hylak/"
+    },
+    "95edd1fb8d51162be7c4bf79": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-5e5ce506292c30af8b1e"
     },
     "95f216a1d940ffe148f96d8a": {
       "first_seen": "2026-11-24T10:15:53Z",
@@ -11192,6 +11212,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-a8b9518df5f6d7dcf46d"
     },
+    "a4acf45735551775e4f1c3c1": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "a4be92cfc802de4acbbf6be0": {
       "first_seen": "2026-12-16T23:25:33Z",
       "status": "queued",
@@ -11469,6 +11494,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/cal"
+    },
+    "a9658cf4f61da2726e15ecea": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://www.linkedin.com/posts/satyanadella_the-asymmetry-of-fire-and-new-physics-of-share-7540441595351908353-P5ID/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "a965ad1e1f7a1bf383469c95": {
       "first_seen": "2026-11-15T00:05:36Z",
@@ -12695,6 +12725,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/request-eagle"
+    },
+    "bd313502678b7aef5a87d20f": {
+      "first_seen": "2026-12-22T06:58:34Z",
+      "status": "queued",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html?utm_source=futuretools.io&utm_medium=newspage"
     },
     "bd333cb29006a72d3f6f0816": {
       "first_seen": "2026-12-15T12:15:32Z",

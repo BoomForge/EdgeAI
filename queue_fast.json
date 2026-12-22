@@ -1878,20 +1878,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "9d9823e93f22dcd61429d201",
-      "discovered_at": "2026-12-08T23:38:56Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Tue, 08 Dec 2026 05:00:00 GMT",
-      "search_score": 10,
-      "source_name": "OpenAI News",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm\u2019s teams.",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "9935b53850acd7226995d226",
       "discovered_at": "2026-12-21T14:37:03Z",
       "kind": "official",
@@ -2225,20 +2211,6 @@
       "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "title": "How much water and electricity does AI use?",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "6e720a665ec56d087e1ee869",
-      "discovered_at": "2026-12-08T23:38:56Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "search_score": 2,
-      "source_name": "OpenAI News",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
       "bootstrap": false,
@@ -2659,20 +2631,6 @@
       "summary": "quantize : improve the automatic type allocation with degrade-one delta-KL ( #33794 ) Automatically determine if bias error is significant Reduce compute time by parallelising tensor processing - courtesy of https://github.com/ddh0 Add quant types Add --keep-bpw-state option Refactor signal handlers Update quant types Minor refactoring Add tensor type and depth heuristics Add option to override bpw state file name Minor refactoring Finetune heuristics Update usage Fix lambda capture Fix lambda capture Update epsilon specifier Finetune heuristics Simplify tensor selection Minor refactoring Read statistics from imatrix Add Euclidean-Cosine score to identify important tensors Improved is_important() logic Fix lambda capture bug in Windows and initialise candidate_types struct Remove processing statistics_data Add --disable-tensor-importance option Use more descriptive option naming Relax target bpw range Minor refactoring Increase importance boost for final pass Add B/F16 to get_ftype() Process bpw targets up to B/F16 Improve state checkpoint filename Add code comments Update usage() Update README.md Update README.md Change checkpoint file magic Prepare for future optimization algorithms Add parse_target_size() Add --target-size option Implement target_size logic Update usage() Refactor parameter names Refactor option names Update parameter names Improve file handling Remove file deletion Refactor variable names Update usage() Update README.md Major refactor Add use_wce option Read statistics_data from imatrix Add experimental entropy-modulated weighted cosine error (WCE) Performance optimisations (AI assisted) Memory optimisations (AI assisted) Update output log Fix state file name generation and simplify_pareto() lambda capture Fix bug Minor refactoring Change tensor importance score logic Refactor is_quantizable() Minor refactoring Improve WCE to be magnitude-aware Expected Output Error MSE Fix scale factor overwrite bug Test removing unused headers Remove wce flag Angle-aware/Magnitude-aware (MSE/WCE) hybrid error estimation Revert to weighted cosine error estimation Enhanced scaling factor Minor refactoring Use centered\u2011normalized importance scaling factor (CNIF) Remove redundant logs Improve state file handling Update usage instructions Update ftype parsing logic Flag experimental features subject to future removal Fix --target-size description Fix \"casts away qualifiers\" compiler warning Exclude user defined tensors (--tensor-type) from the Lagrangian optimization (courtesy of https://github.com/AesSedai ) TurboQuant bias factor for inner-product sensitive tensors TurboQuant outlier mitigation Refactor TurboQuant improvements Fix remap tensor bug Remove --importance-pct option Refactor llama_model_quantize_params to expose a pure C interface Consolidate load/save process and remove --save-state flag Minor log output changes Use the tensor statistics' schema Update README.md Add quant types Update message Release finished tensors mmap allocation Reuse sample buffers Fix C2327 error when target compilation is a MS platform Minor refactoring and AI assisted optimizations Add uv.lock Minor refactoring and AI assisted optimizations Add Halko, Martinsson & Tropp randomized SVD condition number estimator Add kappa squashing function Remove unnecessary includes Add required include Update python dependencies Fine-tune kappa mapping parameters Fine-tune CNIF beta parameters Fix fallback counter error Move to libllama and unmap weights offloaded to backend Remove unmap weights offloaded to backend Add winsorization Add adaptive tensor boosting Minor cosmetic changes Refactor processing of unused kv tensors Minor cosmetic change Implement --max-buffer-size in target_bpw_type() Fix 32-block fallback case tensor_type_override_for() DRY refactoring Fix typo and remove unused option Fix #28491 linking bug when compiling with BUILD_SHARED_LIBS=OFF Remove GGML_USE_METAL conditional macro and let the optimizer decide Add --target-exclude Remove and ignore uv.lock Fix pinned tensors safety limits calculation Fix truncation error Add downwards greedy upgrade Add target bpw/size tests Guard imatrix schema Update --target-bpw/size descriptions and README.md Harden state checkpoint's file operations Link model and imatrix to state checkpoint Add tests Enforce and consume stats schema data Add stats schema tests Refactor signal handlers out of lib and harden the logic Add tests Improve handling of pinned tensors Add tests Add include to keep ubuntu-webgpu happy Moving new API entries to prevent brittle downstream apps failing Fix miscellaneous issues Add degrade-one delta-KL options Compute delta-KL probes during imatrix generation Update llama_model_get_tensors() to include tied tensors Process dKL probes during quantization Add degrade one delta-KL tests Throw on probe rows with no scored tensors with a measured score Add tests Excluded probe type must leave its tensor unprobed Refactor variable name Add tests Validate state checkpoint with stale data Add tests Add --target-scoring option to use CNIF (estimated) or dKL (measured) Update log messages and README.md Add all types excluded test Probing an existing imatrix uses original chunk size Throw on invalid type pin Add pinned nvfp4/f8_e4m3 test Update formatting Fix MathJax rendering issue on GH Fix failing test Make case-insensitive Optimize memory use during probing Update README.md Fail fast if backend error calculations are non-deterministic Fix potential array size allocation mismatch error Update --dkl-prob usage message Update delta-kl logs for clarity Update tests Update dkl scoring logs Update dkl quantization logs Update print_usage() Check for NaNs Update function name Update function names and add deprecation message Remove DEPRECATE(). It breaks CI Update variable names Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82828230 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13415",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "549fad74b759535cd18da628",
-      "discovered_at": "2026-12-08T12:21:21Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-08T06:47:16Z",
-      "search_score": 11,
-      "source_name": "llama.cpp Releases",
-      "summary": "model : fix grovemoe adjugate experts input and routing weights ( #33071 ) grovemoe : fix adjugate experts input and routing weights Assisted-by: Claude Code grovemoe : validate groups and preserve adjugate top-k Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77925802 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b13067",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13067"
     },
     {
       "bootstrap": false,
@@ -3264,20 +3222,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "8947925b32aeb49e379fdfc5",
-      "discovered_at": "2026-12-08T12:21:21Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-08T07:32:20Z",
-      "search_score": 8,
-      "source_name": "llama.cpp Releases",
-      "summary": "vulkan : fix ROUND for values just below 0.5 and large odd integers ( #33528 ) vulkan : fix ROUND for values just below 0.5 and large odd integers tests : drop the ROUND edge-value case WebGPU and et round these values differently from the CPU, so the case would fail their CI. This PR now changes only the Vulkan shader. Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77940447 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b13069",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13069"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "58dd1e20648cf74dc5ab2af1",
       "discovered_at": "2026-12-21T14:37:11Z",
       "kind": "local-ai",
@@ -3499,9 +3443,65 @@
       "summary": "metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op ( #35121 ) metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous tensors, so the scheduler picked Metal and aborted. Apply the same checks as CONV_TRANSPOSE_2D so the operation falls back to CPU. Fixes #34925 metal: remove redundant CONV_TRANSPOSE_1D comment Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (MacBook, M5 Max, 128GB) Co-authored-by: Georgi Gerganov ggerganov@gmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84163304 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13540",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "d5a64a897327bd849f41f554",
+      "discovered_at": "2026-12-22T10:33:22Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-22T10:12:53Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "llama : accept ACCEL devices for CPU layers in the fused op probe ( #35519 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85102531 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13602",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "996c6e0d849069b08b8d8b42",
+      "discovered_at": "2026-12-22T10:33:22Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-22T09:05:39Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero \u2026",
+      "title": "b13603",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "fd526924abd51f016ac7d326",
+      "discovered_at": "2026-12-22T10:33:22Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-22T08:52:28Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs ( #34423 ) vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs clean up code and comments, add mask flag to xe fa key Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85065140 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13599",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "b9d098829f544e7053e93529",
+      "discovered_at": "2026-12-22T10:33:22Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-22T06:03:17Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "metal : remove MetalKit framework from ggml-metal ( #34287 ) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85004263 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13598",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-22T03:23:19Z",
+  "updated_at": "2026-12-22T10:33:46Z",
   "version": 2
 }

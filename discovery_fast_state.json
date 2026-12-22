@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-22T03:23:19Z",
+    "at": "2026-12-22T10:33:46Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 9,
-    "sources_ok": 29,
+    "queued": 5,
+    "sources_ok": 26,
     "too_old": 0,
-    "warnings": 2
+    "warnings": 5
   },
-  "runs": 314,
+  "runs": 315,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -11942,6 +11942,11 @@
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc0"
     },
+    "915c0a09e3da080b76cfc133": {
+      "first_seen": "2026-12-22T10:33:22Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597"
+    },
     "916686ac2e288443b17dc7eb": {
       "first_seen": "2026-10-20T10:10:22Z",
       "status": "queued",
@@ -12610,6 +12615,11 @@
       "first_seen": "2026-10-03T00:45:52Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.00093"
+    },
+    "996c6e0d849069b08b8d8b42": {
+      "first_seen": "2026-12-22T10:33:22Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603"
     },
     "996d2d025300eca7182a1e42": {
       "first_seen": "2026-11-07T07:18:37Z",
@@ -15237,6 +15247,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11510"
     },
+    "b9d098829f544e7053e93529": {
+      "first_seen": "2026-12-22T10:33:22Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598"
+    },
     "b9d250238f3380f8cfdadd47": {
       "first_seen": "2026-12-21T00:16:38Z",
       "status": "queued",
@@ -17570,6 +17585,11 @@
       "first_seen": "2026-10-03T00:45:51Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.00010"
+    },
+    "d5a64a897327bd849f41f554": {
+      "first_seen": "2026-12-22T10:33:22Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602"
     },
     "d5c99bc6d6e5d968327340d8": {
       "first_seen": "2026-11-11T07:35:49Z",
@@ -20860,6 +20880,11 @@
       "first_seen": "2026-11-26T12:52:14Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.33255"
+    },
+    "fd526924abd51f016ac7d326": {
+      "first_seen": "2026-12-22T10:33:22Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599"
     },
     "fd8bf40204374795304020d3": {
       "first_seen": "2026-12-04T23:33:13Z",

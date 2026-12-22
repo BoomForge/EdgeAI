@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-21T17:51:43Z",
+    "at": "2026-12-22T00:26:55Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 7,
+    "prefiltered": 2,
+    "queued": 10,
     "sources_ok": 15,
-    "too_old": 8,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 310,
+  "runs": 311,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2411,6 +2411,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/adside"
     },
+    "23c8ab4eb711f2080bd15e3a": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/aligning-claude?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "23ed2fd509d712248592a95c": {
       "first_seen": "2026-10-26T11:34:46Z",
       "status": "queued",
@@ -3988,6 +3993,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/"
     },
+    "3c85821113f2ce5060b6a82a": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "3c89e2e323a44324f8a7d00c": {
       "first_seen": "2026-10-22T07:30:04Z",
       "search_score": 1,
@@ -4086,6 +4096,11 @@
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/termphin"
+    },
+    "3dfe39ce7564497d90c84ff7": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/"
     },
     "3dfead77c8b6c533389ef61c": {
       "first_seen": "2026-10-25T10:01:09Z",
@@ -4468,6 +4483,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tacie"
+    },
+    "426b337e54768ab239a0422e": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-4f652b791e220c133043"
     },
     "4273ee4b42f5aaa082c3f31a": {
       "first_seen": "2026-12-06T08:17:53Z",
@@ -5898,6 +5918,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/griffin-by-tavus"
     },
+    "582c97c97744f1b8c61a5d21": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/descript"
+    },
     "582f9814d62f7e68fe136f22": {
       "first_seen": "2026-10-16T14:48:14Z",
       "search_score": 0,
@@ -6004,6 +6030,11 @@
       "first_seen": "2026-11-10T03:50:46Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kikumap"
+    },
+    "59a9a0b6b72e0b86641c413f": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?utm_source=futuretools.io&utm_medium=newspage"
     },
     "59dcd3ce4688ebfd5ca3e104": {
       "first_seen": "2026-11-05T19:03:52Z",
@@ -8012,6 +8043,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/g-mos"
     },
+    "77021dadb6f519a87f262554": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
     "7703ddeda66cd51a102ab3f7": {
       "first_seen": "2026-10-07T16:48:32Z",
       "status": "queued",
@@ -9314,6 +9350,11 @@
       "first_seen": "2026-12-03T19:29:15Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "89ceac293b502c57270adb4d": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-0f97d02a13dd7ce50f02"
     },
     "89cef414203809a35b95790e": {
       "first_seen": "2026-11-08T19:40:56Z",
@@ -12710,6 +12751,11 @@
       "status": "queued",
       "url": "https://stability.ai/deployment"
     },
+    "bdcdae22af088c34b9d6eba8": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "bdd2bd8397a994fbb8143fe9": {
       "first_seen": "2026-11-26T05:18:58Z",
       "status": "queued",
@@ -13195,6 +13241,11 @@
       "first_seen": "2026-11-15T14:13:58Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/talyn"
+    },
+    "c4be88a329f7690ab5c3b1b0": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     "c4cba33b1ff2399ca063ef07": {
       "first_seen": "2026-12-04T18:59:56Z",
@@ -14348,6 +14399,11 @@
       "first_seen": "2026-10-30T03:00:28Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2115996033326969135"
+    },
+    "d6b57eb7db3751bfd920a60b": {
+      "first_seen": "2026-12-22T00:26:54Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2135133901420921056"
     },
     "d6b88907cbdaa3084d0368cf": {
       "first_seen": "2026-11-18T16:39:40Z",
@@ -16941,6 +16997,12 @@
       "first_seen": "2026-12-20T08:40:56Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/rocky-2"
+    },
+    "feda8d5820fbd43632f9f0bd": {
+      "first_seen": "2026-12-22T00:26:51Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/lomra"
     },
     "fedef723b1959221b5c5a68b": {
       "first_seen": "2026-10-20T00:43:52Z",

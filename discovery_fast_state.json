@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-21T22:14:06Z",
+    "at": "2026-12-22T03:23:19Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 2,
+    "prefiltered": 0,
     "queued": 9,
     "sources_ok": 29,
     "too_old": 0,
     "warnings": 2
   },
-  "runs": 313,
+  "runs": 314,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1677,6 +1677,11 @@
       "first_seen": "2026-11-22T15:27:57Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12632"
+    },
+    "14d3721743223070d0a2fa53": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591"
     },
     "14d7aaa807c61b4474e51567": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -5707,6 +5712,11 @@
       "first_seen": "2026-10-14T10:22:27Z",
       "status": "queued",
       "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/european-economic-impact-report/"
+    },
+    "4546f453fd12158e8ac3a865": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586"
     },
     "454857c97df68bcf9df2ac9c": {
       "first_seen": "2026-11-04T10:39:20Z",
@@ -10598,6 +10608,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/colonial-williamsburg-centennial/"
     },
+    "81e2a6c97e152925890b7b82": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593"
+    },
     "822cb602530fadaff99d5a0b": {
       "first_seen": "2026-10-06T00:19:20Z",
       "status": "queued",
@@ -11544,6 +11559,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11865"
     },
+    "8d12fe1fc95325c9ac779a82": {
+      "first_seen": "2026-12-22T03:22:54Z",
+      "status": "queued",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
     "8d14df2b9c9c78ee5ccd421c": {
       "first_seen": "2026-11-08T15:51:45Z",
       "status": "queued",
@@ -11871,6 +11891,11 @@
       "first_seen": "2026-10-28T07:28:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.36018"
+    },
+    "907aad520c7ed338e7f8f0e7": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13589"
     },
     "909025ea208b9264c75211d1": {
       "first_seen": "2026-10-07T09:14:07Z",
@@ -14991,6 +15016,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11678"
     },
+    "b6e0181c84aeb4d698faebb3": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590"
+    },
     "b6f5b4ce5edccfb2b033b594": {
       "first_seen": "2026-12-04T07:47:08Z",
       "search_score": 0,
@@ -15602,6 +15632,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/products/ads-commerce/channel-prioritization-budget-allocation/"
+    },
+    "be76d5d60787e355f0c95bb2": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595"
     },
     "be7dd943d58146611d41c5ec": {
       "first_seen": "2026-12-15T04:03:29Z",
@@ -20942,6 +20977,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/"
     },
+    "fec76ddfcae7f85986109860": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594"
+    },
     "feda129748a8f5951e360ec9": {
       "first_seen": "2026-11-08T20:17:47Z",
       "status": "queued",
@@ -20961,6 +21001,11 @@
       "first_seen": "2026-10-03T00:46:18Z",
       "status": "too_old",
       "url": "https://github.com/microsoft/autogen/releases/tag/python-v0.7.1"
+    },
+    "ff40fca339c773942e8239f5": {
+      "first_seen": "2026-12-22T03:23:00Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13588"
     },
     "ff42dd441fa0d2e8ced82bd2": {
       "first_seen": "2026-12-04T16:43:09Z",

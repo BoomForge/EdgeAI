@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-22T20:49:32Z",
+    "at": "2026-12-23T01:18:42Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 1,
-    "queued": 13,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 314,
+  "runs": 315,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2064,6 +2064,11 @@
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/fastrouter-ai"
+    },
+    "1d365f8435dffefb3f53ec6f": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
     },
     "1d5fd2024caedd1b40098511": {
       "first_seen": "2026-10-10T00:00:12Z",
@@ -9907,6 +9912,11 @@
       "status": "queued",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "90419ed8d90837516bdba936": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-08b9376b5ea3f58acd28"
+    },
     "904a184dd2e9e1a93b40a9f9": {
       "first_seen": "2026-12-09T15:35:23Z",
       "search_score": 1,
@@ -10638,6 +10648,11 @@
       "first_seen": "2026-12-22T14:56:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/call-md"
+    },
+    "9a919a35cbf83acc3cf489dc": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
     },
     "9ab433de0f8262ff60bdfce1": {
       "first_seen": "2026-10-21T20:18:30Z",
@@ -12446,6 +12461,11 @@
       "status": "queued",
       "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "b6fe7cf3505770a89ad386cf": {
+      "first_seen": "2026-12-23T01:18:41Z",
+      "status": "queued",
+      "url": "https://sakana.ai/dena-marlin/"
+    },
     "b72dc720cf78e3932741fade": {
       "first_seen": "2026-11-01T18:29:34Z",
       "status": "queued",
@@ -13655,6 +13675,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/tao-browser"
+    },
+    "c8d2943a50809fe262f915aa": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-6e684be8d9ed8322f721"
     },
     "c8d75cadba3c359c96e5e8e4": {
       "first_seen": "2026-12-05T01:45:23Z",
@@ -15926,6 +15951,11 @@
       "status": "queued",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "eb850db32ab8532e835acb7c": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    },
     "eba9f3563352bd3d9bd8561d": {
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
@@ -16373,6 +16403,12 @@
       "status": "queued",
       "url": "https://api-docs.deepseek.com/news/news261017/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "f20eb7d3bbca7ab920c3810d": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/pitchpop"
+    },
     "f21312dca875ee16a845d5ea": {
       "first_seen": "2026-11-05T11:39:14Z",
       "status": "queued",
@@ -16573,6 +16609,11 @@
       "first_seen": "2026-11-03T22:28:15Z",
       "status": "queued",
       "url": "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f4b33855187dd6d112ab23e6": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
     },
     "f4c384acde8e9fca0eac3202": {
       "first_seen": "2026-10-27T12:46:49Z",
@@ -17089,6 +17130,11 @@
       "first_seen": "2026-12-21T17:51:38Z",
       "status": "queued",
       "url": "https://openai.com/index/next-generation-game-development/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "fc7c83b0967dd5782ba32d97": {
+      "first_seen": "2026-12-23T01:18:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/muse-by-meta"
     },
     "fc82da3d3c3ca4cecadc5d82": {
       "first_seen": "2026-11-25T14:13:49Z",

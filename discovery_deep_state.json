@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T07:41:07Z",
+    "at": "2026-12-23T15:15:16Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 4,
+    "prefiltered": 6,
+    "queued": 7,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 5,
     "warnings": 0
   },
-  "runs": 316,
+  "runs": 317,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -566,6 +566,12 @@
       "first_seen": "2026-10-30T09:55:37Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/ilse"
+    },
+    "07e4721ce318efaab425a96f": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/hnpeek"
     },
     "07e8aa743fb9c6a51d241c3b": {
       "first_seen": "2026-11-12T11:41:10Z",
@@ -1468,6 +1474,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/tulvo"
     },
+    "14fca0a815f79b84331c3ab2": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/statefold-2"
+    },
     "150b57505c74534d7d7d7fb8": {
       "first_seen": "2026-11-30T13:26:02Z",
       "status": "too_old",
@@ -1580,6 +1591,12 @@
       "first_seen": "2026-10-20T19:29:47Z",
       "status": "queued",
       "url": "https://techcrunch.com/2026/10/19/mamdani-says-feds-have-abdicated-on-ai-urges-new-yorkers-to-push-back/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "16a3abeae7b13030bd407a27": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/things"
     },
     "16bf1103249e092196a272ea": {
       "first_seen": "2026-10-16T10:03:10Z",
@@ -2647,6 +2664,11 @@
       "first_seen": "2026-10-06T19:44:10Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ari-helper"
+    },
+    "271f96c0124ef026e9c727ce": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/artefakte"
     },
     "2731ab873f9a3770050e0bda": {
       "first_seen": "2026-11-14T08:55:05Z",
@@ -5141,6 +5163,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-064b314865ac44c9891a"
     },
+    "4c20539c0c0e6982ca6577c0": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/bob-6"
+    },
     "4c29f4ec851ad5433c989e97": {
       "first_seen": "2026-12-02T17:53:04Z",
       "status": "queued",
@@ -5627,6 +5654,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/motionuikit"
     },
+    "53305cd9e32a66cd43b62439": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/speechless-2"
+    },
     "53318c3623ab4c3efa522027": {
       "first_seen": "2026-12-18T00:54:23Z",
       "status": "queued",
@@ -5678,6 +5711,11 @@
       "first_seen": "2026-11-27T08:18:33Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-5c2378c7867e913e0737"
+    },
+    "53febc91d45e871a0030db89": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/devin-by-cognition"
     },
     "540274e07e8b13fc72fc2c9d": {
       "first_seen": "2026-10-19T17:12:31Z",
@@ -6240,6 +6278,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/clair-3"
     },
+    "5b96672de672aafa8596fecf": {
+      "first_seen": "2026-12-23T15:15:12Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-2f3ce62c8188a44d0665"
+    },
     "5ba8151d05802b851751f6c9": {
       "first_seen": "2026-11-11T15:31:28Z",
       "search_score": 0,
@@ -6468,6 +6511,11 @@
       "first_seen": "2026-12-05T01:45:22Z",
       "status": "queued",
       "url": "https://youtu.be/vWbrjkqwXkQ?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "5ea6117d3fedb2f6dcf9bdf8": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor"
     },
     "5ebf20110b0a7c4331c376bf": {
       "first_seen": "2026-10-04T17:06:51Z",
@@ -8171,6 +8219,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/aura-by-neural"
     },
+    "772401b2d9abb155e7913c98": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    },
     "772ea628020792eed6657fed": {
       "first_seen": "2026-10-08T01:53:41Z",
       "status": "too_old",
@@ -9378,6 +9431,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/bitebye"
     },
+    "8828d33ff7a96f1726572e57": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/rescuetime"
+    },
     "883ed7c8b73484c64a712254": {
       "first_seen": "2026-10-28T08:23:12Z",
       "status": "queued",
@@ -9845,6 +9904,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/clypy"
+    },
+    "8f2900857bafd245edac1c12": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/pubbles"
     },
     "8f3380f9ca8ba0a6dcc026d8": {
       "first_seen": "2026-10-16T21:47:28Z",
@@ -11451,6 +11515,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/voxfusion"
     },
+    "a619fc6ea68bf5c50eeb5164": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/starship-tracker"
+    },
     "a6217278f0a8b1134ac59df9": {
       "first_seen": "2026-10-28T20:28:26Z",
       "status": "queued",
@@ -12003,6 +12073,11 @@
       "first_seen": "2026-10-19T00:11:45Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/18/llm-tools-datasette/"
+    },
+    "ae8681b3c1e37851b8af7e09": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/osaurus"
     },
     "ae923be95479b6407abcfb62": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -12872,6 +12947,11 @@
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/aiteam-space"
+    },
+    "bd1084f5bdff7f8029d963cd": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
     },
     "bd173e559ba5d0f1c24750dd": {
       "first_seen": "2026-10-13T18:14:14Z",
@@ -15987,6 +16067,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
     },
+    "eba3f1ab9b33ae51bebd10e3": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/snugward"
+    },
     "eba9f3563352bd3d9bd8561d": {
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
@@ -16101,6 +16186,11 @@
       "first_seen": "2026-10-30T16:40:48Z",
       "status": "queued",
       "url": "https://newsletter.futurepedia.io/p/how-we-used-gemini-4-argon-to-turn-a-sketch-into-a-playable-game"
+    },
+    "ede232ec1e71f639310b1332": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/runevr"
     },
     "ede267779ebde8af6a4078b3": {
       "first_seen": "2026-10-18T10:57:54Z",
@@ -17212,6 +17302,12 @@
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/levo-3"
+    },
+    "fd38357bfd0439c1dc907e97": {
+      "first_seen": "2026-12-23T15:15:11Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/playyy"
     },
     "fd5e8951848acab71951f134": {
       "first_seen": "2026-11-07T00:52:28Z",

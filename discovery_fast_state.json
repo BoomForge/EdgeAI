@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T02:55:13Z",
+    "at": "2026-12-23T09:41:52Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 25,
+    "queued": 10,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 318,
+  "runs": 319,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -759,6 +759,11 @@
       "first_seen": "2026-10-07T09:14:07Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.06897"
+    },
+    "0aca1ce7ebd325658c4daa9a": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642"
     },
     "0ae6a8cc18752d3051503f45": {
       "first_seen": "2026-12-16T00:31:53Z",
@@ -2246,6 +2251,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.09045"
     },
+    "1ade85afeaaa12fb24f22041": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648"
+    },
     "1b154ea43af2f865be681d86": {
       "first_seen": "2026-10-28T23:55:35Z",
       "search_score": 0,
@@ -2388,6 +2398,11 @@
       "first_seen": "2026-12-16T11:56:11Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13367"
+    },
+    "1c5919c491557ad686ab7d42": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645"
     },
     "1c6e913a4c75ac8479a4b633": {
       "first_seen": "2026-11-12T19:07:15Z",
@@ -5712,6 +5727,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12752"
     },
+    "440166e65a60901c6851371c": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649"
+    },
     "4404525441feb6200a757397": {
       "first_seen": "2026-12-05T13:49:04Z",
       "status": "queued",
@@ -6269,6 +6289,11 @@
       "first_seen": "2026-12-16T00:31:54Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.19200"
+    },
+    "4a7d12665f4bdc71ea66e5ae": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643"
     },
     "4a8b7dad3eefddea9248166b": {
       "first_seen": "2026-11-20T08:40:14Z",
@@ -11489,6 +11514,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003"
     },
+    "89d803e54e87ef222af1e080": {
+      "first_seen": "2026-12-23T09:41:43Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.34"
+    },
     "89dd45cf6b09ea657cba3f73": {
       "first_seen": "2026-11-25T02:02:08Z",
       "status": "queued",
@@ -15372,6 +15402,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11544"
     },
+    "b8b654be859fee69c727ce59": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647"
+    },
     "b8d1597f4456030e665e34ec": {
       "first_seen": "2026-10-26T11:16:07Z",
       "status": "queued",
@@ -16674,6 +16709,11 @@
       "first_seen": "2026-11-04T18:14:03Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/health/evaluating-health-ai-at-scale/"
+    },
+    "c76fcf06f0c40b30e2b453f6": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644"
     },
     "c78cb6de422702cd323e5df8": {
       "first_seen": "2026-11-23T10:28:56Z",
@@ -18165,6 +18205,11 @@
       "first_seen": "2026-10-29T22:00:14Z",
       "status": "queued",
       "url": "https://openai.com/index/ropes-gray-ai-diligence"
+    },
+    "d94c03cb0d81e156d166c075": {
+      "first_seen": "2026-12-23T09:41:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646"
     },
     "d953821332fcd27a1c6f7c6b": {
       "first_seen": "2026-10-03T00:45:59Z",
@@ -20581,6 +20626,11 @@
       "first_seen": "2026-10-13T21:32:31Z",
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.40.0"
+    },
+    "f6814f972822e0f73e873b18": {
+      "first_seen": "2026-12-23T09:41:43Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0-rc.1"
     },
     "f69caa651940129c9b59bc10": {
       "first_seen": "2026-11-28T13:15:13Z",

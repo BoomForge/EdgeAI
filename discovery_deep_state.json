@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T01:18:42Z",
+    "at": "2026-12-23T07:41:07Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 1,
-    "queued": 8,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 2,
     "warnings": 0
   },
-  "runs": 315,
+  "runs": 316,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -9441,6 +9441,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/dfirst"
     },
+    "88ed552c657b09d442139023": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/stack-10"
+    },
     "8939ad723874e03bbef5c5ca": {
       "first_seen": "2026-11-03T22:28:15Z",
       "status": "queued",
@@ -10071,6 +10076,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2117326444669857941"
     },
+    "92c366383e30cea8a0e936b7": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
+    },
     "92d32bba66440a83e682427f": {
       "first_seen": "2026-10-19T17:12:32Z",
       "status": "queued",
@@ -10654,6 +10664,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
     },
+    "9aa7d395cd0253c0188f01f6": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-24426ee07041c55d0b87"
+    },
     "9ab433de0f8262ff60bdfce1": {
       "first_seen": "2026-10-21T20:18:30Z",
       "status": "queued",
@@ -10783,6 +10798,11 @@
       "first_seen": "2026-12-16T17:05:26Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/aidesigner"
+    },
+    "9cef225bc12e71ddecaff694": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/t3-air"
     },
     "9d019397c19237b4507d7763": {
       "first_seen": "2026-11-17T00:23:47Z",
@@ -15413,6 +15433,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/oogwai-beacon"
     },
+    "e2215221c85c96ef0898f0e3": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/ox"
+    },
     "e22b4c4f5ef118cb8c8c7cb1": {
       "first_seen": "2026-12-11T11:49:23Z",
       "search_score": 0,
@@ -15920,6 +15946,11 @@
       "first_seen": "2026-11-16T16:16:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/sumsung"
+    },
+    "eb2a6031c49ffe22e29924b8": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-90472b4e1f6bc66f9c09"
     },
     "eb333a2d7512ce898ff99eac": {
       "first_seen": "2026-10-22T07:30:04Z",
@@ -16709,6 +16740,11 @@
       "first_seen": "2026-11-24T10:15:52Z",
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f663f1828e17a01c02483b51": {
+      "first_seen": "2026-12-23T07:41:03Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/filix"
     },
     "f686d07c1e559dffea4025a0": {
       "first_seen": "2026-10-26T17:40:20Z",

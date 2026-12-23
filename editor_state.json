@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-23T12:45:03Z",
-    "eligible": 73,
+    "at": "2026-12-23T19:21:03Z",
+    "eligible": 77,
     "evaluated": 2,
     "mode": "live",
     "new_posts": 2,
@@ -3073,6 +3073,11 @@
       "at": "2026-11-13T02:48:14Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/seedream-4-0"
+    },
+    "2e3e88990e695f299eee1659": {
+      "at": "2026-12-23T19:20:53Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549"
     },
     "2e3fa0644c7b77d2a935ce71": {
       "at": "2026-11-09T02:04:49Z",
@@ -9925,6 +9930,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/supercmo-ai"
     },
+    "91a0b0132a701cacb416ae86": {
+      "at": "2026-12-23T19:20:53Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550"
+    },
     "91ced52658b8e0a2a527c4a2": {
       "at": "2026-11-29T18:48:56Z",
       "status": "expired",
@@ -10208,6 +10218,20 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/openai-models-google-cloud"
+    },
+    "95edd1fb8d51162be7c4bf79": {
+      "at": "2026-12-23T19:20:59Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "artificial-analysis-claude-opus-5-6-top-spot",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-5e5ce506292c30af8b1e"
     },
     "95f216a1d940ffe148f96d8a": {
       "at": "2026-11-26T22:16:25Z",
@@ -13758,6 +13782,20 @@
       "at": "2026-11-27T22:40:15Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/hub-20"
+    },
+    "c8d2943a50809fe262f915aa": {
+      "at": "2026-12-23T19:21:03Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-claude-opus-5-6-subq-savant",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-6e684be8d9ed8322f721"
     },
     "c8d75cadba3c359c96e5e8e4": {
       "at": "2026-12-08T22:06:52Z",
@@ -18020,6 +18058,27 @@
         "source": "Artificial Analysis Changelog"
       }
     },
+    "artificial-analysis-changelog-claude-opus-5-6-subq-savant": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-claude-opus-5-6-subq-savant.jpg",
+      "last_updated": "2026-12-23T19:21:03Z",
+      "post_id": "2556095745718836713",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-claude-opus_0337185925.html",
+      "score": 88,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-6e684be8d9ed8322f721"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Updates: Claude Opus 5.6 Takes #1 Spot, SubQ Savant 1.5 Debuts",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
     "artificial-analysis-changelog-claude-opus-56-kimi-k32-flash": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-claude-opus-56-kimi-k32-flash.jpg",
@@ -18642,6 +18701,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Adds Benchmark Data for Anthropic's Claude Haiku 5.5",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-claude-opus-5-6-top-spot": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-claude-opus-5-6-top-spot.jpg",
+      "last_updated": "2026-12-23T19:20:59Z",
+      "post_id": "7658673241146224205",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/claude-opus-56-takes-1-spot-on_0888741065.html",
+      "score": 92,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-5e5ce506292c30af8b1e"
+      ],
+      "status": "CONFIRMED",
+      "title": "Claude Opus 5.6 Takes #1 Spot on Artificial Analysis Intelligence Index",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

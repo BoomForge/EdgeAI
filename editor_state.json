@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-23T19:21:03Z",
-    "eligible": 77,
-    "evaluated": 2,
+    "at": "2026-12-23T23:48:45Z",
+    "eligible": 82,
+    "evaluated": 3,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2472,6 +2472,11 @@
       "status": "expired",
       "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "249bd46fc37396637eede21f": {
+      "at": "2026-12-23T23:48:31Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559"
+    },
     "24da2b7e99224f26ab55331f": {
       "at": "2026-10-11T07:07:51Z",
       "bootstrap": false,
@@ -4610,6 +4615,20 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Oct/20/emudhra-certificates/"
     },
+    "426b337e54768ab239a0422e": {
+      "at": "2026-12-23T23:48:39Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "updated",
+      "story_key": "artificial-analysis-claude-opus-5-6-top-spot",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-4f652b791e220c133043"
+    },
     "4273ee4b42f5aaa082c3f31a": {
       "at": "2026-12-06T19:14:54Z",
       "bootstrap": false,
@@ -6336,6 +6355,20 @@
       "at": "2026-10-10T07:33:39Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11460"
+    },
+    "5c31cdde49e696f3aea58b9c": {
+      "at": "2026-12-23T23:48:45Z",
+      "bootstrap": false,
+      "score": 90,
+      "status": "published",
+      "story_key": "runway-dev-api-platform",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Runway Research"
+      },
+      "url": "https://runway.com/runway-dev"
     },
     "5c3d7c24b4602c4d2658f950": {
       "at": "2026-10-21T00:10:19Z",
@@ -10398,6 +10431,14 @@
       "status": "expired",
       "url": "https://openai.com/index/guide-parentalite-ia-chatgpt-internet-sans-crainte/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "991e04c7a0651e9fbd452455": {
+      "at": "2026-12-23T23:48:40Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "runway-platform-products-update",
+      "url": "https://runway.com/"
+    },
     "992686e9c7cda3b9c9471ad5": {
       "at": "2026-12-06T19:14:41Z",
       "status": "expired",
@@ -11951,6 +11992,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-f8641d0af7ac05430409"
     },
+    "acbe32381b2641aa50abe45c": {
+      "at": "2026-12-23T23:48:31Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552"
+    },
     "ace451e7cdc24b5c4dd9aab9": {
       "at": "2026-11-21T15:39:52Z",
       "bootstrap": false,
@@ -12330,6 +12376,11 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    "b2a33e05c5d7adbd42675ed9": {
+      "at": "2026-12-23T23:48:31Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554"
     },
     "b2ab31cd0bc5e7d4b5cbf565": {
       "at": "2026-11-08T14:25:40Z",
@@ -12761,6 +12812,11 @@
       "story_key": "openrouter-rankings-dec-2026",
       "url": "https://openrouter.ai/rankings#edgeai-7cbcd1c3b95cf5f9b5fb"
     },
+    "b9d250238f3380f8cfdadd47": {
+      "at": "2026-12-23T23:48:31Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556"
+    },
     "b9e09e746230010f2793a560": {
       "at": "2026-12-18T01:49:25Z",
       "bootstrap": false,
@@ -12957,6 +13013,11 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
+    },
+    "bd1084f5bdff7f8029d963cd": {
+      "at": "2026-12-23T23:48:31Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
     },
     "bd173e559ba5d0f1c24750dd": {
       "at": "2026-10-16T18:54:59Z",
@@ -18711,17 +18772,18 @@
     "artificial-analysis-claude-opus-5-6-top-spot": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-claude-opus-5-6-top-spot.jpg",
-      "last_updated": "2026-12-23T19:20:59Z",
+      "last_updated": "2026-12-23T23:48:39Z",
       "post_id": "7658673241146224205",
       "post_url": "https://edgeainews.blogspot.com/2026/12/claude-opus-56-takes-1-spot-on_0888741065.html",
       "score": 92,
       "source_image_source": "Artificial Analysis Changelog",
       "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
       "source_urls": [
-        "https://artificialanalysis.ai/changelog#edgeai-5e5ce506292c30af8b1e"
+        "https://artificialanalysis.ai/changelog#edgeai-5e5ce506292c30af8b1e",
+        "https://artificialanalysis.ai/changelog#edgeai-4f652b791e220c133043"
       ],
       "status": "CONFIRMED",
-      "title": "Claude Opus 5.6 Takes #1 Spot on Artificial Analysis Intelligence Index",
+      "title": "Artificial Analysis Updates: Claude Opus 5.6 Leads Index, SubQ Savant 1.5 Debuts",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -25344,6 +25406,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Runway Launches Characters API for Real-Time Interactive Video Generation",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Runway Research"
+      }
+    },
+    "runway-dev-api-platform": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/runway-dev-api-platform.jpg",
+      "last_updated": "2026-12-23T23:48:45Z",
+      "post_id": "1544085870305645245",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/runway-launches-runway-dev-api-platform.html",
+      "score": 90,
+      "source_image_source": "Runway Research",
+      "source_image_url": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-og-card-1920x1080-37193f01-70da-444d-976f-94ced0009190.jpg",
+      "source_urls": [
+        "https://runway.com/runway-dev"
+      ],
+      "status": "CONFIRMED",
+      "title": "Runway Launches Runway Dev API Platform Featuring Multi-Lab Model Routing and Coding Agent Integration",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

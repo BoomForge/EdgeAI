@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T09:41:52Z",
+    "at": "2026-12-23T16:52:54Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 10,
+    "queued": 9,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 319,
+  "runs": 320,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -207,6 +207,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12528"
     },
+    "026ad4c694954cdcf62aa80d": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13665"
+    },
     "02712f54e967f63bf8823941": {
       "first_seen": "2026-10-05T18:34:46Z",
       "search_score": 0,
@@ -277,6 +282,11 @@
       "first_seen": "2026-10-07T16:39:04Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11474"
+    },
+    "03875e23e2562af2be4ee8cd": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656"
     },
     "038baf2974c29fea5f99d7f0": {
       "first_seen": "2026-11-20T08:40:32Z",
@@ -4264,6 +4274,11 @@
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-and-flow-music-session-artists/"
     },
+    "33487cd385367298a3fb6617": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13661"
+    },
     "335f9d6fd3d12e7273fc9cb5": {
       "first_seen": "2026-12-19T22:19:12Z",
       "status": "queued",
@@ -5421,6 +5436,11 @@
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.7.0"
     },
+    "40ff6dd642616df3665c93a3": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666"
+    },
     "410111e56cecf65e1657ed9c": {
       "first_seen": "2026-11-24T06:09:19Z",
       "status": "queued",
@@ -5707,6 +5727,11 @@
       "status": "queued",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.67.0"
     },
+    "4398332a1aef07e0039f4501": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13662"
+    },
     "43ab29f4d5cb615001019ef2": {
       "first_seen": "2026-11-15T13:40:57Z",
       "status": "queued",
@@ -5982,6 +6007,11 @@
       "first_seen": "2026-11-05T05:50:06Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12124"
+    },
+    "46d3bd0fe4cbf94873347355": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13663"
     },
     "46f3e966aa672de480e3d065": {
       "first_seen": "2026-10-06T19:03:40Z",
@@ -9852,6 +9882,16 @@
       "first_seen": "2026-12-15T04:03:30Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.17576"
+    },
+    "75884baa93c1700fb6cf21df": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13660"
+    },
+    "7597179fc7ccf556714a8c52": {
+      "first_seen": "2026-12-23T16:52:31Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13664"
     },
     "75a20b079e3b9559a8e85738": {
       "first_seen": "2026-10-30T08:19:22Z",
@@ -21330,6 +21370,11 @@
       "first_seen": "2026-10-27T18:16:11Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11934"
+    },
+    "fe7d2fc58d347b897e16e4d2": {
+      "first_seen": "2026-12-23T16:52:45Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta"
     },
     "fe7f2d4bddf9116ef205b113": {
       "first_seen": "2026-10-16T05:36:28Z",

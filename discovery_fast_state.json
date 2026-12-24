@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T21:51:46Z",
+    "at": "2026-12-24T02:18:39Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 9,
+    "queued": 10,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 321,
+  "runs": 322,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -2159,6 +2159,11 @@
       "first_seen": "2026-10-30T01:50:28Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12000"
+    },
+    "1a420ebf516d28186c8e2746": {
+      "first_seen": "2026-12-24T02:18:31Z",
+      "status": "queued",
+      "url": "https://github.com/BerriAI/litellm/releases/tag/v1.108.35"
     },
     "1a4a403240a353f836c1dc28": {
       "first_seen": "2026-11-11T22:15:48Z",
@@ -4816,6 +4821,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12208"
     },
+    "3a27bb489d9e046d17d71b19": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678"
+    },
     "3a390cc255a4c02502111933": {
       "first_seen": "2026-10-03T15:10:00Z",
       "status": "queued",
@@ -5988,6 +5998,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.25477"
     },
+    "469839285910d0da21bc86c9": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680"
+    },
     "46ab3d05931e11e543059691": {
       "first_seen": "2026-10-12T09:24:08Z",
       "status": "queued",
@@ -6775,6 +6790,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
+    "4fab33da78714cc20d4d123f": {
+      "first_seen": "2026-12-24T02:18:12Z",
+      "status": "queued",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
     "4fb313bfef004f15abdc72c1": {
       "first_seen": "2026-10-13T16:26:21Z",
       "status": "queued",
@@ -7257,6 +7277,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.02632"
     },
+    "55cb2a7324336954eee5fea4": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677"
+    },
     "55d304878d8d152da0987b01": {
       "first_seen": "2026-12-04T16:43:15Z",
       "status": "queued",
@@ -7448,6 +7473,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+    },
+    "578c17cb985b37706505a0bc": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673"
     },
     "579919bd5c0d04b42ab53725": {
       "first_seen": "2026-12-17T23:26:08Z",
@@ -10332,6 +10362,11 @@
       "first_seen": "2026-11-26T03:05:36Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.31284"
+    },
+    "7b175692c72966adffc5dd28": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676"
     },
     "7b19045232fa1cb8a47755d5": {
       "first_seen": "2026-11-18T12:14:24Z",
@@ -14005,6 +14040,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.30184"
     },
+    "a693afc80e5492e6e8af53e3": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679"
+    },
     "a6d41fc25b0885242f895d97": {
       "first_seen": "2026-11-26T03:05:36Z",
       "status": "queued",
@@ -15677,6 +15717,11 @@
       "first_seen": "2026-11-26T03:05:36Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.31251"
+    },
+    "bab926a953c6f6b601e482f7": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675"
     },
     "bad92ad73eeb5eaf92f105a6": {
       "first_seen": "2026-11-20T08:40:14Z",
@@ -18680,6 +18725,11 @@
       "first_seen": "2026-10-05T18:34:59Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11417"
+    },
+    "ddf1bd4077ec54a648a5131b": {
+      "first_seen": "2026-12-24T02:18:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681"
     },
     "ddffa51a77ed32c71cc63da4": {
       "first_seen": "2026-12-21T14:37:11Z",

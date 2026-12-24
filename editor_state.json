@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-23T23:48:45Z",
-    "eligible": 82,
+    "at": "2026-12-24T22:13:30Z",
+    "eligible": 92,
     "evaluated": 3,
     "mode": "live",
-    "new_posts": 1,
+    "new_posts": 0,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2353,6 +2353,11 @@
       "status": "expired",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
     },
+    "21d22f77f7a8716e766eae86": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-468ec6466e842ae61eaf"
+    },
     "21dab2d0cacded33a2c8a315": {
       "at": "2026-12-19T13:09:35Z",
       "status": "expired",
@@ -2547,6 +2552,11 @@
       "at": "2026-10-06T09:19:44Z",
       "status": "expired",
       "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.54.0"
+    },
+    "25caf54aea52b83305fac8c8": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565"
     },
     "25de4fbb96f1833f91e043b9": {
       "at": "2026-12-18T22:43:44Z",
@@ -4730,6 +4740,11 @@
       },
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11870"
     },
+    "446ffdd3202a17c57ae8693b": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    },
     "448642162e6fe9205f02e67f": {
       "at": "2026-12-13T15:56:36Z",
       "status": "expired",
@@ -5472,6 +5487,11 @@
       "status": "expired",
       "url": "https://interoperable-context.org/letter?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "4fd107315596a0306ee976e8": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584"
+    },
     "4feaa0c7eab6d9fbab47c322": {
       "at": "2026-12-20T14:54:29Z",
       "bootstrap": false,
@@ -5941,6 +5961,11 @@
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-1be0ec74423f527dda58"
     },
+    "56f9cc6149d972f11aa73929": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-756bc02f79c3ac8fecda"
+    },
     "570fe3204556675e8dd927e7": {
       "at": "2026-10-09T17:08:00Z",
       "bootstrap": false,
@@ -6084,6 +6109,11 @@
       },
       "url": "https://openai.com/index/amp-beyond-coding"
     },
+    "57d46ffeb085379b096113e7": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583"
+    },
     "57ed632908ae012313cd5937": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -6164,6 +6194,11 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/research-acceleration-jagged-frontier"
+    },
+    "58dd1e20648cf74dc5ab2af1": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13571"
     },
     "5903f435dc5e96d9ce5918a6": {
       "at": "2026-11-29T18:48:56Z",
@@ -7564,6 +7599,14 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11347"
     },
+    "6d0eb63e7a9fbd9383c9e308": {
+      "at": "2026-12-24T22:13:17Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-1f2add8442072a75e36c"
+    },
     "6d2ef0c477ac4ea5a394a3d8": {
       "at": "2026-10-03T00:58:46Z",
       "bootstrap": true,
@@ -8167,6 +8210,11 @@
       "at": "2026-12-07T23:57:10Z",
       "status": "expired",
       "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0"
+    },
+    "7686e777aa8296aa1571d7e9": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openai.com/index/next-generation-game-development"
     },
     "76a940fe4a3b3c0bc456adf0": {
       "at": "2026-10-24T21:44:53Z",
@@ -9413,6 +9461,11 @@
       "status": "expired",
       "url": "https://lovable.dev/mobile-apps?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "88d732848357845657a0f517": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563"
+    },
     "88f5bfc0a828ea1a25fbd3da": {
       "at": "2026-12-19T13:09:44Z",
       "bootstrap": false,
@@ -9659,6 +9712,11 @@
       "at": "2026-11-22T22:09:24Z",
       "status": "expired",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "8d12fe1fc95325c9ac779a82": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
     },
     "8d16a40561216b34498a99ef": {
       "at": "2026-10-21T14:42:58Z",
@@ -11465,6 +11523,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/replit"
     },
+    "a55011594a9a00e2b8a344ce": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576"
+    },
     "a5a97d006e75101f0a4a4922": {
       "at": "2026-10-29T09:51:42Z",
       "bootstrap": false,
@@ -12151,6 +12214,11 @@
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12308"
+    },
+    "af17cf36a55489531d0cbf57": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574"
     },
     "af2fbd93182d5c01937faf5a": {
       "at": "2026-10-04T19:34:01Z",
@@ -12888,6 +12956,11 @@
       "at": "2026-10-24T17:01:31Z",
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.8"
+    },
+    "bb1fc3089857abb0a3bdfb7e": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13581"
     },
     "bb26705946aa8e823960de26": {
       "at": "2026-11-20T10:19:34Z",
@@ -14608,6 +14681,20 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-1efcd13a4260924ab23a"
     },
+    "d4413f4298a9cac02eaa8269": {
+      "at": "2026-12-24T22:13:30Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-december-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-fe3fa61f7fa3174980fb"
+    },
     "d46a988bab4ad48294b1ba5b": {
       "at": "2026-11-07T18:10:52Z",
       "status": "expired",
@@ -15449,6 +15536,20 @@
       "at": "2026-11-10T02:43:14Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12172"
+    },
+    "dfbafc524bdc2be7ce8b8f23": {
+      "at": "2026-12-24T22:13:24Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-december-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-a86fbe818f1a3f680e2f"
     },
     "dfd262922e5828820ffa07da": {
       "at": "2026-12-13T15:56:36Z",
@@ -17407,6 +17508,11 @@
       "story_key": "kimi-k3-and-agent-tools-launch",
       "url": "https://www.kimi.com/"
     },
+    "fc3e7c7d815a8d1784d6bb14": {
+      "at": "2026-12-24T22:13:15Z",
+      "status": "expired",
+      "url": "https://openai.com/index/next-generation-game-development/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "fc87a45dcfbf03d417250555": {
       "at": "2026-11-03T22:04:10Z",
       "bootstrap": false,
@@ -18210,7 +18316,7 @@
     "artificial-analysis-changelog-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-december-2026.jpg",
-      "last_updated": "2026-12-17T22:48:25Z",
+      "last_updated": "2026-12-24T22:13:30Z",
       "post_id": "8531574047647320677",
       "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-benchmark.html",
       "score": 92,
@@ -18220,10 +18326,12 @@
         "https://artificialanalysis.ai/changelog#edgeai-486eda6c8dbd5fe555a1",
         "https://artificialanalysis.ai/changelog#edgeai-2f079a5dcdcce3c88282",
         "https://artificialanalysis.ai/changelog#edgeai-a8b9518df5f6d7dcf46d",
-        "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e"
+        "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e",
+        "https://artificialanalysis.ai/changelog#edgeai-a86fbe818f1a3f680e2f",
+        "https://artificialanalysis.ai/changelog#edgeai-fe3fa61f7fa3174980fb"
       ],
       "status": "CONFIRMED",
-      "title": "Artificial Analysis Changelog Adds GPT-6.3 Astra, Mistral 5 Flash, and Salesforce Koa Decisions Evaluations",
+      "title": "Artificial Analysis Changelog Expands With Claude Opus 5.6, Kimi K3.2 Flash, and DeepRSI v1.1 Agent Benchmarks",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

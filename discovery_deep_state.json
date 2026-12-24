@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-24T15:09:12Z",
+    "at": "2026-12-24T20:47:21Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 9,
-    "queued": 6,
+    "prefiltered": 0,
+    "queued": 4,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 321,
+  "runs": 322,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -4689,6 +4689,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/whoop"
+    },
+    "43ce65e241be416ebe3e8bf8": {
+      "first_seen": "2026-12-24T20:47:20Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2136175341182103756"
     },
     "440b1f4c12c3ab25bfb2d7cf": {
       "first_seen": "2026-11-20T11:34:00Z",
@@ -9413,6 +9418,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/mime"
+    },
+    "863fa89662ab7d30d22e6746": {
+      "first_seen": "2026-12-24T20:47:20Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2136133192197591102"
     },
     "864d6628b37dd237ab24a9b0": {
       "first_seen": "2026-11-03T17:17:19Z",
@@ -14748,6 +14758,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-1efcd13a4260924ab23a"
     },
+    "d4413f4298a9cac02eaa8269": {
+      "first_seen": "2026-12-24T20:47:16Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-fe3fa61f7fa3174980fb"
+    },
     "d46a988bab4ad48294b1ba5b": {
       "first_seen": "2026-11-07T00:52:28Z",
       "status": "queued",
@@ -16097,6 +16112,11 @@
       "first_seen": "2026-11-26T15:36:46Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
+    },
+    "e7f8bd4a1087df48866d2cd8": {
+      "first_seen": "2026-12-24T20:47:17Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-d5f78d2c6efe86729acf"
     },
     "e800acacef7840a119826a49": {
       "first_seen": "2026-10-03T00:45:59Z",

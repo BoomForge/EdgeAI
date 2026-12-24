@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-23T20:51:01Z",
+    "at": "2026-12-24T01:23:50Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 10,
+    "prefiltered": 2,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 318,
+  "runs": 319,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -822,6 +822,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/isly"
     },
+    "0ba2b4fcb5fb5da7c5f991df": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "0bbcd205bc7d8c8f5d727f82": {
       "first_seen": "2026-10-13T18:14:14Z",
       "status": "queued",
@@ -1147,6 +1152,11 @@
       "first_seen": "2026-10-10T16:21:13Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/fluence"
+    },
+    "108b5d5e456fbb4008f2484c": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/edie"
     },
     "109ed8473a0ee20eb059c6f2": {
       "first_seen": "2026-10-26T11:34:46Z",
@@ -1617,6 +1627,11 @@
       "first_seen": "2026-12-21T17:51:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/elyx-2"
+    },
+    "16d76d4bda4778712284903d": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://alphasignal.ai/model/apple-s-flito-turns-a-single-photo-into-3d-in-0-2-seconds?utm_source=futuretools.io&utm_medium=newspage"
     },
     "16e337b96c2a78400914d310": {
       "first_seen": "2026-10-17T04:18:30Z",
@@ -2234,6 +2249,11 @@
       "status": "queued",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "1fd3e9e09515d2a0bb10e298": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    },
     "1fe1ee1240975f0e03bb4fb6": {
       "first_seen": "2026-11-12T03:15:57Z",
       "status": "queued",
@@ -2386,6 +2406,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/notikeep"
+    },
+    "2238465532ae2e28e4e4890a": {
+      "first_seen": "2026-12-24T01:23:47Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-832aca6741dcc60d9cf1"
     },
     "2272c5743f8307de4273842d": {
       "first_seen": "2026-11-20T11:34:00Z",
@@ -5491,6 +5516,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/umami-manager"
     },
+    "5053936105c82e973d2e9c4f": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://mistral.ai/news/mistral-discovery/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "50576d926329aa09efa01639": {
       "first_seen": "2026-11-22T08:54:10Z",
       "status": "too_old",
@@ -5785,6 +5815,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/muse-22"
     },
+    "54a57fbabbecb8f3d698d6e0": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/sparescope"
+    },
     "54c7b9a41b8a2fbdca0f994a": {
       "first_seen": "2026-12-09T02:31:45Z",
       "status": "queued",
@@ -6041,6 +6077,11 @@
       "first_seen": "2026-10-03T00:46:04Z",
       "status": "queued",
       "url": "https://sakana.ai/pc-alm/"
+    },
+    "57f317df0faf8afb9f8afab3": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://openai.com/index/animating-worlds/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "58036e273441ffd97281ad97": {
       "first_seen": "2026-12-10T22:29:29Z",
@@ -6771,6 +6812,11 @@
       "first_seen": "2026-10-07T21:57:48Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/cinch-reminders-tasks"
+    },
+    "615b027cba7b586e3ee66ada": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library?utm_source=futuretools.io&utm_medium=newspage"
     },
     "61776baf44109c4f86a2d9ff": {
       "first_seen": "2026-11-07T13:56:47Z",
@@ -8328,6 +8374,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/monish"
     },
+    "78116375a185c33b9e10c171": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/cherrypick-2"
+    },
     "782945bbeed9f0c36cdb9b9f": {
       "first_seen": "2026-11-04T17:58:24Z",
       "status": "queued",
@@ -9033,6 +9085,11 @@
       "first_seen": "2026-11-16T06:18:18Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/15/datasette-apps/"
+    },
+    "81fae6119011fa15975ef72f": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "queued",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "820aacb33cc2fe6ca5e65112": {
       "first_seen": "2026-11-12T11:41:10Z",
@@ -15115,6 +15172,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2130794581838934055"
     },
+    "dc3ae8fb9c2fbc25a61c38d7": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/gentlemail"
+    },
     "dc3db661ead4341e36b26e38": {
       "first_seen": "2026-10-16T14:48:14Z",
       "status": "too_old",
@@ -17260,6 +17322,11 @@
       "first_seen": "2026-12-15T12:15:32Z",
       "status": "queued",
       "url": "https://claude.com/resources/articles/introducing-reseller-program?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "fb83a4806c3f44863e4f2ca4": {
+      "first_seen": "2026-12-24T01:23:46Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/tesla-dive"
     },
     "fb8a7cc212b2738e7f041146": {
       "first_seen": "2026-11-14T20:10:32Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-24T01:23:50Z",
+    "at": "2026-12-24T07:44:35Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 2,
-    "queued": 8,
+    "prefiltered": 0,
+    "queued": 2,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 319,
+  "runs": 320,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -858,6 +858,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/padrail"
+    },
+    "0c20e7e70cf6bf00a2cb7981": {
+      "first_seen": "2026-12-24T07:44:30Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/axiomhq"
     },
     "0c30926095c0d9d91fe3d640": {
       "first_seen": "2026-10-07T21:57:48Z",
@@ -11982,6 +11987,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/wingmen"
     },
+    "ab075eaef6793a169a82b3f6": {
+      "first_seen": "2026-12-24T07:44:31Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-501ffa5b12bf6f81514e"
+    },
     "ab1718b76615d24d8db4db7d": {
       "first_seen": "2026-10-03T11:34:52Z",
       "search_score": 1,
@@ -15432,6 +15442,11 @@
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/kippy-ai"
+    },
+    "dfbafc524bdc2be7ce8b8f23": {
+      "first_seen": "2026-12-24T07:44:30Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-a86fbe818f1a3f680e2f"
     },
     "dfd262922e5828820ffa07da": {
       "first_seen": "2026-12-09T02:31:42Z",

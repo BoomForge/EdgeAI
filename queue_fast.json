@@ -2004,20 +2004,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "4009cd96dd72937025034d39",
-      "discovered_at": "2026-12-11T04:31:11Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT",
-      "search_score": 5,
-      "source_name": "OpenAI News",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "87588e29dd0215bb95082882",
       "discovered_at": "2026-12-17T19:47:56Z",
       "kind": "official",
@@ -2452,6 +2438,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "f4aa21de27acdcec41ef321e",
+      "discovered_at": "2026-12-24T08:59:36Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-24T05:32:16Z",
+      "search_score": 20,
+      "source_name": "Ollama Releases",
+      "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup without a visible GPU by @jaingaurav in #20777 integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs by @jaingaurav in #20778 Fix macOS installer app launch path by @BeauDevCode in #16640 agent: add native agent runtime to Ollama by @ParthSareen in #20443 cmd: save and load chats as JSON in ollama run -x by @ParthSareen in #20819 integration: use the default temperature for Qwen 3.5 2B chat tests by @jaingaurav in #20784 cmd: improve input, rendering, and text selection in ollama run -x by @ParthSareen in #20860 cmd: handle split escape sequences and unify permission colors in ollama run -x by @ParthSareen in #20863 ci: skip standalone macOS MLX tests for isolated CLI changes by @ParthSareen in #20861 parsers: rewrite Muse Glimmer tool calling by @jmorganca in #20855 New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog : v0.40.25...v0.40.26-rc0",
+      "title": "v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "efb8eae1a318c68d6f5df4ea",
       "discovered_at": "2026-12-18T09:16:57Z",
       "kind": "local-ai",
@@ -2841,20 +2841,6 @@
       "summary": "Rename Kolibri model to Bienenelfe Model needs to be renamed because of legal reasons. The official vLLM plugin and currently also being renamed in HF Transformers. This change is backward compatible, the ols LLM_ARCH_KOLIBRI1 is still accepted, but all internal names are changed to Bienenelfe. ci: Fix model arch order ci: Only test Bienenelfe-1 model",
       "title": "b13172: model : rename Kolibri to Bienenelfe (#34301)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13172"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "3b555ebe20d63c4832d4db65",
-      "discovered_at": "2026-12-11T04:31:19Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-10T05:41:40Z",
-      "search_score": 9,
-      "source_name": "llama.cpp Releases",
-      "summary": "qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv For backends that do not support it, keep the im2col + mul_mat form. Assisted-by: Claude Opus 5.5 qwen4exp: choose the PLE conv path with a fused-op probe Register the direct depthwise conv as LLM_FUSED_OP_CONV_2D_DW instead of calling ggml_backend_dev_supports_op while building the graph. resolve_fused_ops checks where the scheduler places it, and the context falls back to im2col + mul_mat if it is not on the layer's device. Assisted-by: Claude Opus 5.5 metal : add BF16 support to conv_2d_dw The qwen4exp PLE conv weights are BF16, so the direct depthwise conv used by PR #34164 is unsupported on Metal (and CPU), which crashes the fused-op probe graph reserve with GGML_ASSERT(*cur_backend_id != -1). metal: instantiate kernel_conv_2d_dw/kernel_conv_2d_dw_tiled for bfloat (guarded by GGML_METAL_HAS_BF16) and accept BF16 kernels in supports_op cpu: accept BF16 kernels in supports_op and convert them via GGML_BF16_TO_FP32 so the CPU reference can validate the path tests: add BF16 test_conv_2d_dw cases (plain, cwhn and dilated) Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) tests: add F16 dilated conv_2d_dw cases for the qwen4exp PLE conv Vulkan and CUDA do not support BF16 kernels for conv_2d_dw, so the BF16 dilated case only runs on CPU and Metal. Add an F16 twin, and a case with the PLE conv shape: one-row images and a 4x1 kernel with dilation 3. Assisted-by: Claude Opus 5.5 Co-authored-by: Georgi Gerganov ggerganov@gmail.com",
-      "title": "b13152: qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv (#34164)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13152"
     },
     {
       "bootstrap": false,
@@ -3499,9 +3485,23 @@
       "summary": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed 31/31 filtered cases against CPU. Native Windows validation is pending. Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): keep OpenCL-only builds independent of Hexagon Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): preserve SDK-free Hexagon stub builds Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): validate Linux builds with the ggml manifest Co-authored-by: Kristopher Urquhart kurquhart@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84280227 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13552",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "d35295f4858b40757c154ed6",
+      "discovered_at": "2026-12-24T08:59:36Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-24T05:35:12Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "opencl : fix remaining warm program cache misses ( #35699 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86206556 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13683",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-24T02:18:39Z",
+  "updated_at": "2026-12-24T08:59:57Z",
   "version": 2
 }

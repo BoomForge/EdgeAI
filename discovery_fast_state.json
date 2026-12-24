@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-24T02:18:39Z",
+    "at": "2026-12-24T08:59:57Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 10,
+    "queued": 6,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 322,
+  "runs": 323,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -4110,6 +4110,11 @@
       "first_seen": "2026-10-26T17:27:18Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11902"
+    },
+    "3143866de9b8d1a510a0dddb": {
+      "first_seen": "2026-12-24T08:59:34Z",
+      "status": "queued",
+      "url": "https://github.com/huggingface/smolagents/releases/tag/v1.26.2"
     },
     "314eaac391022cbd08d892d5": {
       "first_seen": "2026-10-24T04:26:18Z",
@@ -15209,6 +15214,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.31331"
     },
+    "b4cbb8037e3b6e4807b6ceb9": {
+      "first_seen": "2026-12-24T08:59:36Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0"
+    },
     "b4d65b96bb23b78715e19cfc": {
       "first_seen": "2026-11-11T07:35:56Z",
       "status": "queued",
@@ -16489,6 +16499,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11913"
     },
+    "c414484d68efae6f22d84f1d": {
+      "first_seen": "2026-12-24T08:59:36Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682"
+    },
     "c417f8e3d39d0b893c07541b": {
       "first_seen": "2026-10-27T18:16:01Z",
       "status": "queued",
@@ -17767,6 +17782,11 @@
       "first_seen": "2026-11-14T20:05:03Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12386"
+    },
+    "d35295f4858b40757c154ed6": {
+      "first_seen": "2026-12-24T08:59:36Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683"
     },
     "d35bb6a301795f82b359a0bb": {
       "first_seen": "2026-10-03T00:45:59Z",
@@ -20244,6 +20264,11 @@
       "status": "too_old",
       "url": "https://github.com/browser-use/browser-use/releases/tag/0.13.9"
     },
+    "f02821a396cbde5884a6e2e1": {
+      "first_seen": "2026-12-24T08:59:36Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685"
+    },
     "f036c36fad00b553f63182de": {
       "first_seen": "2026-11-03T23:00:50Z",
       "status": "queued",
@@ -20581,6 +20606,11 @@
       "first_seen": "2026-10-13T08:25:19Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.4-rc1"
+    },
+    "f4aa21de27acdcec41ef321e": {
+      "first_seen": "2026-12-24T08:59:36Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
     },
     "f4ad637331e3f3fe62f09137": {
       "first_seen": "2026-12-21T14:37:27Z",

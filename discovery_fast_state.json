@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-24T21:21:15Z",
+    "at": "2026-12-25T01:29:23Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
+    "queued": 10,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 325,
+  "runs": 326,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1968,6 +1968,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26922"
     },
+    "17935e07590b29b9a613b50b": {
+      "first_seen": "2026-12-25T01:28:59Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.37946"
+    },
     "17ae0263749e16b232c5a47e": {
       "first_seen": "2026-10-12T19:18:24Z",
       "search_score": 0,
@@ -2560,6 +2565,11 @@
       "first_seen": "2026-12-16T20:53:39Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.23094"
+    },
+    "1dafe2faebbf30256bd231fc": {
+      "first_seen": "2026-12-25T01:29:05Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707"
     },
     "1dba9d18707e491b5dd3cb3a": {
       "first_seen": "2026-11-18T12:14:24Z",
@@ -8946,6 +8956,11 @@
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0"
     },
+    "6843292acc930b4f225ccc12": {
+      "first_seen": "2026-12-25T01:28:59Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.37756"
+    },
     "684555a3270c71ead40bec5f": {
       "first_seen": "2026-10-30T01:50:28Z",
       "status": "queued",
@@ -11943,6 +11958,11 @@
       "first_seen": "2026-10-07T09:14:07Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.06940"
+    },
+    "8cd1d9342a4aa1c0c8dbb718": {
+      "first_seen": "2026-12-25T01:28:59Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.38018"
     },
     "8cff6b940c8eabfacae5382b": {
       "first_seen": "2026-12-03T12:02:45Z",
@@ -15100,6 +15120,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554"
     },
+    "b2a6c9ed43c56ce9b3415447": {
+      "first_seen": "2026-12-25T01:29:05Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706"
+    },
     "b2c0e929055c03a01dd9f605": {
       "first_seen": "2026-11-06T16:15:30Z",
       "status": "queued",
@@ -16855,6 +16880,11 @@
       "status": "queued",
       "url": "https://github.com/cline/cline/releases/tag/sdk%2Fui%2Fv0.2.2"
     },
+    "c65fdced01abb5267a566f1d": {
+      "first_seen": "2026-12-25T01:29:06Z",
+      "status": "queued",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    },
     "c690c3ae06d3d98aee27b99d": {
       "first_seen": "2026-10-15T05:40:20Z",
       "status": "queued",
@@ -17356,6 +17386,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.14765"
     },
+    "cd32edb3b019902c18bc87a6": {
+      "first_seen": "2026-12-25T01:28:59Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.37918"
+    },
     "cd37e28fc8a53d4d1ce768d5": {
       "first_seen": "2026-10-15T05:40:28Z",
       "status": "queued",
@@ -17692,6 +17727,11 @@
       "first_seen": "2026-11-15T05:46:57Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12390"
+    },
+    "d09d9a370eaa9a15a3214260": {
+      "first_seen": "2026-12-25T01:29:05Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708"
     },
     "d0a74edfa420a9ac31e743aa": {
       "first_seen": "2026-12-06T20:43:21Z",
@@ -20309,6 +20349,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11921"
     },
+    "ef6d24433fd1899acf5632c9": {
+      "first_seen": "2026-12-25T01:29:05Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    },
     "ef7024e5052fb5713228a3d5": {
       "first_seen": "2026-10-08T07:31:45Z",
       "status": "queued",
@@ -21102,6 +21147,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05390"
+    },
+    "f84a78324e09ff671654b33f": {
+      "first_seen": "2026-12-25T01:28:59Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.37759"
     },
     "f860fa769f3e646a81698c0e": {
       "first_seen": "2026-11-15T23:31:08Z",

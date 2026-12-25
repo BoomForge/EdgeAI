@@ -2298,20 +2298,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "e81222d1930030d56abfa0c1",
-      "discovered_at": "2026-12-11T21:24:08Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "a93b65704871ea83f608dfa6",
       "discovered_at": "2026-12-18T23:53:24Z",
       "kind": "local-ai",
@@ -2536,6 +2522,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "ef6d24433fd1899acf5632c9",
+      "discovered_at": "2026-12-25T01:29:05Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-25T00:38:52Z",
+      "search_score": 14,
+      "source_name": "Ollama Releases",
+      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call has empty arguments ( #20595 ) Fixed the macOS install script failing to launch Ollama on some systems ( #16640 ) Clearer docs on cloud model authentication ( #20763 ) New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog : v0.40.25...v0.40.26",
+      "title": "v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "a55011594a9a00e2b8a344ce",
       "discovered_at": "2026-12-21T22:13:49Z",
       "kind": "local-ai",
@@ -2603,6 +2603,20 @@
       "summary": "server : report allocated n_ctx as context_length in router /v1/models ( #34276 ) server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the allocated context, so OpenAI-compatible clients overestimated the usable window. Use the n_ctx reported by the running instance; models that are not loaded still report n_ctx_train. Fixes #34258 Assisted-by: Muse server : report the configured ctx size for models that are not loaded The router /v1/models entry of a model that is not running (unloaded, downloading or still loading) fell back to the trained maximum, so clients sized their first request against it and the value flipped between the trained maximum and the allocated value on load/unload. Resolve the effective per-model ctx size for those states instead: the preset value if one is set (the merged preset already overlays the router CLI args), else the router --ctx-size, else the trained maximum only when the ctx size is 0. Running instances keep reporting the slot context reported by the child, which is the per-request usable window (the allocated ctx size split by --parallel); this meaning is now documented in the server README. The regression test now pins the configured value (server.n_ctx) before load and after unload, and a --parallel 2 case pins the per-slot semantics for loaded models. Assisted-by: Muse ui: take the trained context from meta.n_ctx_train in the model listing The router now reports the context a model runs with as context_length, so reading it as the trained size paired the running context with itself in the model list. Prefer meta.n_ctx_train, which the listing carries alongside, and keep context_length as the fallback for providers that only report the trained size there. Assisted-by: Muse server: resolve the slot context for unloaded models and validate preset values The unloaded branch of the router /models listing reported the configured ctx size while a loaded model reports its per-slot context, so context_length changed across load states with --parallel > 1. It now computes the slot context from the resolved configuration (preset first, then the router's own arguments) with the same steps the child applies when it starts: auto --parallel, the --kv-unified-per-slot pool sizing, GGML_PAD and the split by --parallel, capped by --kv-unified-per-slot and the trained maximum. Preset integers are parsed with full-string and range validation, so a negative value no longer wraps and trailing characters are rejected; an explicitly configured 0 still resolves to the trained maximum. The parallel router test now asserts the same value before load, while loaded and after unload, and a new preset test covers precedence, explicit 0, invalid values and the per-slot cap. The UI comments are unwrapped and the duplicated router fetch mock in the models manager test is a shared helper. Assisted-by: Muse server: leave context_length out for invalid preset values, strengthen router tests An invalid or out-of-range ctx-size, parallel or kv-unified-per-slot in a model preset no longer falls back to the trained maximum: the child parses some of these differently (std::stoi accepts 512junk as 512), so the reported value would still flip on load. context_length is now omitted for such models until they are loaded and report their slot context. The router tests are restructured so the -np 2 three-state assertions run inside test_router_models_context_length with --parallel on the router CLI, the preset test covers a preset parallel = 2 the same way (the separate parallel test and its extra server startup are gone), and a new parametrized precedence test checks that an explicit preset ctx-size = 0 resolves to the trained maximum even when the router has a non-zero ctx size from LLAMA_ARG_CTX_SIZE or from the global [*] preset section. README note 3 now also documents when the value reported before load can differ from the loaded one. Assisted-by: Muse ui: show the usable context of a model in the models manager The Context column, sort and filter now read one value: the context a loaded model runs with, or the one the router computes from the configuration. An unloaded model without a configured context shows it as \"up to\", since --fit can still reduce it on load. The listing is fetched again when a model unloads, and the model details get a Trained Context row. Co-authored-by: lingquan11 318064049+lingquan11@users.noreply.github.com Co-authored-by: Pascal admin@serveurperso.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83916211 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13515",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "1dafe2faebbf30256bd231fc",
+      "discovered_at": "2026-12-25T01:29:05Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-24T23:26:43Z",
+      "search_score": 11,
+      "source_name": "llama.cpp Releases",
+      "summary": "server : read videos with vllm-d3 in /v1/systemone ( #35240 ) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86546841 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13707",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707"
     },
     {
       "bootstrap": false,
@@ -3485,23 +3499,9 @@
       "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13556",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "acbe32381b2641aa50abe45c",
-      "discovered_at": "2026-12-20T20:43:28Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-20T20:19:07Z",
-      "search_score": 6,
-      "source_name": "llama.cpp Releases",
-      "summary": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed 31/31 filtered cases against CPU. Native Windows validation is pending. Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): keep OpenCL-only builds independent of Hexagon Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): preserve SDK-free Hexagon stub builds Assisted-by: OpenCode (gpt-6.1-sol) fix(snapdragon): validate Linux builds with the ggml manifest Co-authored-by: Kristopher Urquhart kurquhart@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84280227 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
-      "title": "b13552",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-24T21:21:15Z",
+  "updated_at": "2026-12-25T01:29:23Z",
   "version": 2
 }

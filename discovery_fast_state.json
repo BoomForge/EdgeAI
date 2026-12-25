@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-25T08:05:24Z",
+    "at": "2026-12-25T15:49:53Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 12,
+    "queued": 2,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 327,
+  "runs": 328,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -6263,6 +6263,11 @@
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1"
     },
+    "490e80f2135cde6dad6d191f": {
+      "first_seen": "2026-12-25T15:49:34Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711"
+    },
     "4922ca6fb0dd92994c349853": {
       "first_seen": "2026-11-12T11:29:28Z",
       "status": "queued",
@@ -6454,6 +6459,11 @@
       "first_seen": "2026-10-03T00:45:52Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.00098"
+    },
+    "4b6112b119236b14fb5381cb": {
+      "first_seen": "2026-12-25T15:49:34Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712"
     },
     "4b77bedff6d9d5d1657abd34": {
       "first_seen": "2026-12-11T21:24:09Z",

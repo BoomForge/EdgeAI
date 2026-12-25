@@ -2046,20 +2046,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "c530ccf1893932c2fbedac9b",
-      "discovered_at": "2026-12-11T21:24:08Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
-      "search_score": 4,
-      "source_name": "OpenAI News",
-      "summary": "We\u2019re introducing GPT\u20116.3 Astra, our new flagship model for your hardest work.",
-      "title": "Introducing GPT\u20116.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "7686e777aa8296aa1571d7e9",
       "discovered_at": "2026-12-21T14:37:03Z",
       "kind": "official",
@@ -2365,20 +2351,6 @@
       "summary": "Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image. Spark attention now works on GPUs as old as the 20 and 16 series. If you don't know what spark attention is try the \"Model Sparse Attention\" node in your favourite video workflow and enjoy the speed boost at the cost of some quality. Various fixes, improvements and optimizations. What's Changed Update workflow templates to v0.11.131 by @comfyui-wiki in #18332 Make SaveLoRA report its saved file and fix its file numbering by @guill in #18341 Temporary workaround for turing GPUs crashing in ideogram. by @comfyanonymous in #18347 Fix lint issue. by @comfyanonymous in #18348 Bump comfyui-frontend-package to 1.61.17 by @comfy-pr-bot in #18239 [Partner Nodes] feat(BFL): add FLUX 3.1 Video nodes by @bigcat88 in #18352 [Partner Nodes] feat(Meshy): add Edit Model and Rigging Check nodes by @bigcat88 in #18312 Update workflow templates to v0.11.132 by @comfyui-wiki in #18360 Remove accidentally included files by @kijai in #18355 Free sampler step tensors earlier by @kijai in #18354 Fix regression with PH3 image. by @comfyanonymous in #18368 Add CUDA  graphs for LTXAV, Qwen Image 2.1 and Krea2 (CORE-650) by @rattus128 in #17964 [Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes by @bigcat88 in #18374 Support ACE Music V1 Flash by @comfyanonymous in #18379 Update workflow templates to v0.11.133 by @comfyui-wiki in #18380 Revert \"[Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes\" by @bigcat88 in #18383 Add tags to SaveLoRA output by @guill in #18382 Fix ace music crash on low vram. by @comfyanonymous in #18385 Update workflow templates to v0.11.134 by @comfyui-wiki in #18384 Increase loop_depth maximum from 3 to 20 in ace music nodes. by @comfyanonymous in #18386 [Partner Nodes] feat(Meshy): move nodes to Meshy API v2 and Router by @bigcat88 in #18372 Support Direct3D-V3-1.1 by @kijai in #18397 Fix SAM3 Detect node not detecting faces properly by @ryukbk in #18394 Avoid useless weight dequantization in some cases. by @comfyanonymous in #18415 Fix comfy kitchen attention crash on ace music model. by @comfyanonymous in #18428 Update comfy-kitchen to v0.2.44 by @comfyanonymous in #18436 Revert \"Temporary workaround for turing GPUs crashing in ideogram.\" by @comfyanonymous in #18437 Require cudaMallocAsync for diffusion graphs by @0xDELUXA in #18375 [Partner Nodes] feat(Meshy): add T3 Preview to the Smart Topology nodes by @bigcat88 in #18423 Update embedded docs to v0.5.20 by @comfyui-wiki in #18443 Enable pytorch attention by default on gfx1102 by @tvukovic-amd in #18446 Bump comfyui-frontend-package to 1.61.20 by @comfy-pr-bot in #18356 Support mesh input and tilted poles in Create Camera Orbit by @kijai in #18452 Fix SAM3 input range, position grid and SAM3.1 object pointers by @kijai in #18453 Support top and bottom views in Direct3D-V3 Conditioning by @kijai in #18444 [Partner Nodes] feat(OpenAI): add GPT-6.3 Astra model by @bigcat88 in #18442 feat: Add seamless tiling nodes by @alexisrolland in #18431 Add core Chat and Chat Input nodes by @rattus128 in #18150 Fix chat unit tests for PromptRun results by @rattus128 in #18456 [Partner Nodes] feat(Kling): add Kling 4.5 nodes by @bigcat88 in #18449 Fix krea 2 regressions with kv cache and training. by @comfyanonymous in #18459 Bump comfyui-frontend-package to 1.61.21 by @comfy-pr-bot in #18457 Don't cast to bf16 when using sparse attention on turing. by @comfyanonymous in #18460 Update workflow templates to v0.11.135 by @comfyui-wiki in #18454 New Contributors @ryukbk made their first contribution in #18394 Full Changelog : v0.48.0...v0.49.0",
       "title": "v0.49.0",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "c7e5fbfad4d2aeeec2058b4e",
-      "discovered_at": "2026-12-11T21:24:16Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-11T15:53:01Z",
-      "search_score": 21,
-      "source_name": "Ollama Releases",
-      "summary": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ . DeepSeek V4.1 Flash DeepSeek's deepseek-v4.1-flash is now supported locally in Ollama on Apple hardware. It is a multimodal mixture-of-experts model with a one-million-token context window, and requires at least 300 GB of VRAM.  (512G Mac Studio recommended) ollama run deepseek-v4.1-flash What's Changed Inkling 2 Mini performance improvements on MLX Improved concurrency performance for drafting models on MLX MLX models now honor stop sequences, ending generation at the first match with done reason stop The Go SDK and desktop app report an interruption when a chat or generate stream ends before done, instead of showing a truncated reply as complete ollama run now sets thinking levels from the model's capabilities, so Qwen4 offers off, low, high, and xhigh ollama launch with Claude now uses the context size Ollama allocated for automatically sized local models EmbeddingGemma 2 image embeddings now use the reference 280-token budget, improving their similarity to the original model Malformed registry responses can no longer crash the server during pull or push Molmo 3 ends the turn instead of generating to the token limit when a chat reply starts a pointing response The desktop app's chat sidebar opens immediately with long histories Added B300 (sm103) support to the Windows CUDA build, and updated MLX and llama.cpp Full Changelog : v0.40.21...v0.40.22",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
     },
     {
       "bootstrap": false,
@@ -3499,9 +3471,23 @@
       "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13556",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "92005075c00bdfaabdd1d1cf",
+      "discovered_at": "2026-12-25T21:10:54Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-25T20:45:57Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua mikejinhua@hotmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86880566 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13713",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-25T15:49:53Z",
+  "updated_at": "2026-12-25T21:11:15Z",
   "version": 2
 }

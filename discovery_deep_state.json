@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-25T15:15:38Z",
+    "at": "2026-12-25T20:45:53Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 5,
-    "queued": 5,
+    "prefiltered": 0,
+    "queued": 3,
     "sources_ok": 15,
-    "too_old": 6,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 325,
+  "runs": 326,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2574,6 +2574,11 @@
       "first_seen": "2026-12-20T08:40:56Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/helmo"
+    },
+    "249103414a4ff87be26938e4": {
+      "first_seen": "2026-12-25T20:45:48Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
     },
     "24b85554b69f505b9ddfa50a": {
       "first_seen": "2026-11-07T07:03:43Z",
@@ -9444,6 +9449,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2108231536772596193"
     },
+    "853e0f8527ccc81cd88f534d": {
+      "first_seen": "2026-12-25T20:45:49Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-456e0619e6d503ce47ef"
+    },
     "8571b07198f5ded2fdce388f": {
       "first_seen": "2026-10-05T09:33:48Z",
       "search_score": 0,
@@ -12098,6 +12108,11 @@
       "first_seen": "2026-10-10T05:45:00Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-1a1822b7190d4eead63a"
+    },
+    "aa746a1d36c40841f9eee2ff": {
+      "first_seen": "2026-12-25T20:45:49Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-0d1ac36b121fd81d74c1"
     },
     "aa7e1d7a8dcbea4853490ec7": {
       "first_seen": "2026-10-03T00:46:00Z",

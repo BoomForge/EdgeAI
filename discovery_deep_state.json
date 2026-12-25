@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-25T07:37:58Z",
+    "at": "2026-12-25T15:15:38Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
+    "prefiltered": 5,
     "queued": 5,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 6,
     "warnings": 0
   },
-  "runs": 324,
+  "runs": 325,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -952,6 +952,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/blume-3"
     },
+    "0d85744073aa44b76c79f6ad": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/hunted-space"
+    },
     "0d8f2214298c3c234c8a1312": {
       "first_seen": "2026-12-21T01:36:26Z",
       "status": "queued",
@@ -972,6 +977,11 @@
       "first_seen": "2026-11-18T07:17:49Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-d2978c466fa9633237da"
+    },
+    "0df124616740340de4569578": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/langchain"
     },
     "0e33873ddfee1bf3234a11c9": {
       "first_seen": "2026-12-17T10:27:24Z",
@@ -1533,6 +1543,11 @@
       "first_seen": "2026-10-27T12:46:49Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/revix-ai-2"
+    },
+    "15a26ca971124a712bfd0d73": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-3d6e2703fe9d5a2e14d1"
     },
     "15b55416c268f429445a8309": {
       "first_seen": "2026-10-16T14:48:14Z",
@@ -4890,6 +4905,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/clarify-6"
     },
+    "47044946659bce81c6e2f319": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/creature-lab"
+    },
     "4712a12633fcb5d1b4744636": {
       "first_seen": "2026-10-03T00:46:00Z",
       "search_score": 1,
@@ -5216,6 +5236,11 @@
       "first_seen": "2026-10-14T07:31:56Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/spinachi-ai"
+    },
+    "4bb83deed9165c198c072e0f": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
     },
     "4bc101a068feb031e91e799c": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -6348,6 +6373,11 @@
       "first_seen": "2026-12-09T15:35:23Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/motionmallow"
+    },
+    "5b09084f759767a79f066636": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/neutrino-2"
     },
     "5b0af995f3562ad64d92384a": {
       "first_seen": "2026-12-01T04:07:55Z",
@@ -7763,6 +7793,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/spira-ai"
     },
+    "6e6efad1ad60d035fbf8ce21": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/fixa-dev"
+    },
     "6e96a802abbc1d38b48b3319": {
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "queued",
@@ -7906,6 +7941,12 @@
       "status": "queued",
       "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "7078d69ceace61fa6787ffbe": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+    },
     "707a0e7a277bf1223e060062": {
       "first_seen": "2026-12-12T05:47:22Z",
       "status": "queued",
@@ -7930,6 +7971,11 @@
       "first_seen": "2026-10-10T11:25:14Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/kernelai"
+    },
+    "70eeefe3ba9c0bc549496212": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/key-weave"
     },
     "70ef06d51c6e4378ba096743": {
       "first_seen": "2026-11-20T19:16:04Z",
@@ -8922,6 +8968,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/posy-3"
     },
+    "7e3db03f06e60f0eb3f5820b": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/bun-4"
+    },
     "7e525aa8a6e4a82405dbb613": {
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "queued",
@@ -9315,6 +9367,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2135839714569867529"
     },
+    "83ab961f1788c0558512f84d": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/airgen"
+    },
     "83f553b295efd3003a35144f": {
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
@@ -9474,6 +9531,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/chat-with-work"
+    },
+    "8674e6d5c93e62d3de207213": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/vercel"
     },
     "868c02b1661261d41601212f": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -10006,6 +10068,11 @@
       "first_seen": "2026-10-10T11:25:13Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/adsnotch"
+    },
+    "8d96ca9fde55a818355b3af2": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/diffkind"
     },
     "8da783b37376b8d3d31d03da": {
       "first_seen": "2026-12-23T20:50:56Z",
@@ -12889,6 +12956,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/staffcoder"
     },
+    "b8554f6b645365439b320de6": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/the-weather-channel"
+    },
     "b85dbf7affcff6f0514e0fd7": {
       "first_seen": "2026-10-16T14:48:14Z",
       "status": "too_old",
@@ -12928,6 +13001,12 @@
       "first_seen": "2026-10-11T09:11:21Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/tori-japanese-listening-srs"
+    },
+    "b92a52ce82dfbe7682e184a0": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/comilla"
     },
     "b931f57d34c6e94f1361e7b1": {
       "first_seen": "2026-11-07T07:03:43Z",
@@ -13926,6 +14005,12 @@
       "first_seen": "2026-10-21T11:41:37Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/agent-pets"
+    },
+    "c7562b0deb9670088d3766ac": {
+      "first_seen": "2026-12-25T15:15:36Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/hey-mint"
     },
     "c76be3c845e7fcf87fa325a7": {
       "first_seen": "2026-11-27T08:18:32Z",

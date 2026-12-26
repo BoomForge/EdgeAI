@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-26T06:47:28Z",
+    "at": "2026-12-26T13:49:42Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 2,
+    "queued": 5,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 2,
     "warnings": 0
   },
-  "runs": 328,
+  "runs": 329,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -7214,6 +7214,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/daymaker"
     },
+    "64ff10c9281d930c6dac0a28": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
+    },
     "64ff7288212de32d1cd4ef35": {
       "first_seen": "2026-12-09T02:31:42Z",
       "status": "queued",
@@ -8327,6 +8332,11 @@
       "status": "queued",
       "url": "https://www.anthropic.com/news/roadshow-launch?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "754fe029e22b6ea7c29e9be0": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/stitch-by-google"
+    },
     "75603f46e9ca98c6c31e0235": {
       "first_seen": "2026-11-24T00:11:31Z",
       "status": "too_old",
@@ -9236,6 +9246,11 @@
       "first_seen": "2026-11-25T14:13:49Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-71bafae3523d596f240e"
+    },
+    "818c65689ac920f7ef28cb0a": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/thinkrail"
     },
     "818cf62a3bb0a7f8412e2dfd": {
       "first_seen": "2026-10-13T03:13:29Z",
@@ -11307,6 +11322,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/15/datasette-2/"
     },
+    "9f7995a3750152a769cd6ee6": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare"
+    },
     "9f7d75197d695d480261f881": {
       "first_seen": "2026-12-13T09:07:01Z",
       "status": "too_old",
@@ -11751,6 +11771,11 @@
       "first_seen": "2026-12-16T23:25:33Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-2f079a5dcdcce3c88282"
+    },
+    "a4fee1125fea1b5ffba79465": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/solidcraft"
     },
     "a50437ccc021c623712f2923": {
       "first_seen": "2026-11-17T08:20:02Z",
@@ -14835,6 +14860,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/notion-99"
     },
+    "d2cf93d86276a549818af5f3": {
+      "first_seen": "2026-12-26T13:49:38Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/google-flow"
+    },
     "d2ee118bbad5d04f2eee3687": {
       "first_seen": "2026-11-10T12:32:54Z",
       "status": "too_old",
@@ -17305,6 +17335,11 @@
       "first_seen": "2026-12-18T22:18:29Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-0cda983d7c5e12ced73b"
+    },
+    "f7ace1dbf82c1942a76de387": {
+      "first_seen": "2026-12-26T13:49:39Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-3582763e29154e83a890"
     },
     "f7bb5711ff42fff91747302f": {
       "first_seen": "2026-11-12T11:41:10Z",

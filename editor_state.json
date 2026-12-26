@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-26T02:17:03Z",
-    "eligible": 61,
+    "at": "2026-12-26T08:55:09Z",
+    "eligible": 54,
     "evaluated": 5,
     "mode": "live",
-    "new_posts": 1,
-    "publish_actions": 2,
+    "new_posts": 0,
+    "publish_actions": 1,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -803,6 +803,11 @@
       },
       "url": "https://openrouter.ai/rankings#edgeai-4dd63975216f1fcc96db"
     },
+    "0aca1ce7ebd325658c4daa9a": {
+      "at": "2026-12-26T08:54:55Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642"
+    },
     "0acce46b9cbed8f4ebee3fd3": {
       "at": "2026-11-22T08:36:00Z",
       "status": "expired",
@@ -966,6 +971,14 @@
         "source": "OpenAI News"
       },
       "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai"
+    },
+    "0d6dec163ebe5ac35aabdcaa": {
+      "at": "2026-12-26T08:55:03Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-5fc909cf8916f8eaf396"
     },
     "0d7a39b4768e4a09a517f07b": {
       "at": "2026-10-06T02:32:14Z",
@@ -2408,6 +2421,14 @@
       "at": "2026-10-11T00:57:13Z",
       "status": "expired",
       "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-build-apps-extend-agents-and-transform-business-processes-in-microsoft-copilot-studio/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "2238465532ae2e28e4e4890a": {
+      "at": "2026-12-26T08:55:08Z",
+      "bootstrap": false,
+      "score": 65,
+      "status": "ignored_update",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-832aca6741dcc60d9cf1"
     },
     "228d47fefc5ce2e141b19562": {
       "at": "2026-12-05T13:50:59Z",
@@ -5217,6 +5238,11 @@
         "source": "Artificial Analysis Changelog"
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-d1703deb31d3c6677c0d"
+    },
+    "4a7d12665f4bdc71ea66e5ae": {
+      "at": "2026-12-26T08:54:55Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643"
     },
     "4abe2ef1ca730dc65cddf599": {
       "at": "2026-11-29T02:02:24Z",
@@ -9983,6 +10009,14 @@
       },
       "url": "https://github.com/cline/cline/releases/tag/v4.1.25"
     },
+    "8da783b37376b8d3d31d03da": {
+      "at": "2026-12-26T08:55:09Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-bc40a5ebd0225b44af31"
+    },
     "8dc761dbcef27687b8863a87": {
       "at": "2026-10-06T02:32:21Z",
       "bootstrap": false,
@@ -10867,6 +10901,11 @@
       "at": "2026-12-26T02:16:41Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
+    },
+    "9aa7d395cd0253c0188f01f6": {
+      "at": "2026-12-26T08:54:55Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-24426ee07041c55d0b87"
     },
     "9aaa3714ce73d7126d38cbb6": {
       "at": "2026-12-13T15:56:36Z",
@@ -12212,6 +12251,14 @@
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/3/llm/"
+    },
+    "ab075eaef6793a169a82b3f6": {
+      "at": "2026-12-26T08:55:04Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-update-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-501ffa5b12bf6f81514e"
     },
     "ab2c14a0d266a4c96cc2390a": {
       "at": "2026-11-24T06:30:44Z",
@@ -15439,6 +15486,11 @@
       "story_key": "ropes-gray-openai-transactional-diligence-ai",
       "url": "https://openai.com/index/ropes-gray-ai-diligence"
     },
+    "d94c03cb0d81e156d166c075": {
+      "at": "2026-12-26T08:54:55Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646"
+    },
     "d953821332fcd27a1c6f7c6b": {
       "at": "2026-10-05T22:35:25Z",
       "status": "expired",
@@ -16499,6 +16551,20 @@
       "at": "2026-11-29T18:48:56Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
+    },
+    "e7f8bd4a1087df48866d2cd8": {
+      "at": "2026-12-26T08:55:02Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 81,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-d5f78d2c6efe86729acf"
     },
     "e7fe6b69433c8b7d48f2c51b": {
       "at": "2026-12-26T02:16:49Z",
@@ -25248,10 +25314,10 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-26T02:17:03Z",
+      "last_updated": "2026-12-26T08:55:02Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
-      "score": 82,
+      "score": 88,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
@@ -25261,14 +25327,15 @@
         "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45",
         "https://openrouter.ai/rankings#edgeai-fe390dfb768bd31f69d4",
         "https://openrouter.ai/rankings#edgeai-4c1d6c195cc115e1c955",
-        "https://openrouter.ai/rankings#edgeai-7ac5ad64a91ffced8392"
+        "https://openrouter.ai/rankings#edgeai-7ac5ad64a91ffced8392",
+        "https://openrouter.ai/rankings#edgeai-d5f78d2c6efe86729acf"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Rankings Update Shows DeepSeek Dominance and Rising Agentic Coding Tools",
+      "title": "OpenRouter Rankings Update Tracks DeepSeek Volume and Expanding Agentic Coding Workflows",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 83,
+        "score": 81,
         "source": "OpenRouter Rankings"
       }
     },

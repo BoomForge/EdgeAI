@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-25T21:55:56Z",
-    "eligible": 68,
-    "evaluated": 3,
+    "at": "2026-12-26T02:17:03Z",
+    "eligible": 61,
+    "evaluated": 5,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -1510,6 +1510,14 @@
       "at": "2026-10-30T01:15:50Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/revix-ai-2"
+    },
+    "15a26ca971124a712bfd0d73": {
+      "at": "2026-12-26T02:16:54Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-update-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-3d6e2703fe9d5a2e14d1"
     },
     "15feac62aac65d3b8bb9bb8f": {
       "at": "2026-11-08T00:55:52Z",
@@ -5295,6 +5303,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098"
     },
+    "4c20539c0c0e6982ca6577c0": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/bob-6"
+    },
     "4c29f4ec851ad5433c989e97": {
       "at": "2026-12-05T21:35:56Z",
       "status": "expired",
@@ -5568,6 +5581,11 @@
       "at": "2026-10-11T13:58:22Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11499"
+    },
+    "4fab33da78714cc20d4d123f": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     "4fb25be904848ecb75de0501": {
       "at": "2026-12-09T21:47:32Z",
@@ -8685,6 +8703,11 @@
       "status": "expired",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.37.3"
     },
+    "7c825765ca7384c2b9af201f": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://openai.com/index/animating-worlds"
+    },
     "7ce1dacb4f2add5e1d2594f3": {
       "at": "2026-10-06T09:19:59Z",
       "bootstrap": false,
@@ -9330,6 +9353,14 @@
         "source": "Nous Research Announcements"
       },
       "url": "https://x.com/NousResearch/status/2108231536772596193"
+    },
+    "853e0f8527ccc81cd88f534d": {
+      "at": "2026-12-26T02:16:53Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-december-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-456e0619e6d503ce47ef"
     },
     "855092fba1df7e8a668bec1b": {
       "at": "2026-10-09T03:09:36Z",
@@ -10141,6 +10172,11 @@
       "status": "expired",
       "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "90419ed8d90837516bdba936": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-08b9376b5ea3f58acd28"
+    },
     "904b342514d3f2b3dcf83993": {
       "at": "2026-12-06T19:14:45Z",
       "bootstrap": false,
@@ -10239,6 +10275,11 @@
       "at": "2026-11-06T00:09:40Z",
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2117326444669857941"
+    },
+    "92c366383e30cea8a0e936b7": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"
     },
     "92d32bba66440a83e682427f": {
       "at": "2026-10-19T20:15:18Z",
@@ -10821,6 +10862,11 @@
         "source": "FutureTools AI News"
       },
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "9a919a35cbf83acc3cf489dc": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/"
     },
     "9aaa3714ce73d7126d38cbb6": {
       "at": "2026-12-13T15:56:36Z",
@@ -13069,6 +13115,20 @@
       "at": "2026-11-26T03:13:16Z",
       "status": "expired",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.8"
+    },
+    "b9793b9bd389013a4fd601ce": {
+      "at": "2026-12-26T02:17:03Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-7ac5ad64a91ffced8392"
     },
     "b9840fd67063a36a400d5e1d": {
       "at": "2026-11-14T10:14:38Z",
@@ -15423,6 +15483,20 @@
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2120715518243987685"
     },
+    "da0feca566b222192db619f8": {
+      "at": "2026-12-26T02:16:48Z",
+      "bootstrap": false,
+      "score": 85,
+      "status": "published",
+      "story_key": "runway-app-studio-custom-creative-apps",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Runway Research"
+      },
+      "url": "https://runway.com/product/app-studio"
+    },
     "da2b601c5cef9c0514f783c5": {
       "at": "2026-11-10T02:43:21Z",
       "bootstrap": false,
@@ -16426,6 +16500,14 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/"
     },
+    "e7fe6b69433c8b7d48f2c51b": {
+      "at": "2026-12-26T02:16:49Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-ae027a6ab29dfa8db631"
+    },
     "e800acacef7840a119826a49": {
       "at": "2026-10-06T02:32:14Z",
       "status": "expired",
@@ -16687,6 +16769,11 @@
       "at": "2026-11-09T02:04:49Z",
       "status": "expired",
       "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "eb850db32ab8532e835acb7c": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
     },
     "eba0c9f2e14140d209a9a356": {
       "at": "2026-10-10T13:59:33Z",
@@ -17310,6 +17397,11 @@
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
       "url": "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f4b33855187dd6d112ab23e6": {
+      "at": "2026-12-26T02:16:41Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/"
     },
     "f4dc19249c65501d190c52a2": {
       "at": "2026-10-09T21:38:57Z",
@@ -25156,7 +25248,7 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-20T14:54:38Z",
+      "last_updated": "2026-12-26T02:17:03Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
       "score": 82,
@@ -25168,14 +25260,15 @@
         "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2",
         "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45",
         "https://openrouter.ai/rankings#edgeai-fe390dfb768bd31f69d4",
-        "https://openrouter.ai/rankings#edgeai-4c1d6c195cc115e1c955"
+        "https://openrouter.ai/rankings#edgeai-4c1d6c195cc115e1c955",
+        "https://openrouter.ai/rankings#edgeai-7ac5ad64a91ffced8392"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Usage Data Confirms DeepSeek Scale and Emerging Agentic Tooling Shift",
+      "title": "OpenRouter Rankings Update Shows DeepSeek Dominance and Rising Agentic Coding Tools",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
-        "score": 81,
+        "score": 83,
         "source": "OpenRouter Rankings"
       }
     },
@@ -25793,6 +25886,27 @@
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
         "score": 93,
+        "source": "Runway Research"
+      }
+    },
+    "runway-app-studio-custom-creative-apps": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/runway-app-studio-custom-creative-apps.jpg",
+      "last_updated": "2026-12-26T02:16:48Z",
+      "post_id": "6101376420572830745",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/runway-launches-app-studio-for-building.html",
+      "score": 85,
+      "source_image_source": "Runway Research",
+      "source_image_url": "https://d3phaj0sisr2ct.cloudfront.net/site/images/sanity/2026/12/runway-og-card-1920x1080-37193f01-70da-444d-976f-94ced0009190.jpg",
+      "source_urls": [
+        "https://runway.com/product/app-studio"
+      ],
+      "status": "CONFIRMED",
+      "title": "Runway Launches App Studio for Building Custom Creative AI Tools Without Code",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
         "source": "Runway Research"
       }
     },

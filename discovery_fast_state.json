@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-25T21:11:15Z",
+    "at": "2026-12-26T01:21:20Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 4,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 329,
+  "runs": 330,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -11589,6 +11589,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.10563"
     },
+    "87f4bdf9d2feed4dad5aadea": {
+      "first_seen": "2026-12-26T01:21:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716"
+    },
     "88025a066ce02832c2d2747d": {
       "first_seen": "2026-12-18T20:23:58Z",
       "status": "queued",
@@ -11713,6 +11718,11 @@
       "first_seen": "2026-10-23T14:25:55Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.10-rc0"
+    },
+    "8958ebe10e9cbdd43af0653b": {
+      "first_seen": "2026-12-26T01:21:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715"
     },
     "898e84e6eee2a6b4992002ff": {
       "first_seen": "2026-11-19T10:09:05Z",
@@ -14375,6 +14385,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/expanding-london-home-kings-cross/"
+    },
+    "a913d3b40b950cbd122e7fbe": {
+      "first_seen": "2026-12-26T01:21:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717"
     },
     "a9294cc43c2b4cdfa4041cd4": {
       "first_seen": "2026-10-08T07:31:17Z",
@@ -17375,6 +17390,11 @@
       "first_seen": "2026-11-15T05:46:57Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12391"
+    },
+    "cc5266521a684529d168cedd": {
+      "first_seen": "2026-12-26T01:21:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714"
     },
     "cc7118bcbdf6cec52c018402": {
       "first_seen": "2026-11-11T07:35:50Z",

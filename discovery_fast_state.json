@@ -1,6 +1,6 @@
 {
   "last_run": {
-    "at": "2026-12-26T19:06:02Z",
+    "at": "2026-12-26T22:52:12Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
@@ -9,7 +9,7 @@
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 333,
+  "runs": 334,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -17486,6 +17486,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11349"
     },
+    "cbd7ac12b29652ac1b7f1cf5": {
+      "first_seen": "2026-12-26T22:52:09Z",
+      "status": "queued",
+      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55"
+    },
     "cbd90d17f4653b8f0ba27489": {
       "first_seen": "2026-10-03T00:46:21Z",
       "status": "queued",
@@ -19550,6 +19555,11 @@
       "first_seen": "2026-11-02T10:42:43Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.40713"
+    },
+    "e36f690d84a54e22ada31170": {
+      "first_seen": "2026-12-26T22:52:07Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"
     },
     "e372c61ba3f0e7a42fe501ed": {
       "first_seen": "2026-11-09T23:28:36Z",

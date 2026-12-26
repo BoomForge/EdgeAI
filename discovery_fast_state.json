@@ -1,6 +1,6 @@
 {
   "last_run": {
-    "at": "2026-12-26T14:27:03Z",
+    "at": "2026-12-26T19:06:02Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
@@ -9,7 +9,7 @@
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 332,
+  "runs": 333,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -15767,6 +15767,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11443"
     },
+    "b8291cd36851a3015379f77c": {
+      "first_seen": "2026-12-26T19:05:42Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722"
+    },
     "b82ad4d674ceedb3055dae93": {
       "first_seen": "2026-10-07T09:14:06Z",
       "status": "queued",
@@ -16372,6 +16377,11 @@
       "first_seen": "2026-11-02T20:30:55Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.7.4"
+    },
+    "bf152e0f66e2b4df6eb4610c": {
+      "first_seen": "2026-12-26T19:05:42Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723"
     },
     "bf1a189b85c837584069025f": {
       "first_seen": "2026-10-03T00:46:10Z",

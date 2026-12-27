@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-27T02:00:20Z",
+    "at": "2026-12-27T08:43:47Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 1,
+    "prefiltered": 6,
+    "queued": 5,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 332,
+  "runs": 333,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -136,6 +136,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/rebound-3"
+    },
+    "022efa376bfefe65d6173195": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/whatthefuck-in"
     },
     "023d364db8b33fc2047dcacf": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -1014,6 +1020,11 @@
       "first_seen": "2026-12-06T08:17:53Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/directconnect"
+    },
+    "0e7173265ba58eeae3c4cc3e": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/reverse-api-engineer"
     },
     "0e8219bd64331ee357c25f45": {
       "first_seen": "2026-10-06T23:21:30Z",
@@ -2962,6 +2973,11 @@
       "first_seen": "2026-12-01T04:07:55Z",
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "2af0a3e70c8da94a0688faf2": {
+      "first_seen": "2026-12-27T08:43:44Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1"
     },
     "2af8f71f756556cba7b5e194": {
       "first_seen": "2026-11-11T00:37:31Z",
@@ -6119,6 +6135,12 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-756bc02f79c3ac8fecda"
     },
+    "57101b4a1e7fb47b2d0b4e14": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/tower-of-hn"
+    },
     "5722d6d2937c17322ab2e1a7": {
       "first_seen": "2026-10-20T15:17:21Z",
       "status": "queued",
@@ -7301,6 +7323,12 @@
       "first_seen": "2026-10-08T08:53:54Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/clippo-2"
+    },
+    "6683d23e7595fec6c92cc1e5": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/kineforge-walker"
     },
     "66895e1347c8d6ffbbb24016": {
       "first_seen": "2026-11-30T13:26:02Z",
@@ -9428,6 +9456,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/calendarly-calendar-on-lock-screen"
     },
+    "844d9c26d528947d697f47f1": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/elevenlabs-academy"
+    },
     "8469217d750f3815d3a34736": {
       "first_seen": "2026-10-09T07:47:55Z",
       "status": "queued",
@@ -10347,6 +10380,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/nestjs-observe"
     },
+    "90ad63d784d902c6eacf274e": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop"
+    },
     "90cc6f51408ea53226245800": {
       "first_seen": "2026-10-16T21:47:29Z",
       "status": "queued",
@@ -11165,6 +11204,11 @@
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "9ca20057f2c921dcad8673d3": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-f3631b1c19e13a13432e"
+    },
     "9cb2ddd10e3e61780dd91b16": {
       "first_seen": "2026-10-10T16:21:13Z",
       "search_score": 1,
@@ -11642,6 +11686,11 @@
       "first_seen": "2026-10-08T21:27:34Z",
       "status": "queued",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "a33635a0f130e28e5dced5c7": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/product-hunt-wrapped-2025"
     },
     "a353c06f11bdc6af40364445": {
       "first_seen": "2026-11-02T09:24:17Z",
@@ -16256,6 +16305,11 @@
       "status": "queued",
       "url": "https://sakana.ai/sakana-ai-app/"
     },
+    "e70134cf1b39622d181dbfe7": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/t3-code"
+    },
     "e70bc32f2eb563dd5c6c7e59": {
       "first_seen": "2026-10-20T15:17:17Z",
       "status": "queued",
@@ -16434,6 +16488,12 @@
       "first_seen": "2026-10-30T21:08:21Z",
       "status": "queued",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "ea96eadf4f7e33df70e287d9": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/blood-browser"
     },
     "ea9b2e623c829fe67956d1ee": {
       "first_seen": "2026-10-24T11:25:53Z",
@@ -16953,6 +17013,12 @@
       "first_seen": "2026-10-08T08:53:55Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-dfce9a5c40dc0d0b3b1e"
+    },
+    "f1dfb750a7b5ba9b99a93504": {
+      "first_seen": "2026-12-27T08:43:43Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/learning-loop-lab"
     },
     "f1ee452a9503a7b184254efd": {
       "first_seen": "2026-11-22T08:54:10Z",

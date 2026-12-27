@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-27T09:17:28Z",
-    "eligible": 35,
-    "evaluated": 2,
+    "at": "2026-12-27T16:28:56Z",
+    "eligible": 33,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 1,
     "publish_actions": 2,
@@ -2305,6 +2305,20 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
     },
+    "1fdc2df2a2e45dfc6ca0dbfb": {
+      "at": "2026-12-27T16:28:52Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-december-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-aeaa279c9925d6b0e33a"
+    },
     "1fe1ee1240975f0e03bb4fb6": {
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
@@ -2411,6 +2425,11 @@
       "status": "ignored",
       "story_key": "llamacpp-b11572-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11572"
+    },
+    "218736e2e6288710cac7703f": {
+      "at": "2026-12-27T16:28:47Z",
+      "status": "expired",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "21b4758ab52123ac78ffa3db": {
       "at": "2026-11-19T12:56:14Z",
@@ -2874,6 +2893,11 @@
       "at": "2026-12-18T07:20:17Z",
       "status": "expired",
       "url": "https://openai.com/index/enterprise-ai-in-2027"
+    },
+    "298379ae0079a71bb23facee": {
+      "at": "2026-12-27T16:28:47Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688"
     },
     "2a095791e12a8566198b0285": {
       "at": "2026-10-15T20:18:52Z",
@@ -4764,6 +4788,14 @@
       "at": "2026-10-11T07:07:40Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11491"
+    },
+    "421042f0916d81e431ed7421": {
+      "at": "2026-12-27T16:28:53Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "anthropic-opus-56-guardrails-sholto-douglas",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
     },
     "422c034b5b2a87558e13ea20": {
       "at": "2026-12-06T19:14:41Z",
@@ -9610,6 +9642,11 @@
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1"
     },
+    "8674e6d5c93e62d3de207213": {
+      "at": "2026-12-27T16:28:47Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/vercel"
+    },
     "868c02b1661261d41601212f": {
       "at": "2026-10-04T11:20:52Z",
       "status": "expired",
@@ -11958,6 +11995,11 @@
       "at": "2026-10-03T10:41:09Z",
       "status": "expired",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.105.0-dev.1"
+    },
+    "a536196a368f42b51dc40dc5": {
+      "at": "2026-12-27T16:28:47Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689"
     },
     "a5453c7565258aea5c7ef3b4": {
       "at": "2026-11-26T03:13:16Z",
@@ -16260,6 +16302,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/"
     },
+    "e122a76c17d923dff2b4c2ce": {
+      "at": "2026-12-27T16:28:47Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13691"
+    },
     "e1452c59bed1e522d200ce3a": {
       "at": "2026-11-22T22:09:24Z",
       "status": "expired",
@@ -17267,6 +17314,20 @@
       "at": "2026-11-01T01:30:22Z",
       "status": "expired",
       "url": "https://spaitial.ai/blog/echo-3-release?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "ef6d24433fd1899acf5632c9": {
+      "at": "2026-12-27T16:28:56Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "ollama-v0-40-26-release",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Ollama Releases"
+      },
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
     },
     "ef8106219f047718b6abb818": {
       "at": "2026-11-06T00:09:40Z",
@@ -23386,6 +23447,27 @@
         "source": "Ollama Releases"
       }
     },
+    "ollama-v0-40-26-release": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/ollama-v0-40-26-release.png",
+      "last_updated": "2026-12-27T16:28:56Z",
+      "post_id": "6044787625692953053",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/ollama-v04026-released-with-improved.html",
+      "score": 82,
+      "source_image_source": "Ollama Releases",
+      "source_image_url": "https://opengraph.githubassets.com/555aedd797c8370328b744499debdd9f906e6254f20d85d64c3593d44d8115e9/ollama/ollama/releases/tag/v0.40.26",
+      "source_urls": [
+        "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+      ],
+      "status": "CONFIRMED",
+      "title": "Ollama v0.40.26 Released with Improved Tool Calling and MLX Prompt Caching",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Ollama Releases"
+      }
+    },
     "ollama-v0-40-5-nemotron-3-5-support-cloud-decision-models": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/ollama-v0-40-5-nemotron-3-5-support-cloud-decision-models.png",
@@ -25622,7 +25704,7 @@
     "openrouter-rankings-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-december-2026.jpg",
-      "last_updated": "2026-12-20T19:16:36Z",
+      "last_updated": "2026-12-27T16:28:52Z",
       "post_id": "8714987874349270847",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-real-world-rankings.html",
       "score": 82,
@@ -25634,7 +25716,8 @@
         "https://openrouter.ai/rankings#edgeai-40623038b50f65bc1add",
         "https://openrouter.ai/rankings#edgeai-a34cc6c7e5fee3a55070",
         "https://openrouter.ai/rankings#edgeai-9c1ff0acec5088cc4a69",
-        "https://openrouter.ai/rankings#edgeai-f8652e9144170082a019"
+        "https://openrouter.ai/rankings#edgeai-f8652e9144170082a019",
+        "https://openrouter.ai/rankings#edgeai-aeaa279c9925d6b0e33a"
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Telemetry Update Shows DeepSeek Flash Dominance and Surging Agent Workloads",

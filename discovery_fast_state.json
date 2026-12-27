@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-27T16:00:20Z",
+    "at": "2026-12-27T20:31:44Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 5,
+    "queued": 1,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 337,
+  "runs": 338,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -9937,6 +9937,11 @@
       "first_seen": "2026-10-21T16:05:49Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11796"
+    },
+    "7247891100149ca0e5bc8e49": {
+      "first_seen": "2026-12-27T20:31:24Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735"
     },
     "72495dda773a651d5cd453dc": {
       "first_seen": "2026-11-18T12:14:29Z",

@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-27T02:30:04Z",
-    "eligible": 32,
+    "at": "2026-12-27T09:17:28Z",
+    "eligible": 35,
     "evaluated": 2,
     "mode": "live",
-    "new_posts": 0,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2929,6 +2929,20 @@
       "at": "2026-12-04T07:50:26Z",
       "status": "expired",
       "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "2af0a3e70c8da94a0688faf2": {
+      "at": "2026-12-27T09:17:28Z",
+      "bootstrap": false,
+      "score": 86,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1"
     },
     "2b094ea6954a294c91267f7b": {
       "at": "2026-12-25T16:53:36Z",
@@ -11125,6 +11139,20 @@
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2118445476320260559"
     },
+    "9ca20057f2c921dcad8673d3": {
+      "at": "2026-12-27T09:17:21Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "artificial-analysis-dec-2026-changelog-claude-opus-5-6",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-f3631b1c19e13a13432e"
+    },
     "9cf469a02c5a0aefacdc35d7": {
       "at": "2026-10-06T16:08:03Z",
       "status": "expired",
@@ -17617,6 +17645,11 @@
       "status": "expired",
       "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "f4aa21de27acdcec41ef321e": {
+      "at": "2026-12-27T09:17:16Z",
+      "status": "expired",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    },
     "f4aab44afe3f1629fbe99b54": {
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
@@ -19591,6 +19624,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Launches Cyber Index with OpenAI's GPT-6 Sol Leading Enterprise Defense Evaluation",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-dec-2026-changelog-claude-opus-5-6": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-dec-2026-changelog-claude-opus-5-6.jpg",
+      "last_updated": "2026-12-27T09:17:21Z",
+      "post_id": "8410872870087769676",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-changelog-claude_01454210273.html",
+      "score": 88,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-f3631b1c19e13a13432e"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Changelog: Claude Opus 5.6 Takes Intelligence Index Lead and New Model Benchmarks Drop",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -25491,10 +25545,10 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-27T02:30:04Z",
+      "last_updated": "2026-12-27T09:17:28Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
-      "score": 82,
+      "score": 86,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
@@ -25508,7 +25562,8 @@
         "https://openrouter.ai/rankings#edgeai-d5f78d2c6efe86729acf",
         "https://openrouter.ai/rankings#edgeai-3582763e29154e83a890",
         "https://openrouter.ai/rankings#edgeai-72425a7878920bea4ff7",
-        "https://openrouter.ai/rankings#edgeai-0f10e49f55fb28b999c7"
+        "https://openrouter.ai/rankings#edgeai-0f10e49f55fb28b999c7",
+        "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1"
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Telemetry Update Refreshes Real-World Model Leaderboards and Agent Activity",

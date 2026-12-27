@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-26T22:52:12Z",
+    "at": "2026-12-27T02:21:24Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 2,
+    "queued": 3,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 334,
+  "runs": 335,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -13326,6 +13326,11 @@
       "status": "queued",
       "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.21"
     },
+    "9b45cd56413c7e8c5afd29f7": {
+      "first_seen": "2026-12-27T02:20:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726"
+    },
     "9b4963f72ed4f821f48a7350": {
       "first_seen": "2026-11-06T08:29:14Z",
       "status": "queued",
@@ -13730,6 +13735,11 @@
       "first_seen": "2026-12-09T07:56:39Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2507.06111"
+    },
+    "a0150a61cf572553750ef33c": {
+      "first_seen": "2026-12-27T02:20:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724"
     },
     "a015b2ce07899151d1ab44ed": {
       "first_seen": "2026-12-10T11:20:53Z",
@@ -17345,6 +17355,11 @@
       "first_seen": "2026-11-11T07:35:50Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.12932"
+    },
+    "ca37d1f71e6a07fbdb27709d": {
+      "first_seen": "2026-12-27T02:20:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725"
     },
     "ca3a1f59a13e89ef394f1cbc": {
       "first_seen": "2026-11-06T08:29:14Z",

@@ -1,6 +1,6 @@
 {
   "last_run": {
-    "at": "2026-12-27T02:21:24Z",
+    "at": "2026-12-27T09:01:50Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
@@ -9,7 +9,7 @@
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 335,
+  "runs": 336,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3026,6 +3026,11 @@
       "first_seen": "2026-12-04T07:47:18Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
+    },
+    "2398861a6b7004da1c8973d4": {
+      "first_seen": "2026-12-27T09:01:30Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727"
     },
     "23a114e9adaadd4af7d22654": {
       "first_seen": "2026-11-11T07:35:56Z",
@@ -7050,6 +7055,11 @@
       "status": "queued",
       "url": "https://github.com/BerriAI/litellm/releases/tag/v1.103.5"
     },
+    "5104d2961aba350a95e51a22": {
+      "first_seen": "2026-12-27T09:01:30Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728"
+    },
     "5115d01b168d1bb1b30cc860": {
       "first_seen": "2026-12-18T09:16:57Z",
       "status": "queued",
@@ -10714,6 +10724,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-earth-ai-outbreak-resilience/"
+    },
+    "7d0dad569e978e7225cf5523": {
+      "first_seen": "2026-12-27T09:01:30Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729"
     },
     "7d0ed3cb5cb4581ac2aae88c": {
       "first_seen": "2026-10-15T15:06:59Z",

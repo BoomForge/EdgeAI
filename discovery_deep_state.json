@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-27T08:43:47Z",
+    "at": "2026-12-27T15:43:49Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 6,
-    "queued": 5,
+    "prefiltered": 0,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 333,
+  "runs": 334,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -763,6 +763,11 @@
       "first_seen": "2026-11-22T22:27:53Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-4dd63975216f1fcc96db"
+    },
+    "0a8fe079a7b55dc6bffacd89": {
+      "first_seen": "2026-12-27T15:43:46Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
     },
     "0ac1be6cb54e4b1e89068e39": {
       "first_seen": "2026-12-05T09:52:11Z",
@@ -2299,6 +2304,11 @@
       "first_seen": "2026-12-24T01:23:46Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    },
+    "1fdc2df2a2e45dfc6ca0dbfb": {
+      "first_seen": "2026-12-27T15:43:46Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-aeaa279c9925d6b0e33a"
     },
     "1fe1ee1240975f0e03bb4fb6": {
       "first_seen": "2026-11-12T03:15:57Z",
@@ -4783,6 +4793,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/musicxml-singer"
     },
+    "447b87e5e785ae3e965bd87c": {
+      "first_seen": "2026-12-27T15:43:46Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
     "448642162e6fe9205f02e67f": {
       "first_seen": "2026-12-11T11:49:23Z",
       "status": "queued",
@@ -6275,6 +6290,11 @@
       "first_seen": "2026-12-01T04:07:55Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
+    "58cf9baac8631fedf2982851": {
+      "first_seen": "2026-12-27T15:43:46Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
     },
     "58e842b94387adf939b0a1c0": {
       "first_seen": "2026-11-03T09:27:30Z",

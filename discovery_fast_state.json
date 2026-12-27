@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-27T09:01:50Z",
+    "at": "2026-12-27T16:00:20Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 3,
+    "queued": 5,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 336,
+  "runs": 337,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -7050,6 +7050,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.28815"
     },
+    "50e6cf5c15174e86cd16c6bd": {
+      "first_seen": "2026-12-27T16:00:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732"
+    },
     "50f67e0448587229f801e63e": {
       "first_seen": "2026-10-17T18:34:47Z",
       "status": "queued",
@@ -8676,6 +8681,11 @@
       "first_seen": "2026-10-03T00:45:50Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"
+    },
+    "63aabdc2bdba61e4fc7c7f83": {
+      "first_seen": "2026-12-27T16:00:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734"
     },
     "63ae6c27cd8130f1a107b7fc": {
       "first_seen": "2026-10-28T14:30:29Z",
@@ -10643,6 +10653,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12322"
     },
+    "7bc588e1e4b713aebcca2be3": {
+      "first_seen": "2026-12-27T16:00:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733"
+    },
     "7bcfd617ed679f324479c874": {
       "first_seen": "2026-12-21T22:13:42Z",
       "status": "queued",
@@ -12601,6 +12616,11 @@
       "first_seen": "2026-10-16T05:36:28Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.20659"
+    },
+    "92a3bf6916b3137818f23f0e": {
+      "first_seen": "2026-12-27T16:00:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731"
     },
     "92a7bf6252e87142b03dbe3f": {
       "first_seen": "2026-10-16T05:36:48Z",
@@ -20215,6 +20235,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/james-beard-foundation/"
+    },
+    "eaa898cdf9357b4298e0e1cf": {
+      "first_seen": "2026-12-27T16:00:03Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13730"
     },
     "eaaafdef214a70c873b28388": {
       "first_seen": "2026-12-17T01:44:09Z",

@@ -77,8 +77,8 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-27T20:53:08Z",
-    "eligible": 25,
+    "at": "2026-12-28T00:20:46Z",
+    "eligible": 20,
     "evaluated": 5,
     "mode": "live",
     "new_posts": 2,
@@ -802,6 +802,14 @@
         "source": "OpenRouter Rankings"
       },
       "url": "https://openrouter.ai/rankings#edgeai-4dd63975216f1fcc96db"
+    },
+    "0a8fe079a7b55dc6bffacd89": {
+      "at": "2026-12-28T00:20:36Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "armin-ronacher-end-of-year-review-agentic-engineering",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
     },
     "0aca1ce7ebd325658c4daa9a": {
       "at": "2026-12-26T08:54:55Z",
@@ -2185,6 +2193,11 @@
       "at": "2026-10-31T02:39:02Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11945"
+    },
+    "1dafe2faebbf30256bd231fc": {
+      "at": "2026-12-28T00:20:31Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707"
     },
     "1dbe22633003a2af4fddcdba": {
       "at": "2026-10-20T02:11:02Z",
@@ -4983,6 +4996,20 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-bed2ce5b0ba119413283"
     },
+    "44a82e6408e36ed734ef185b": {
+      "at": "2026-12-28T00:20:40Z",
+      "bootstrap": false,
+      "score": 91,
+      "status": "published",
+      "story_key": "nous-research-hermes-agent-v1-1-0-release",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Nous Research Announcements"
+      },
+      "url": "https://x.com/NousResearch/status/2136599372678795350"
+    },
     "44a995e3e5a09201313731f5": {
       "at": "2026-10-05T07:02:18Z",
       "bootstrap": true,
@@ -5493,6 +5520,11 @@
         "source": "MiniMax Research"
       },
       "url": "https://www.minimax.io/news/minimax-speech-28"
+    },
+    "4cbfdd8eeca26412e90b622d": {
+      "at": "2026-12-28T00:20:31Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
     },
     "4cf4b7306faaa5e44b0b4642": {
       "at": "2026-10-10T13:59:33Z",
@@ -8870,6 +8902,20 @@
       "status": "expired",
       "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "7bc588e1e4b713aebcca2be3": {
+      "at": "2026-12-28T00:20:46Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "llama-cpp-b13733-bf16-activations",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 88,
+        "source": "llama.cpp Releases"
+      },
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733"
+    },
     "7bcfd617ed679f324479c874": {
       "at": "2026-12-21T23:50:28Z",
       "bootstrap": false,
@@ -9461,6 +9507,14 @@
       "at": "2026-11-24T06:30:44Z",
       "status": "expired",
       "url": "https://github.com/mudler/LocalAI/releases/tag/v5.0.1"
+    },
+    "8369418572ef1fed9e707c9c": {
+      "at": "2026-12-28T00:20:34Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-0fc9efd814cd59b85df2"
     },
     "836ad8a0cd9c59a8342ef10a": {
       "at": "2026-10-08T05:56:53Z",
@@ -13361,6 +13415,14 @@
       "at": "2026-10-09T17:07:50Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11443"
+    },
+    "b8291cd36851a3015379f77c": {
+      "at": "2026-12-28T00:20:41Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "llamacpp-b13722-release",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722"
     },
     "b82b64ef90f76e66fb0003e7": {
       "at": "2026-11-19T12:56:14Z",
@@ -21981,6 +22043,27 @@
         "source": "llama.cpp Releases"
       }
     },
+    "llama-cpp-b13733-bf16-activations": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/llama-cpp-b13733-bf16-activations.png",
+      "last_updated": "2026-12-28T00:20:46Z",
+      "post_id": "2232863935755410319",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/llamacpp-release-b13733-adds-opt-in.html",
+      "score": 82,
+      "source_image_source": "llama.cpp Releases",
+      "source_image_url": "https://opengraph.githubassets.com/34d190fe96827256723eed10e17d1d5cccf95a2de84aa7def2bc64bf248579fc/ggml-org/llama.cpp/releases/tag/b13733",
+      "source_urls": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b13733"
+      ],
+      "status": "CONFIRMED",
+      "title": "llama.cpp Release b13733 Adds Opt-In BF16 Activations and Qwen Model Optimizations",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 88,
+        "source": "llama.cpp Releases"
+      }
+    },
     "llama-cpp-muse-spark-open-support": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/llama-cpp-muse-spark-open-support.png",
@@ -23230,6 +23313,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Nous Research Releases Hermes Agent v1.1.0 with Plugin SDK and Multi-Device Support",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 86,
+        "source": "Nous Research Announcements"
+      }
+    },
+    "nous-research-hermes-agent-v1-1-0-release": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/nous-research-hermes-agent-v1-1-0-release.png",
+      "last_updated": "2026-12-28T00:20:40Z",
+      "post_id": "4430321965962674495",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/nous-research-releases-hermes-agent_0131607752.html",
+      "score": 91,
+      "source_image_source": "EdgeAI",
+      "source_image_url": "https://raw.githubusercontent.com/BoomForge/EdgeAI/main/assets/edgeai-newsroom-fallback.svg",
+      "source_urls": [
+        "https://x.com/NousResearch/status/2136599372678795350"
+      ],
+      "status": "CONFIRMED",
+      "title": "Nous Research Releases Hermes Agent v1.1.0 with Multi-Computer Support and Plugin SDK",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

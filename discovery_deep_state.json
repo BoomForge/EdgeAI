@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-28T00:08:49Z",
+    "at": "2026-12-28T07:13:25Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 2,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 336,
+  "runs": 337,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -993,6 +993,11 @@
       "first_seen": "2026-12-25T15:15:36Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/langchain"
+    },
+    "0e1868e41b818c0d551e86ed": {
+      "first_seen": "2026-12-28T07:13:22Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-c12d26b2d79058258685"
     },
     "0e33873ddfee1bf3234a11c9": {
       "first_seen": "2026-12-17T10:27:24Z",
@@ -10393,6 +10398,11 @@
       "first_seen": "2026-12-09T15:35:23Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/switch-for-claude"
+    },
+    "909dc21a20fcd3ba2f36833e": {
+      "first_seen": "2026-12-28T07:13:22Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-d01d40db6caae9feb2a5"
     },
     "909ffb9792d19deff7d3fc94": {
       "first_seen": "2026-11-12T19:12:14Z",

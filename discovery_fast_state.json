@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-28T06:57:36Z",
+    "at": "2026-12-28T17:35:19Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 8,
+    "prefiltered": 1,
+    "queued": 10,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 340,
+  "runs": 341,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -5107,6 +5107,11 @@
       "status": "queued",
       "url": "https://github.com/cline/cline/releases/tag/desktop-v0.0.48"
     },
+    "3c129b1fde0493bc6cd2d891": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755"
+    },
     "3c12ff714ab5ec5eda4a3ae8": {
       "first_seen": "2026-10-03T00:45:58Z",
       "status": "queued",
@@ -5610,6 +5615,11 @@
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1-rc2"
+    },
+    "4124b558bfaeedd2caf35224": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13751"
     },
     "4131f32dcc0451ab084ca6ce": {
       "first_seen": "2026-10-31T08:54:14Z",
@@ -6524,6 +6534,11 @@
       "first_seen": "2026-12-24T16:17:56Z",
       "status": "queued",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta"
+    },
+    "4afafd9c955d6a2795c220bd": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759"
     },
     "4b185b4114ecd186618d067d": {
       "first_seen": "2026-10-23T04:34:42Z",
@@ -10405,6 +10420,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499"
     },
+    "783fb6ea95cb191b3a553e21": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758"
+    },
     "7849398c96dd0be3a363a48a": {
       "first_seen": "2026-11-19T10:08:59Z",
       "status": "queued",
@@ -12326,6 +12346,11 @@
       "status": "queued",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
     },
+    "8ea900a0e895e01fab8b013c": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754"
+    },
     "8eaa8bd3569d741177a89da0": {
       "first_seen": "2026-10-06T19:03:32Z",
       "status": "queued",
@@ -13325,6 +13350,11 @@
       "first_seen": "2026-11-21T19:46:40Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12613"
+    },
+    "9a26a354f9dc5006e5798f81": {
+      "first_seen": "2026-12-28T17:35:19Z",
+      "status": "queued",
+      "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0"
     },
     "9a2d3c87e0218f17808b8dd8": {
       "first_seen": "2026-11-28T13:15:13Z",
@@ -14913,6 +14943,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11834"
     },
+    "adbe5f028df33ae52f9dfb40": {
+      "first_seen": "2026-12-28T17:35:11Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta"
+    },
     "adc719ad8e92d15f88015ebd": {
       "first_seen": "2026-12-10T11:20:45Z",
       "status": "queued",
@@ -16152,6 +16187,12 @@
       "first_seen": "2026-11-13T15:30:22Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.0.0"
+    },
+    "bb655b0433d72ed23b91440a": {
+      "first_seen": "2026-12-28T17:34:54Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
     },
     "bb6997d42ef3f797d8ad9268": {
       "first_seen": "2026-11-20T08:40:14Z",
@@ -17571,6 +17612,11 @@
       "status": "queued",
       "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55"
     },
+    "cbd83ff49b3c0cf610a983c2": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753"
+    },
     "cbd90d17f4653b8f0ba27489": {
       "first_seen": "2026-10-03T00:46:21Z",
       "status": "queued",
@@ -18912,6 +18958,11 @@
       "first_seen": "2026-11-17T04:22:27Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12453"
+    },
+    "db0ca123f6c11af6e1526a88": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13752"
     },
     "db0dc8bb8f48915592025c28": {
       "first_seen": "2026-12-15T04:03:29Z",
@@ -20588,6 +20639,11 @@
       "first_seen": "2026-10-30T19:57:07Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/"
+    },
+    "ed78e1636707a7d19ec11df8": {
+      "first_seen": "2026-12-28T17:34:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760"
     },
     "eda0ac52e268cc7db2eee37a": {
       "first_seen": "2026-10-16T05:36:28Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-28T07:13:25Z",
+    "at": "2026-12-28T18:02:59Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
+    "prefiltered": 2,
     "queued": 2,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 5,
     "warnings": 0
   },
-  "runs": 337,
+  "runs": 338,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2483,6 +2483,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-832aca6741dcc60d9cf1"
     },
+    "224b6ccb2ca4a1e61e322a30": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/visiongrep"
+    },
     "2272c5743f8307de4273842d": {
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "too_old",
@@ -3735,6 +3740,11 @@
       "first_seen": "2026-11-17T17:46:23Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/link-bio"
+    },
+    "352a8b102f8a465337463ee6": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/notclass"
     },
     "352d2583598acd6f0c5e6abe": {
       "first_seen": "2026-12-10T22:29:29Z",
@@ -5215,6 +5225,11 @@
       "first_seen": "2026-12-03T19:29:19Z",
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2128188146151989700"
+    },
+    "4a3fe1ef1dbe543e1bde3ba1": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/gordon-world-model"
     },
     "4a53e27db39ccb6f9a070e23": {
       "first_seen": "2026-11-06T00:11:00Z",
@@ -7151,6 +7166,12 @@
       "first_seen": "2026-11-13T21:40:47Z",
       "status": "queued",
       "url": "https://claude.com/resources/articles/building-always-on-agents?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "633bca5ee2312cc07bb22996": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/grind-4"
     },
     "633c619ff6b1500af639c559": {
       "first_seen": "2026-12-16T06:03:21Z",
@@ -10426,6 +10447,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/traversal-remote-desktop"
     },
+    "90b9f059f5fc2114bb5fd141": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+    },
     "90cc6f51408ea53226245800": {
       "first_seen": "2026-10-16T21:47:29Z",
       "status": "queued",
@@ -11905,6 +11931,11 @@
       "first_seen": "2026-10-07T09:23:03Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/google"
+    },
+    "a5a63b8883c49bde416968ac": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-baffb1fca2ddbb9debba"
     },
     "a5a97d006e75101f0a4a4922": {
       "first_seen": "2026-10-28T20:28:26Z",
@@ -14317,6 +14348,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/raccoon-kids"
     },
+    "c948f0d665c7a3504b169cf0": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+    },
     "c95037a7a2cf17fcacd9967e": {
       "first_seen": "2026-11-25T14:13:49Z",
       "status": "queued",
@@ -14555,6 +14592,11 @@
       "first_seen": "2026-10-27T01:27:26Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-4bfc27b875b671c5d270"
+    },
+    "cd6b746aa86e3d0ca265dd50": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/aiwritebook"
     },
     "cd8a0f126fa9fc21164d76a3": {
       "first_seen": "2026-11-18T16:39:40Z",
@@ -16467,6 +16509,11 @@
       "first_seen": "2026-10-20T15:17:17Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/lugh-xtudio"
+    },
+    "e8dee78d9347c3864cea1b11": {
+      "first_seen": "2026-12-28T18:02:55Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/conjuro"
     },
     "e8e969fb649a6a4765a72a84": {
       "first_seen": "2026-10-21T16:08:20Z",

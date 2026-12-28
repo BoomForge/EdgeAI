@@ -3278,6 +3278,20 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "ce08deb7473f209fe40c2466",
+      "discovered_at": "2026-12-28T06:57:16Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-28T06:38:25Z",
+      "search_score": 7,
+      "source_name": "llama.cpp Releases",
+      "summary": "CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions ( #35361 ) CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions model : BF16 activations for Inkling 2 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87726085 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13743",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "b8291cd36851a3015379f77c",
       "discovered_at": "2026-12-26T19:05:42Z",
       "kind": "local-ai",
@@ -3460,20 +3474,34 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "6d47c1abbe189f508b382ce1",
-      "discovered_at": "2026-12-28T00:15:55Z",
-      "kind": "agents",
+      "candidate_id": "e5c806466098929eb4655e94",
+      "discovered_at": "2026-12-28T06:57:16Z",
+      "kind": "local-ai",
       "lane": "fast",
-      "priority": 3,
-      "published": "2026-12-27T21:56:28Z",
-      "search_score": 6,
-      "source_name": "CrewAI Releases",
-      "summary": "What's Changed Features Add model notes under LLM list items. Add individual settings for models in the LLM object. Bug Fixes Fix project files from replacing NumPy and other libraries during deployment checks. Harden create_model_from_schema against untrusted schemas. Fix SeleniumScrapingTool to send cookies only to its own site. Ensure a planned chat turn retains its tool results and can utilize earlier results. Documentation Update snapshot and changelog for v1.15.55. Contributors Vidit Ostwal (@Vidit-Ostwal) , Jo\u00e3o Moura (@joaomdmoura)",
-      "title": "1.15.56",
-      "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56"
+      "priority": 2,
+      "published": "2026-12-28T05:39:01Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "sycl: fix TIMESTEP_EMBEDDING padding for an odd dim ( #35998 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87707365 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13742",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "a732c60ca92ba35ebd4e385a",
+      "discovered_at": "2026-12-28T06:57:16Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-28T03:29:47Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "opencl : fix build with GGML_OPENCL_USE_ADRENO_KERNELS=OFF ( #36000 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87671453 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13741",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-28T00:15:58Z",
+  "updated_at": "2026-12-28T06:57:36Z",
   "version": 2
 }

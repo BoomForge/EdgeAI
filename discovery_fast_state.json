@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-29T01:15:52Z",
+    "at": "2026-12-29T08:27:29Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 8,
+    "queued": 3,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 342,
+  "runs": 343,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -367,6 +367,11 @@
       "first_seen": "2026-11-17T04:22:26Z",
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.5"
+    },
+    "04ee5997cb1975b31c3d34cd": {
+      "first_seen": "2026-12-29T08:27:08Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793"
     },
     "04f740186ccda5d0b0682356": {
       "first_seen": "2026-12-24T21:20:57Z",
@@ -3462,6 +3467,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.20635"
     },
+    "28015d09f173a95ce09d2edd": {
+      "first_seen": "2026-12-29T08:27:23Z",
+      "status": "queued",
+      "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
+    },
     "28109b6b9f27432f2d0923ca": {
       "first_seen": "2026-11-26T12:52:14Z",
       "status": "queued",
@@ -6457,6 +6467,11 @@
       "first_seen": "2026-11-24T06:09:18Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12658"
+    },
+    "4a27d379657eb5429819357e": {
+      "first_seen": "2026-12-29T08:27:05Z",
+      "status": "queued",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
     },
     "4a2d84d32c3ea23afcc1ddca": {
       "first_seen": "2026-11-04T18:14:30Z",

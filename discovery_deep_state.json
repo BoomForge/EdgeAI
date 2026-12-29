@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-29T08:53:08Z",
+    "at": "2026-12-29T17:11:10Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 6,
-    "queued": 4,
+    "prefiltered": 4,
+    "queued": 2,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 2,
     "warnings": 0
   },
-  "runs": 340,
+  "runs": 341,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -307,6 +307,12 @@
       "first_seen": "2026-11-17T08:20:02Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/glass-page"
+    },
+    "043af662be82c60359baac28": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/trinkets"
     },
     "0441f5644303dad5b450ca71": {
       "first_seen": "2026-10-03T00:46:05Z",
@@ -1108,6 +1114,12 @@
       "first_seen": "2026-12-16T06:03:21Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "0f5c1e82ad493e2735087ba8": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/swapcap"
     },
     "0f64db6dcf2906f85b240939": {
       "first_seen": "2026-11-17T08:20:02Z",
@@ -5705,6 +5717,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/umami-manager"
     },
+    "504ec06588ee8d2184af569a": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-c890c4fed29d34bfca54"
+    },
     "5053936105c82e973d2e9c4f": {
       "first_seen": "2026-12-24T01:23:46Z",
       "status": "queued",
@@ -7885,6 +7902,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/marble-by-world-labs"
+    },
+    "6da26a782bdaa1b8b10b0828": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/miniartisan"
     },
     "6dc11014a902698a73aac0ef": {
       "first_seen": "2026-11-23T12:22:03Z",
@@ -11654,6 +11676,11 @@
       "first_seen": "2026-11-14T08:55:05Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/antelog"
+    },
+    "a12360c55cb54c840bb3a295": {
+      "first_seen": "2026-12-29T17:11:05Z",
+      "status": "queued",
+      "url": "https://newsletter.futurepedia.io/p/we-pitted-claude-vs-gemini-vs-chatgpt-in-a-five-round-face-off-12-29-2026"
     },
     "a1317f9080247a27813da0d2": {
       "first_seen": "2026-12-09T02:31:42Z",
@@ -15515,6 +15542,12 @@
       "status": "queued",
       "url": "https://stability.ai/news-updates/meet-stable-audio-3-the-model-family-built-for-artistic-experimentation-with-open-weight-models"
     },
+    "d8f757fa863af17a7fcbfd2c": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/rimlet"
+    },
     "d8fbfa161e9eaa8c76dba326": {
       "first_seen": "2026-11-16T16:16:38Z",
       "status": "too_old",
@@ -16525,6 +16558,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/notchmate"
     },
+    "e798d065fd8555788913d49f": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/andromedus"
+    },
     "e7acbd2e802004610ec1d659": {
       "first_seen": "2026-11-12T11:41:10Z",
       "status": "queued",
@@ -17064,6 +17103,11 @@
       "first_seen": "2026-10-22T01:57:55Z",
       "status": "queued",
       "url": "https://blog.railway.com/p/security-disclosure-wednesday-october-21st?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "f05c417dcbc45b7895a7550f": {
+      "first_seen": "2026-12-29T17:11:06Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/roque"
     },
     "f05d61475cb32c0fc6d8e302": {
       "first_seen": "2026-11-13T00:38:28Z",

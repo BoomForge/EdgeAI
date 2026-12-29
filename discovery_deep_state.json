@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-28T18:02:59Z",
+    "at": "2026-12-29T01:47:55Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 2,
-    "queued": 2,
+    "prefiltered": 0,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 5,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 338,
+  "runs": 339,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2910,6 +2910,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/genchi"
     },
+    "2937185a6a075f84815676c0": {
+      "first_seen": "2026-12-29T01:47:52Z",
+      "status": "queued",
+      "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "293c3dcea91d7d29176c298a": {
       "first_seen": "2026-11-16T16:16:38Z",
       "status": "queued",
@@ -4937,6 +4942,11 @@
       "status": "queued",
       "url": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "4639a11351bc901847f8c1a2": {
+      "first_seen": "2026-12-29T01:47:52Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-b1adb4e03670d88d6744"
+    },
     "46490c69d777bf7f2de061a5": {
       "first_seen": "2026-11-17T17:46:23Z",
       "search_score": 0,
@@ -5457,6 +5467,11 @@
       "first_seen": "2026-12-19T01:31:10Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/murshid-browser"
+    },
+    "4d9a3d609eb21f5edd9896a9": {
+      "first_seen": "2026-12-29T01:47:53Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-018bbcaa374c80e0ead8"
     },
     "4daaf12faf959d5353bbf40c": {
       "first_seen": "2026-11-30T02:53:26Z",
@@ -12887,6 +12902,11 @@
       "first_seen": "2026-11-24T10:15:53Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/distribution-dev"
+    },
+    "b4120cc28bead7fa7b71c073": {
+      "first_seen": "2026-12-29T01:47:54Z",
+      "status": "queued",
+      "url": "https://x.com/NousResearch/status/2137610298194338241"
     },
     "b443199b5957d8fbbf00d876": {
       "first_seen": "2026-10-03T05:50:29Z",

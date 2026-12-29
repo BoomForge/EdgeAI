@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-29T08:27:29Z",
+    "at": "2026-12-29T16:46:40Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 3,
+    "prefiltered": 1,
+    "queued": 8,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 343,
+  "runs": 344,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -96,6 +96,11 @@
       "first_seen": "2026-11-20T23:11:33Z",
       "status": "queued",
       "url": "https://github.com/browser-use/browser-use/releases/tag/1.0.8rc1"
+    },
+    "014217092492006971f6a1a0": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801"
     },
     "01503f39e5f6a925c25aa0dd": {
       "first_seen": "2026-12-14T07:40:04Z",
@@ -529,6 +534,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12671"
     },
+    "06b71b3624fca2f11b1ae12f": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805"
+    },
     "06b77d408489d463550b76b1": {
       "first_seen": "2026-11-16T21:47:38Z",
       "status": "queued",
@@ -553,6 +563,12 @@
       "first_seen": "2026-10-05T09:14:07Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.02388"
+    },
+    "06faff96d109c16e45dff24e": {
+      "first_seen": "2026-12-29T16:46:18Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     "071ab93645637197f5569a5c": {
       "first_seen": "2026-10-23T04:34:33Z",
@@ -9764,6 +9780,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11606"
     },
+    "6f09d62b538752c10895813e": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800"
+    },
     "6f2df0bab3eeb195ad4d94af": {
       "first_seen": "2026-10-07T09:14:06Z",
       "status": "queued",
@@ -11632,6 +11653,11 @@
       "first_seen": "2026-12-11T21:24:09Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.15632"
+    },
+    "869c234651a1f3e94a86a852": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804"
     },
     "86a1d56e03f9d48a92dae240": {
       "first_seen": "2026-12-09T23:12:28Z",
@@ -19767,6 +19793,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.31686"
     },
+    "e3a8bd827961f5ed00568882": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799"
+    },
     "e3b8761031d237fbf22ff123": {
       "first_seen": "2026-10-03T00:46:07Z",
       "status": "queued",
@@ -20108,6 +20139,11 @@
       "first_seen": "2026-10-21T05:49:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26909"
+    },
+    "e788261132417982f46e4625": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795"
     },
     "e78c0cebc4594dc957188943": {
       "first_seen": "2026-12-10T11:20:45Z",
@@ -20457,6 +20493,11 @@
       "first_seen": "2026-11-11T07:35:50Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.12978"
+    },
+    "eb6ff75d4519ec301b9191ae": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797"
     },
     "eb70101b69fcd558efb4aa2b": {
       "first_seen": "2026-11-06T08:29:14Z",
@@ -21207,6 +21248,11 @@
       "first_seen": "2026-10-10T08:59:32Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11543"
+    },
+    "f3fdab1050fb258471e89434": {
+      "first_seen": "2026-12-29T16:46:23Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802"
     },
     "f43cf53743cf901ee73cea2a": {
       "first_seen": "2026-10-26T05:16:26Z",

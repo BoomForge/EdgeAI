@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-29T01:47:55Z",
+    "at": "2026-12-29T08:53:08Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
+    "prefiltered": 6,
     "queued": 4,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 339,
+  "runs": 340,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -531,6 +531,12 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2110385144284725592"
     },
+    "0796aa638adb52e77d339ee5": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/dinghy-2"
+    },
     "079cc6fd715edfcb3eb130e4": {
       "first_seen": "2026-10-13T23:00:42Z",
       "status": "queued",
@@ -936,6 +942,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/vilog"
+    },
+    "0cff868457b9f0fc4aa86487": {
+      "first_seen": "2026-12-29T08:53:05Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-78c3372d89a1b95ea4fa"
     },
     "0d6dec163ebe5ac35aabdcaa": {
       "first_seen": "2026-12-24T15:09:08Z",
@@ -4765,6 +4776,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/hyperresearch"
     },
+    "434a07a45f1f36211f925bb0": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/neuralis"
+    },
     "4351abd253799013ba6063f0": {
       "first_seen": "2026-11-28T09:29:29Z",
       "status": "too_old",
@@ -4774,6 +4790,12 @@
       "first_seen": "2026-11-25T14:13:49Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/relayrunner"
+    },
+    "4397d0c05dec927a7d0091c2": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/geulsoe"
     },
     "439c143d44947b8130c46fe0": {
       "first_seen": "2026-11-15T14:13:58Z",
@@ -8715,6 +8737,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-eb975ed2c7e8867d6111"
     },
+    "789c52b2c740e376959cf9bc": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/wee-woo"
+    },
     "78b8d82f10badb84fe9f4ec2": {
       "first_seen": "2026-11-03T17:17:15Z",
       "search_score": 0,
@@ -9185,6 +9212,11 @@
       "first_seen": "2026-10-05T09:33:48Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/cloudflare"
+    },
+    "7f2f6535616858c69116ab39": {
+      "first_seen": "2026-12-29T08:53:05Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-1ea41be80cd4a99ee1fd"
     },
     "7f34f057ce61d9ff38381182": {
       "first_seen": "2026-12-14T00:51:44Z",
@@ -9685,6 +9717,12 @@
       "first_seen": "2026-12-25T15:15:36Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/vercel"
+    },
+    "8677f11c9a228d51e9530be5": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/resaved"
     },
     "868c02b1661261d41601212f": {
       "first_seen": "2026-10-03T00:46:00Z",
@@ -11087,6 +11125,12 @@
       "first_seen": "2026-12-22T20:49:28Z",
       "status": "queued",
       "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "9943dcb7c609a2be582fefa4": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/vessel-10"
     },
     "9971f8a8b2c4af090a39256c": {
       "first_seen": "2026-12-05T18:45:15Z",
@@ -13149,6 +13193,11 @@
       "status": "queued",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "b8231af0d593478c2fce0ce1": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/stint"
+    },
     "b8473518c2121b3fa12d8236": {
       "first_seen": "2026-12-19T07:01:49Z",
       "status": "queued",
@@ -14000,6 +14049,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/stuck-hunt"
+    },
+    "c3d226d3a040b54f672f27b8": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/telegram-messenger"
     },
     "c4040fe52edf29b085000e66": {
       "first_seen": "2026-10-22T21:35:20Z",
@@ -15591,6 +15645,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/mozilla-ai"
     },
+    "dae8b30898ac9ad3cee28185": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/jife"
+    },
     "daf531b818e2fd4066384406": {
       "first_seen": "2026-12-02T17:53:04Z",
       "status": "queued",
@@ -15666,6 +15726,12 @@
       "first_seen": "2026-12-08T05:21:37Z",
       "status": "queued",
       "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "dc61780d4ecc25af57f7bb3f": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/cloudy-7"
     },
     "dc61cd9c23bdd4b5c1607fd2": {
       "first_seen": "2026-10-03T05:50:29Z",
@@ -17163,6 +17229,11 @@
       "first_seen": "2026-12-08T17:01:14Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/skyflo-ai"
+    },
+    "f22625b52c090978af4430fd": {
+      "first_seen": "2026-12-29T08:53:04Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/poolside"
     },
     "f230893cf53ac02df16742a3": {
       "first_seen": "2026-10-06T14:08:51Z",

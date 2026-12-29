@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-29T17:11:10Z",
+    "at": "2026-12-29T22:47:20Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 4,
-    "queued": 2,
+    "prefiltered": 0,
+    "queued": 13,
     "sources_ok": 15,
-    "too_old": 2,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 341,
+  "runs": 342,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -173,6 +173,11 @@
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/watchflows"
+    },
+    "02c432ddc30e15c1b66286c2": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://ideagrasp.io/?utm_source=futuretools.io&utm_medium=newspage"
     },
     "02d9ba7c89846062febfec31": {
       "first_seen": "2026-12-16T17:05:26Z",
@@ -2186,6 +2191,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/"
     },
+    "1d4d9e444bfcf9169c87abb1": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "1d5fd2024caedd1b40098511": {
       "first_seen": "2026-10-10T00:00:12Z",
       "status": "queued",
@@ -4135,6 +4145,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/github"
+    },
+    "3ab7055c031bf8c29cd3f26e": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2?utm_source=futuretools.io&utm_medium=newspage"
     },
     "3ae01dd0a209187b6545ad44": {
       "first_seen": "2026-10-14T07:31:56Z",
@@ -6894,6 +6909,11 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/"
     },
+    "5f825e794af1f05c6a24dbf8": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "5f893e4c2783d9d33b522297": {
       "first_seen": "2026-11-07T13:56:47Z",
       "status": "too_old",
@@ -7236,6 +7256,11 @@
       "first_seen": "2026-12-04T18:59:56Z",
       "status": "queued",
       "url": "https://bfl.ai/blog/flux-3-1?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "635d7337b80ce385e2adf8c3": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://www.notateslaapp.com/news/5265/first-look-at-grok-fsd-voice-controls-in-v152-videos?utm_source=futuretools.io&utm_medium=newspage"
     },
     "636c24a29654ccb3abd1263e": {
       "first_seen": "2026-12-10T22:29:29Z",
@@ -13042,6 +13067,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/hue-5"
     },
+    "b52f3959d2476ee58b2044f9": {
+      "first_seen": "2026-12-29T22:47:18Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+    },
     "b578db562ab9174439cd8b22": {
       "first_seen": "2026-12-15T12:15:32Z",
       "status": "queued",
@@ -13542,6 +13572,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/website-conversion-audit"
     },
+    "bd01efe70454fb2ed6aa30bb": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "bd06ff48e5880b6264f5be80": {
       "first_seen": "2026-12-20T08:40:56Z",
       "status": "too_old",
@@ -13940,6 +13975,11 @@
       "first_seen": "2026-10-27T01:27:26Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Oct/26/gpt-61-terra/"
+    },
+    "c1698dbd50d5b420e55aa5ee": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training?utm_source=futuretools.io&utm_medium=newspage"
     },
     "c169ccf8078dbf975f4bef84": {
       "first_seen": "2026-11-24T10:15:53Z",
@@ -15252,6 +15292,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/jarq"
     },
+    "d4b6f3f32badef5132df8df9": {
+      "first_seen": "2026-12-29T22:47:18Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/latte"
+    },
     "d4ba28051a15be01f9995115": {
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
@@ -16310,6 +16355,11 @@
       "status": "queued",
       "url": "https://blog.google/products/publisher-connections/new-google-admob-tools/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "e3daa73f1d2e9d15f16f9dcf": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "e4408667075c66c4ee0efdf7": {
       "first_seen": "2026-11-12T19:12:15Z",
       "status": "queued",
@@ -16685,6 +16735,11 @@
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/interaone"
+    },
+    "e9ecdccf4a05c848bf3dd123": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash?utm_source=futuretools.io&utm_medium=newspage"
     },
     "e9fbe0e69000aec63c0cd9bc": {
       "first_seen": "2026-10-14T13:07:10Z",
@@ -17088,6 +17143,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/monid"
     },
+    "f028425c528ad20de7790623": {
+      "first_seen": "2026-12-29T22:47:17Z",
+      "status": "queued",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "f0293ebba85001b601338d3d": {
       "first_seen": "2026-11-13T15:37:08Z",
       "search_score": 0,
@@ -17209,6 +17269,11 @@
       "first_seen": "2026-10-03T15:15:03Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/bawkterm-an-open-source-ssh-sftp-client"
+    },
+    "f194553797597026ce239679": {
+      "first_seen": "2026-12-29T22:47:18Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-38002f0c4614528c701d"
     },
     "f19879aff52c1d288b5f8bff": {
       "first_seen": "2026-10-21T11:41:37Z",

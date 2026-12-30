@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-30T03:05:58Z",
+    "at": "2026-12-30T10:40:56Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 3,
+    "prefiltered": 9,
+    "queued": 6,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 3,
     "warnings": 0
   },
-  "runs": 343,
+  "runs": 344,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -173,6 +173,11 @@
       "first_seen": "2026-11-09T11:23:00Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/watchflows"
+    },
+    "02c02e17aeec61e36240d53e": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/aware-10"
     },
     "02c432ddc30e15c1b66286c2": {
       "first_seen": "2026-12-29T22:47:17Z",
@@ -1167,6 +1172,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/vibecode-surf"
     },
+    "0ff42d21eacd48232faa1b2e": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/anvil-9"
+    },
     "101424a4eb8a0f86ad4b826f": {
       "first_seen": "2026-12-04T10:00:11Z",
       "status": "queued",
@@ -1737,6 +1747,12 @@
       "status": "queued",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "171f244fe9615e8c5b1cdd8e": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/github-copilot"
+    },
     "17302872ec4732829d7acf53": {
       "first_seen": "2026-12-06T08:17:53Z",
       "search_score": 0,
@@ -1778,6 +1794,12 @@
       "first_seen": "2026-11-07T07:03:43Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/kivo-4"
+    },
+    "17e7318d9508f447b47d93b3": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/bloodmotion"
     },
     "17e8a03b253a57bc28ac2220": {
       "first_seen": "2026-10-26T11:34:46Z",
@@ -1935,6 +1957,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/snuggly"
+    },
+    "198e01c959391f288bdd6fe4": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/fumadocs"
     },
     "19937fb87dffcfbcd953addb": {
       "first_seen": "2026-12-13T09:07:02Z",
@@ -2500,6 +2527,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/kadeep-ai"
     },
+    "22198e8ff76d021050fa178e": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/outpost-7"
+    },
     "221b145950af7f1f5f3ecc9a": {
       "first_seen": "2026-10-07T21:57:47Z",
       "status": "queued",
@@ -2725,6 +2758,12 @@
       "first_seen": "2026-12-03T19:29:16Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/faraday-4"
+    },
+    "25bd82e09b2d5e892636eea9": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/workflou"
     },
     "25de4fbb96f1833f91e043b9": {
       "first_seen": "2026-12-15T12:15:33Z",
@@ -3258,6 +3297,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/prates"
+    },
+    "2e350f32ab137bc1ff89bd1f": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
     },
     "2e38eebea7b3f1398dcaf714": {
       "first_seen": "2026-11-11T15:31:28Z",
@@ -4876,6 +4920,11 @@
       "first_seen": "2026-12-11T11:49:23Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/qwen4-max-preview"
+    },
+    "4487355296464238e844ac8c": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/left-on-readme"
     },
     "4488965b81c05f5ae6ceb178": {
       "first_seen": "2026-11-18T07:17:48Z",
@@ -6989,6 +7038,12 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/chatinbox-2"
     },
+    "601422832d33c9c5be4eb0f8": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/wislet"
+    },
     "6035ed65aa99b621fe6e7b7e": {
       "first_seen": "2026-11-06T20:59:28Z",
       "status": "queued",
@@ -7138,6 +7193,12 @@
       "first_seen": "2026-10-16T10:03:13Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-cc7d476dd571b24438a8"
+    },
+    "61c2b78f4c2318f632485485": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo"
     },
     "61c634ad4e09496fb4e49e00": {
       "first_seen": "2026-10-13T10:55:50Z",
@@ -9250,6 +9311,11 @@
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-c6f4e184d54bf1bdd56d"
     },
+    "7ee4805519a1b82ba6fa5324": {
+      "first_seen": "2026-12-30T10:40:53Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-c6da59561a9057f9473a"
+    },
     "7f0edb95cccda4d61cd7cee6": {
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "too_old",
@@ -9470,6 +9536,12 @@
       "first_seen": "2026-12-24T01:23:46Z",
       "status": "queued",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "8207c44741326c9eff6a9166": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/yapshelf"
     },
     "820aacb33cc2fe6ca5e65112": {
       "first_seen": "2026-11-12T11:41:10Z",
@@ -13500,6 +13572,12 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/gemini-decision-2"
     },
+    "bb6c2e32424ed613510209e2": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/magic-middle-click"
+    },
     "bb7150edc0d0d7dee3d98143": {
       "first_seen": "2026-12-01T22:39:04Z",
       "status": "queued",
@@ -13720,6 +13798,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/offiai"
     },
+    "bdf8eeeec973c64b39d217f6": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
+    },
     "bdfd46eaf2cae139ef0717a4": {
       "first_seen": "2026-10-14T18:01:02Z",
       "status": "queued",
@@ -13839,6 +13922,12 @@
       "first_seen": "2026-12-07T16:25:24Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/featurebase"
+    },
+    "bf837e5922cc39bb90be1747": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/git-jukebox"
     },
     "bf935bf60dee0967a0e2b1f3": {
       "first_seen": "2026-12-16T06:03:22Z",
@@ -16355,6 +16444,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/draper"
     },
+    "e35ddff5ed9a6ffb940934fd": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/tesser-2"
+    },
     "e36704de2fd2ff9c729f1976": {
       "first_seen": "2026-12-19T01:31:10Z",
       "status": "queued",
@@ -16649,6 +16743,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/embeddinggemma-2"
+    },
+    "e7e7f641334aa8f146f76891": {
+      "first_seen": "2026-12-30T10:40:52Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/dingbat"
     },
     "e7e8cb3d14ff0aaf1fc5ea38": {
       "first_seen": "2026-11-30T02:53:26Z",

@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-28T00:20:46Z",
-    "eligible": 20,
-    "evaluated": 5,
+    "at": "2026-12-30T02:54:41Z",
+    "eligible": 46,
+    "evaluated": 2,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -831,6 +831,11 @@
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/"
     },
+    "0b37ee266102f7b750d3617a": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "0b3e7ad5951291266db5d6d2": {
       "at": "2026-10-29T16:27:11Z",
       "status": "expired",
@@ -961,6 +966,20 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190"
     },
+    "0cff868457b9f0fc4aa86487": {
+      "at": "2026-12-30T02:54:41Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-dec-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-78c3372d89a1b95ea4fa"
+    },
     "0d0cce199c670ab06e7dd427": {
       "at": "2026-12-20T14:54:18Z",
       "status": "expired",
@@ -1020,6 +1039,20 @@
       "at": "2026-11-21T07:34:27Z",
       "status": "expired",
       "url": "https://openrouter.ai/rankings#edgeai-d2978c466fa9633237da"
+    },
+    "0e1868e41b818c0d551e86ed": {
+      "at": "2026-12-30T02:54:30Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-dec-2026-updates",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-c12d26b2d79058258685"
     },
     "0e1db53b0026ae7a0a2d7e6d": {
       "at": "2026-10-20T17:57:50Z",
@@ -2598,6 +2631,11 @@
       "at": "2026-10-31T22:41:57Z",
       "status": "expired",
       "url": "https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "249103414a4ff87be26938e4": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
     },
     "249bd46fc37396637eede21f": {
       "at": "2026-12-23T23:48:31Z",
@@ -5421,6 +5459,11 @@
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00098"
     },
+    "4bb83deed9165c198c072e0f": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+    },
     "4bcd91368f92e730e0936e7b": {
       "at": "2026-10-06T02:32:14Z",
       "status": "expired",
@@ -7444,6 +7487,11 @@
       "at": "2026-11-22T01:29:09Z",
       "status": "expired",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0"
+    },
+    "64ff10c9281d930c6dac0a28": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
     },
     "64ff7288212de32d1cd4ef35": {
       "at": "2026-12-11T19:58:05Z",
@@ -9564,6 +9612,11 @@
       "at": "2026-10-12T17:49:23Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11517"
+    },
+    "844d9c26d528947d697f47f1": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/elevenlabs-academy"
     },
     "8469217d750f3815d3a34736": {
       "at": "2026-10-10T21:57:01Z",
@@ -13118,6 +13171,11 @@
       "at": "2026-12-20T22:39:32Z",
       "status": "expired",
       "url": "https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "b3618298e63359bd9506219f": {
+      "at": "2026-12-30T02:54:26Z",
+      "status": "expired",
+      "url": "https://x.com/NousResearch/status/2136577944524915026"
     },
     "b393410123c9d586fcd110d8": {
       "at": "2026-11-13T22:55:05Z",
@@ -19149,10 +19207,10 @@
     "artificial-analysis-changelog-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-dec-2026.jpg",
-      "last_updated": "2026-12-13T15:56:42Z",
+      "last_updated": "2026-12-30T02:54:41Z",
       "post_id": "1373515158928648219",
       "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-adds-evaluations.html",
-      "score": 92,
+      "score": 82,
       "source_image_source": "Artificial Analysis Changelog",
       "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
       "source_urls": [
@@ -19160,10 +19218,11 @@
         "https://artificialanalysis.ai/changelog#edgeai-da82a9348380bac3bd24",
         "https://artificialanalysis.ai/changelog#edgeai-ba5da31894d649b1a5ee",
         "https://artificialanalysis.ai/changelog#edgeai-1a009c9a3574bc845b12",
-        "https://artificialanalysis.ai/changelog#edgeai-0369a86b942bf2d2c7f1"
+        "https://artificialanalysis.ai/changelog#edgeai-0369a86b942bf2d2c7f1",
+        "https://artificialanalysis.ai/changelog#edgeai-78c3372d89a1b95ea4fa"
       ],
       "status": "CONFIRMED",
-      "title": "Artificial Analysis Adds OpenAI GPT-6.3 Astra, Reflection Beam 2.0, and Diarization Index to Benchmark Changelog",
+      "title": "Artificial Analysis Changelog: Kimi K3.2 Flash and DeepSeek V4.1 Flash Benchmark Additions",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",
@@ -19206,6 +19265,27 @@
       ],
       "status": "CONFIRMED",
       "title": "Artificial Analysis Changelog: Claude Opus 5.6 Takes Intelligence Index Lead and New Model Benchmarks Drop",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-changelog-dec-2026-updates": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-dec-2026-updates.jpg",
+      "last_updated": "2026-12-30T02:54:30Z",
+      "post_id": "5570759392312922171",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-benchmark_0157058440.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-c12d26b2d79058258685"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Updates Benchmark Data for DeepSeek V4.1 Flash and Kimi K3.2",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

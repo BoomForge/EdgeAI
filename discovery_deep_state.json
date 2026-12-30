@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-30T10:40:56Z",
+    "at": "2026-12-30T18:07:54Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 9,
-    "queued": 6,
+    "prefiltered": 0,
+    "queued": 3,
     "sources_ok": 15,
-    "too_old": 3,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 344,
+  "runs": 345,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -5916,6 +5916,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/openseo"
     },
+    "5205520226f94cc81acb1f57": {
+      "first_seen": "2026-12-30T18:07:51Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-08413b3be7d86187bef7"
+    },
     "522012f0be89345b7d3fa0f5": {
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "too_old",
@@ -8447,6 +8452,11 @@
       "first_seen": "2026-11-12T19:12:15Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/foxpit"
+    },
+    "739fd312b28ed016a7ea283b": {
+      "first_seen": "2026-12-30T18:07:51Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
     },
     "73a644cbcf6e69cfaaafcf27": {
       "first_seen": "2026-12-10T22:29:29Z",
@@ -11728,6 +11738,11 @@
       "first_seen": "2026-10-31T12:57:54Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/backenly-2"
+    },
+    "a07887f1b8f7b9008cadae03": {
+      "first_seen": "2026-12-30T18:07:51Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-a638b94bc02a920df20e"
     },
     "a080daec9a49e666489de68a": {
       "first_seen": "2026-11-18T00:02:22Z",

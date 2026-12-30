@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-30T10:29:45Z",
+    "at": "2026-12-30T18:00:42Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 12,
+    "queued": 6,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 347,
+  "runs": 348,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -3788,6 +3788,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13051"
     },
+    "2b7869b8cd9e5cf0c61d0f68": {
+      "first_seen": "2026-12-30T18:00:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816"
+    },
     "2b7cd53c26380bca28073f5e": {
       "first_seen": "2026-11-09T23:28:43Z",
       "status": "queued",
@@ -6268,6 +6273,11 @@
       "first_seen": "2026-10-21T16:05:49Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11797"
+    },
+    "471fbea6a7257599397efac5": {
+      "first_seen": "2026-12-30T18:00:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833"
     },
     "4729c439971f438636978224": {
       "first_seen": "2026-12-19T15:30:11Z",
@@ -9987,6 +9997,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12289"
     },
+    "718aac2ec6821ef46020c6ad": {
+      "first_seen": "2026-12-30T18:00:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836"
+    },
     "719562720cae8e5476dec3cf": {
       "first_seen": "2026-11-02T10:42:43Z",
       "status": "queued",
@@ -11975,6 +11990,11 @@
       "status": "queued",
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
+    "894093139abe8422549126e4": {
+      "first_seen": "2026-12-30T18:00:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837"
+    },
     "89446ebd4c1de278005de8dc": {
       "first_seen": "2026-12-22T17:40:23Z",
       "status": "queued",
@@ -12944,6 +12964,11 @@
       "first_seen": "2026-11-23T01:50:14Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12637"
+    },
+    "94450640f36619ac58b59d65": {
+      "first_seen": "2026-12-30T18:00:33Z",
+      "status": "queued",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta"
     },
     "945180e094f8cb96aded8e11": {
       "first_seen": "2026-11-15T23:30:53Z",
@@ -15784,6 +15809,11 @@
       "first_seen": "2026-12-06T20:43:23Z",
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2"
+    },
+    "b4fa6c728545cd4b8000d4a4": {
+      "first_seen": "2026-12-30T18:00:19Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838"
     },
     "b4faf8df08de0fcc37e0f8c0": {
       "first_seen": "2026-11-17T13:40:36Z",

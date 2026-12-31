@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-31T03:50:05Z",
-    "eligible": 68,
-    "evaluated": 3,
+    "at": "2026-12-31T11:40:35Z",
+    "eligible": 69,
+    "evaluated": 5,
     "mode": "live",
-    "new_posts": 1,
-    "publish_actions": 2,
+    "new_posts": 0,
+    "publish_actions": 1,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -3199,6 +3199,20 @@
       "status": "expired",
       "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "2d8d74616a9c3009fef571f0": {
+      "at": "2026-12-31T11:40:28Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-182f5adfe1bdabdc065e"
+    },
     "2d8e70fb45cef7470a5baf36": {
       "at": "2026-10-05T22:35:29Z",
       "bootstrap": false,
@@ -5199,6 +5213,14 @@
       "at": "2026-10-05T22:35:25Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11351"
+    },
+    "465de127f9c138431b6fa2ac": {
+      "at": "2026-12-31T11:40:35Z",
+      "bootstrap": false,
+      "score": 60,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-e95bd8a70dad29ceb15d"
     },
     "466c1914d1235393f2938ece": {
       "at": "2026-11-17T23:59:47Z",
@@ -9259,6 +9281,14 @@
       "story_key": "openrouter-model-rankings-november-2026",
       "url": "https://openrouter.ai/rankings#edgeai-c6f4e184d54bf1bdd56d"
     },
+    "7ee4805519a1b82ba6fa5324": {
+      "at": "2026-12-31T11:40:34Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-c6da59561a9057f9473a"
+    },
     "7f251a2320ab82b5ad20e1f3": {
       "at": "2026-10-07T19:56:51Z",
       "status": "expired",
@@ -10611,6 +10641,11 @@
       "story_key": "openai-singapore-airlines-deployment",
       "url": "https://openai.com/index/singapore-airlines-travel-work"
     },
+    "909dc21a20fcd3ba2f36833e": {
+      "at": "2026-12-31T11:40:20Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-d01d40db6caae9feb2a5"
+    },
     "909ffb9792d19deff7d3fc94": {
       "at": "2026-11-15T20:21:41Z",
       "status": "expired",
@@ -11723,6 +11758,14 @@
       "at": "2026-11-01T23:08:13Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/backenly-2"
+    },
+    "a07887f1b8f7b9008cadae03": {
+      "at": "2026-12-31T11:40:31Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-a638b94bc02a920df20e"
     },
     "a093fd6ae7cfd47de7b70c80": {
       "at": "2026-12-05T13:50:59Z",
@@ -14185,6 +14228,14 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-9b0d0013db1bf8f37984"
     },
+    "c0a15c548cf226b5097c26c6": {
+      "at": "2026-12-31T11:40:22Z",
+      "bootstrap": false,
+      "score": 62,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-dec-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-2665efe12489f865673f"
+    },
     "c107d73a22627786c3dfb1b0": {
       "at": "2026-10-20T12:53:34Z",
       "bootstrap": false,
@@ -15101,6 +15152,11 @@
       "at": "2026-12-20T02:26:11Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13397"
+    },
+    "ce08deb7473f209fe40c2466": {
+      "at": "2026-12-31T11:40:20Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743"
     },
     "ce3bef4c29f308650e3c9973": {
       "at": "2026-10-03T04:47:08Z",
@@ -26008,14 +26064,13 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-27T09:17:28Z",
+      "last_updated": "2026-12-31T11:40:28Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
-      "score": 86,
+      "score": 82,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
-        "https://openrouter.ai/rankings#edgeai-641c413686e30d9463d5",
         "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb",
         "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2",
         "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45",
@@ -26026,10 +26081,11 @@
         "https://openrouter.ai/rankings#edgeai-3582763e29154e83a890",
         "https://openrouter.ai/rankings#edgeai-72425a7878920bea4ff7",
         "https://openrouter.ai/rankings#edgeai-0f10e49f55fb28b999c7",
-        "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1"
+        "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1",
+        "https://openrouter.ai/rankings#edgeai-182f5adfe1bdabdc065e"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Telemetry Update Refreshes Real-World Model Leaderboards and Agent Activity",
+      "title": "OpenRouter Telemetry Data Advances to December 30: DeepSeek Dominance and Emerging Agent Volumes",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

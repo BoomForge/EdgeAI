@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-31T03:55:06Z",
+    "at": "2026-12-31T12:12:39Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 1,
+    "prefiltered": 3,
+    "queued": 4,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 347,
+  "runs": 348,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -1951,6 +1951,11 @@
       "first_seen": "2026-10-06T00:46:20Z",
       "status": "queued",
       "url": "https://www.thedeepview.com/articles/runway-ceo-sees-a-much-bigger-future-for-video-ai?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "1984a142c2f5909fd5915deb": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/murror"
     },
     "198d3da43d0e8fa705bb9c7c": {
       "first_seen": "2026-12-02T17:53:04Z",
@@ -7364,6 +7369,12 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
     },
+    "6377a1a8ac6098e554b9e27e": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/unsloth"
+    },
     "637b19621e90d68905988d73": {
       "first_seen": "2026-10-04T00:34:30Z",
       "status": "queued",
@@ -10483,6 +10494,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/inread-app"
     },
+    "8e6bb8000e107c3b1e8c620c": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "status": "queued",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-4ed4610a75cb6144eda7"
+    },
     "8e7d3015a31c5e72d55de790": {
       "first_seen": "2026-11-22T08:54:10Z",
       "status": "too_old",
@@ -11461,6 +11477,11 @@
       "first_seen": "2026-12-07T16:25:24Z",
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
+    },
+    "9c34bdf501028f6fe32ee925": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl"
     },
     "9c589f61789715c0571fcf74": {
       "first_seen": "2026-10-04T17:06:51Z",
@@ -14094,6 +14115,12 @@
       "status": "queued",
       "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
     },
+    "c119f7a17771a6c0dd188551": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/blood-dav"
+    },
     "c120cab78df424d9f339ff6c": {
       "first_seen": "2026-12-03T19:29:17Z",
       "status": "queued",
@@ -14140,6 +14167,11 @@
       "first_seen": "2026-11-11T15:31:28Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/stiro"
+    },
+    "c1ab711002a747b0d0ad209f": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/0security"
     },
     "c21a731587b9df7d6cdf942e": {
       "first_seen": "2026-10-20T10:21:00Z",
@@ -16441,6 +16473,11 @@
       "status": "queued",
       "url": "https://www.producthunt.com/products/ploid"
     },
+    "e2a4a368eb0b74c549d34905": {
+      "first_seen": "2026-12-31T12:12:37Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-6cea94114ee7c4266a29"
+    },
     "e2abf4ccdcb3c7472d4b096b": {
       "first_seen": "2026-10-30T09:55:37Z",
       "search_score": 0,
@@ -16705,6 +16742,12 @@
       "first_seen": "2026-12-22T14:56:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/gainflow-2"
+    },
+    "e6acacdcf7217e85527dfcaa": {
+      "first_seen": "2026-12-31T12:12:36Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/meta"
     },
     "e6d250947032efc40b7f590a": {
       "first_seen": "2026-11-02T09:24:17Z",

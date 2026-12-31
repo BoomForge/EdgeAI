@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-30T23:38:17Z",
+    "at": "2026-12-31T03:55:06Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 5,
+    "queued": 1,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 346,
+  "runs": 347,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -14072,6 +14072,11 @@
       "first_seen": "2026-10-05T18:53:48Z",
       "status": "too_old",
       "url": "https://simonwillison.net/2026/Sep/28/llm-anthropic/"
+    },
+    "c0a15c548cf226b5097c26c6": {
+      "first_seen": "2026-12-31T03:55:04Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-2665efe12489f865673f"
     },
     "c0b75236fb2cd6d0ba392470": {
       "first_seen": "2026-12-24T15:09:08Z",

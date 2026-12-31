@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-30T02:54:41Z",
-    "eligible": 46,
-    "evaluated": 2,
+    "at": "2026-12-31T03:50:05Z",
+    "eligible": 68,
+    "evaluated": 3,
     "mode": "live",
     "new_posts": 1,
     "publish_actions": 2,
@@ -5015,6 +5015,11 @@
       "status": "expired",
       "url": "https://openai.com/index/gpt-ada-physics"
     },
+    "447b87e5e785ae3e965bd87c": {
+      "at": "2026-12-31T03:49:45Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    },
     "448642162e6fe9205f02e67f": {
       "at": "2026-12-13T15:56:36Z",
       "status": "expired",
@@ -5175,6 +5180,20 @@
       "at": "2026-11-26T03:13:16Z",
       "status": "expired",
       "url": "https://community.openai.com/t/gpt-live-1-1-has-arrived-in-the-api/1418537?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "4639a11351bc901847f8c1a2": {
+      "at": "2026-12-31T03:50:05Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "artificial-analysis-changelog-december-2026-updates",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-b1adb4e03670d88d6744"
     },
     "4651fd8a89a23438c2bcbae7": {
       "at": "2026-10-05T22:35:25Z",
@@ -5979,6 +5998,14 @@
       "story_key": "llamacpp-b11555-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11555"
     },
+    "5205520226f94cc81acb1f57": {
+      "at": "2026-12-31T03:49:57Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "artificial-analysis-changelog-december-2026",
+      "url": "https://artificialanalysis.ai/changelog#edgeai-08413b3be7d86187bef7"
+    },
     "5226e12e1f5077abad9f7ddc": {
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
@@ -6555,6 +6582,11 @@
       "at": "2026-12-04T07:50:26Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Nov/30/week-progress/"
+    },
+    "58cf9baac8631fedf2982851": {
+      "at": "2026-12-31T03:49:45Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
     },
     "58da586369f33999eb920dc2": {
       "at": "2026-11-19T12:56:27Z",
@@ -8619,6 +8651,20 @@
       "status": "ignored",
       "story_key": "llama-cpp-b11977-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11977"
+    },
+    "760c9cd4dac32483509edc5e": {
+      "at": "2026-12-31T03:49:57Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "artificial-analysis-changelog-december-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-78a7f8452cd5c215923a"
     },
     "7613bbebfcfc0377de3b6fb6": {
       "at": "2026-10-19T23:52:39Z",
@@ -19296,10 +19342,10 @@
     "artificial-analysis-changelog-december-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-december-2026.jpg",
-      "last_updated": "2026-12-24T22:13:30Z",
+      "last_updated": "2026-12-31T03:49:57Z",
       "post_id": "8531574047647320677",
       "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-benchmark.html",
-      "score": 92,
+      "score": 82,
       "source_image_source": "Artificial Analysis Changelog",
       "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
       "source_urls": [
@@ -19308,10 +19354,32 @@
         "https://artificialanalysis.ai/changelog#edgeai-a8b9518df5f6d7dcf46d",
         "https://artificialanalysis.ai/changelog#edgeai-5e208807dced0226563e",
         "https://artificialanalysis.ai/changelog#edgeai-a86fbe818f1a3f680e2f",
-        "https://artificialanalysis.ai/changelog#edgeai-fe3fa61f7fa3174980fb"
+        "https://artificialanalysis.ai/changelog#edgeai-fe3fa61f7fa3174980fb",
+        "https://artificialanalysis.ai/changelog#edgeai-78a7f8452cd5c215923a"
       ],
       "status": "CONFIRMED",
-      "title": "Artificial Analysis Changelog Expands With Claude Opus 5.6, Kimi K3.2 Flash, and DeepRSI v1.1 Agent Benchmarks",
+      "title": "Artificial Analysis Expands Changelog With Xing4.1-Flash and Multi-Provider Inference Telemetry",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
+    "artificial-analysis-changelog-december-2026-updates": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-changelog-december-2026-updates.jpg",
+      "last_updated": "2026-12-31T03:50:05Z",
+      "post_id": "2060366064665922789",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/artificial-analysis-updates-benchmark_02001525348.html",
+      "score": 82,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-b1adb4e03670d88d6744"
+      ],
+      "status": "CONFIRMED",
+      "title": "Artificial Analysis Updates Benchmark Changelog with Kimi K3.2 Flash and DeepSeek V4.1 Flash Evaluations",
       "trust": {
         "label": "Verified",
         "reason": "Confirmed information from a high-authority source with directly traceable source material.",

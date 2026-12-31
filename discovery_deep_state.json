@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2026-12-31T12:12:39Z",
+    "at": "2026-12-31T20:04:41Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
-    "queued": 4,
+    "prefiltered": 0,
+    "queued": 1,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 348,
+  "runs": 349,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -12839,6 +12839,11 @@
       "first_seen": "2026-12-16T23:25:32Z",
       "status": "queued",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "af115801fcbaf27936b5aadb": {
+      "first_seen": "2026-12-31T20:04:37Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-a34725aed534ac1f52d5"
     },
     "af2f8bd7027a8fb680dee2c9": {
       "first_seen": "2026-12-14T15:34:15Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-01T16:55:32Z",
+    "at": "2027-01-01T22:37:05Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 6,
+    "queued": 5,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 355,
+  "runs": 356,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1878,6 +1878,11 @@
       "first_seen": "2026-12-09T23:12:29Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.12073"
+    },
+    "153133114eb2330640155439": {
+      "first_seen": "2027-01-01T22:36:46Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888"
     },
     "15357dea264946c4320893e6": {
       "first_seen": "2026-12-31T03:52:28Z",
@@ -5571,6 +5576,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11844"
     },
+    "3fab62490b14080a52fad9dd": {
+      "first_seen": "2027-01-01T22:36:46Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887"
+    },
     "3fb841e489d51fc4f16a7c50": {
       "first_seen": "2026-10-16T10:06:04Z",
       "status": "queued",
@@ -7306,6 +7316,11 @@
       "first_seen": "2026-10-19T21:22:39Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/co-create-slides-videos/"
+    },
+    "526f407c9f8bb890d40199ef": {
+      "first_seen": "2027-01-01T22:36:46Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893"
     },
     "52a99d3301da8910d2827b80": {
       "first_seen": "2026-11-09T05:25:55Z",
@@ -13115,6 +13130,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12873"
     },
+    "94aa0f96da47d66035909255": {
+      "first_seen": "2027-01-01T22:36:46Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895"
+    },
     "94ab57a0838c6b3a0041062e": {
       "first_seen": "2026-12-19T04:29:36Z",
       "status": "queued",
@@ -17657,6 +17677,11 @@
       "first_seen": "2026-12-20T12:51:33Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545"
+    },
+    "c839d1f2c0cf9b3f377337cd": {
+      "first_seen": "2027-01-01T22:36:46Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894"
     },
     "c846db63557ef4510d606f6f": {
       "first_seen": "2026-12-11T21:24:10Z",

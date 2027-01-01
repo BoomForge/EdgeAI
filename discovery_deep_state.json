@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-01T08:46:58Z",
+    "at": "2027-01-01T16:57:20Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 10,
-    "queued": 12,
+    "prefiltered": 2,
+    "queued": 1,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 351,
+  "runs": 352,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -1093,6 +1093,12 @@
       "first_seen": "2026-11-05T03:46:59Z",
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-3277b007c832cbacb9e7"
+    },
+    "0eca9f690454fd5d79bbac15": {
+      "first_seen": "2027-01-01T16:57:16Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/blober-io"
     },
     "0edbd5169923e16e0314eaab": {
       "first_seen": "2026-12-12T21:06:04Z",
@@ -9850,6 +9856,11 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-afaacdc0c3dfe629b399"
     },
+    "84957e2d988abb28b9807538": {
+      "first_seen": "2027-01-01T16:57:17Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-33275de0944ff7d7cb0e"
+    },
     "84b82e8e37ab7e8246aff884": {
       "first_seen": "2026-11-29T13:16:00Z",
       "status": "queued",
@@ -10667,6 +10678,12 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/dev-null"
+    },
+    "8fb548874904109525b9e975": {
+      "first_seen": "2027-01-01T16:57:16Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/devrevenue"
     },
     "8fbbc27028afdfad518c4152": {
       "first_seen": "2026-11-03T01:51:09Z",

@@ -77,12 +77,12 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2026-12-31T11:40:35Z",
-    "eligible": 69,
-    "evaluated": 5,
+    "at": "2027-01-01T00:24:12Z",
+    "eligible": 66,
+    "evaluated": 2,
     "mode": "live",
-    "new_posts": 0,
-    "publish_actions": 1,
+    "new_posts": 2,
+    "publish_actions": 2,
     "quota_paused": false
   },
   "last_visual_backfill": {
@@ -4286,6 +4286,11 @@
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2106175254771253491"
     },
+    "3c129b1fde0493bc6cd2d891": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755"
+    },
     "3c12ff714ab5ec5eda4a3ae8": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -4772,6 +4777,11 @@
       "at": "2026-10-05T01:11:35Z",
       "status": "expired",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1-rc2"
+    },
+    "4124b558bfaeedd2caf35224": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13751"
     },
     "412df65e7b24d865b4cf81f1": {
       "at": "2026-12-27T20:53:08Z",
@@ -5481,6 +5491,11 @@
       "at": "2026-12-14T06:22:26Z",
       "status": "expired",
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+    },
+    "4afafd9c955d6a2795c220bd": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759"
     },
     "4b22d7e89d4e656fa2874416": {
       "at": "2026-10-03T14:57:16Z",
@@ -8822,6 +8837,11 @@
       },
       "url": "https://simonwillison.net/2026/Oct/15/anthropic-tells-investors/"
     },
+    "783fb6ea95cb191b3a553e21": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758"
+    },
     "7840708cbbbcc4d6b9275976": {
       "at": "2026-12-19T23:36:29Z",
       "status": "expired",
@@ -10483,6 +10503,20 @@
       },
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
     },
+    "8e6bb8000e107c3b1e8c620c": {
+      "at": "2027-01-01T00:24:08Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "grok-5-artificial-analysis-intelligence-index-dec-2026",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-4ed4610a75cb6144eda7"
+    },
     "8ea075c86dbcdcf840cab883": {
       "at": "2026-11-07T06:23:46Z",
       "status": "expired",
@@ -11293,6 +11327,11 @@
       },
       "url": "https://artificialanalysis.ai/changelog#edgeai-ba5da31894d649b1a5ee"
     },
+    "9a31239154e6db66db486691": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791"
+    },
     "9a5bcb800c8150e5256bb970": {
       "at": "2026-10-21T00:10:39Z",
       "bootstrap": false,
@@ -11493,6 +11532,20 @@
       "at": "2026-12-19T13:09:35Z",
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2132923802677907762"
+    },
+    "9dc4a98bb97b909ecc81ef4b": {
+      "at": "2027-01-01T00:24:12Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "llama-cpp-v1-3-0-release",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 88,
+        "source": "llama.cpp Releases"
+      },
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
     },
     "9dc988c26293515c48d2055e": {
       "at": "2026-11-26T03:13:16Z",
@@ -12266,6 +12319,11 @@
       "at": "2026-12-24T22:13:15Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576"
+    },
+    "a5a63b8883c49bde416968ac": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-baffb1fca2ddbb9debba"
     },
     "a5a97d006e75101f0a4a4922": {
       "at": "2026-10-29T09:51:42Z",
@@ -15022,6 +15080,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11349"
     },
+    "cbd83ff49b3c0cf610a983c2": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753"
+    },
     "cbd90d17f4653b8f0ba27489": {
       "at": "2026-10-05T15:56:52Z",
       "status": "expired",
@@ -16015,6 +16078,11 @@
       "story_key": "llamacpp-b11998-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11998"
     },
+    "d94147547d8782dd98da2e94": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789"
+    },
     "d948735545c20cf3072195db": {
       "at": "2026-10-30T07:33:37Z",
       "bootstrap": false,
@@ -16148,6 +16216,11 @@
       "at": "2026-11-27T14:09:59Z",
       "status": "expired",
       "url": "https://openai.com/index/introducing-shirudo/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "db0ca123f6c11af6e1526a88": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13752"
     },
     "db0dc8bb8f48915592025c28": {
       "at": "2026-12-17T19:12:22Z",
@@ -16616,6 +16689,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13691"
     },
+    "e12edf2c8831de5959060d55": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762"
+    },
     "e1452c59bed1e522d200ce3a": {
       "at": "2026-11-22T22:09:24Z",
       "status": "expired",
@@ -16655,6 +16733,11 @@
       "status": "ignored",
       "story_key": "nous-research-social-chatter",
       "url": "https://x.com/NousResearch/status/2110438287399698522"
+    },
+    "e23fa3292e357766d4517ef6": {
+      "at": "2027-01-01T00:24:03Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773"
     },
     "e2408a3ff031371f89e5aa4f": {
       "at": "2026-12-15T02:27:17Z",
@@ -21718,6 +21801,27 @@
         "source": "OpenAI News"
       }
     },
+    "grok-5-artificial-analysis-intelligence-index-dec-2026": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/grok-5-artificial-analysis-intelligence-index-dec-2026.jpg",
+      "last_updated": "2027-01-01T00:24:08Z",
+      "post_id": "4311570167446948001",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/grok-5-scores-60-on-artificial-analysis.html",
+      "score": 88,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-4ed4610a75cb6144eda7"
+      ],
+      "status": "CONFIRMED",
+      "title": "Grok 5 Scores 60 on the Artificial Analysis Intelligence Index",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
     "higgsfield-gpt6-astra-video-10-minutes": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/higgsfield-gpt6-astra-video-10-minutes.jpg",
@@ -22349,6 +22453,27 @@
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
         "score": 86,
+        "source": "llama.cpp Releases"
+      }
+    },
+    "llama-cpp-v1-3-0-release": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/llama-cpp-v1-3-0-release.png",
+      "last_updated": "2027-01-01T00:24:12Z",
+      "post_id": "684007886226159648",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/llamacpp-v130-released-with-moe-disk.html",
+      "score": 92,
+      "source_image_source": "llama.cpp Releases",
+      "source_image_url": "https://opengraph.githubassets.com/d272352f4f8e4680d015df9d5f8b3ae1530a65c624c00324e01017c54853ef45/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "source_urls": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0"
+      ],
+      "status": "CONFIRMED",
+      "title": "llama.cpp v1.3.0 Released with MoE Disk Caching, BF16 Activations, and Expanded Model Support",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 88,
         "source": "llama.cpp Releases"
       }
     },

@@ -77,11 +77,11 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2027-01-01T00:24:12Z",
-    "eligible": 66,
-    "evaluated": 2,
+    "at": "2027-01-01T07:27:59Z",
+    "eligible": 73,
+    "evaluated": 3,
     "mode": "live",
-    "new_posts": 2,
+    "new_posts": 1,
     "publish_actions": 2,
     "quota_paused": false
   },
@@ -2924,6 +2924,11 @@
       "status": "expired",
       "url": "https://www.producthunt.com/products/zus-2"
     },
+    "2937185a6a075f84815676c0": {
+      "at": "2027-01-01T07:27:47Z",
+      "status": "expired",
+      "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic?utm_source=futuretools.io&utm_medium=newspage"
+    },
     "293d47966afcddeabb5541fb": {
       "at": "2026-11-16T16:16:36Z",
       "bootstrap": false,
@@ -2962,6 +2967,14 @@
       "at": "2026-12-27T16:28:47Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688"
+    },
+    "29a35698217f0b110ae83e78": {
+      "at": "2027-01-01T07:27:54Z",
+      "bootstrap": false,
+      "score": 68,
+      "status": "ignored",
+      "story_key": "openrouter-rankings-update-december-2026",
+      "url": "https://openrouter.ai/rankings#edgeai-53a786f42e66ed5c0f30"
     },
     "2a095791e12a8566198b0285": {
       "at": "2026-10-15T20:18:52Z",
@@ -5436,6 +5449,11 @@
       "status": "expired",
       "url": "https://microsoft.ai/news/introducing-mai-licensed-weights/?utm_source=futuretools.io&utm_medium=newspage"
     },
+    "4a27d379657eb5429819357e": {
+      "at": "2027-01-01T07:27:47Z",
+      "status": "expired",
+      "url": "https://github.com/huggingface/diffusers/releases/tag/v0.44.0"
+    },
     "4a32d2fe895871688c404872": {
       "at": "2026-10-31T15:17:24Z",
       "bootstrap": false,
@@ -5687,6 +5705,11 @@
       "status": "ignored",
       "story_key": "llamacpp-b11812-release",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11812"
+    },
+    "4d9a3d609eb21f5edd9896a9": {
+      "at": "2027-01-01T07:27:47Z",
+      "status": "expired",
+      "url": "https://openrouter.ai/rankings#edgeai-018bbcaa374c80e0ead8"
     },
     "4daaf12faf959d5353bbf40c": {
       "at": "2026-12-01T11:43:27Z",
@@ -6834,6 +6857,20 @@
       "status": "ignored",
       "story_key": "openai-customer-story-abundance-wealth-counselors",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    "5be7193a2fce233e0974a868": {
+      "at": "2027-01-01T07:27:52Z",
+      "bootstrap": false,
+      "score": 92,
+      "status": "published",
+      "story_key": "artificial-analysis-grok-5-intelligence-index-evaluation",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      },
+      "url": "https://artificialanalysis.ai/changelog#edgeai-bc25fc866a7b5f8414f8"
     },
     "5bff97097bcbb0d091187f44": {
       "at": "2026-11-23T11:21:00Z",
@@ -13048,6 +13085,20 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11387"
     },
+    "af115801fcbaf27936b5aadb": {
+      "at": "2027-01-01T07:27:59Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "updated",
+      "story_key": "openrouter-rankings-dec-2026",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-a34725aed534ac1f52d5"
+    },
     "af12aa70388a5d91d6384b0a": {
       "at": "2026-11-15T07:48:11Z",
       "status": "expired",
@@ -13365,6 +13416,11 @@
       "at": "2026-12-03T11:56:24Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858"
+    },
+    "b4120cc28bead7fa7b71c073": {
+      "at": "2027-01-01T07:27:47Z",
+      "status": "expired",
+      "url": "https://x.com/NousResearch/status/2137610298194338241"
     },
     "b43ef08ac3ed4f7af6f4fa4f": {
       "at": "2026-11-19T21:27:15Z",
@@ -20275,6 +20331,27 @@
         "source": "Artificial Analysis Changelog"
       }
     },
+    "artificial-analysis-grok-5-intelligence-index-evaluation": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-grok-5-intelligence-index-evaluation.jpg",
+      "last_updated": "2027-01-01T07:27:52Z",
+      "post_id": "5090981696068457745",
+      "post_url": "https://edgeainews.blogspot.com/2026/12/grok-5-scores-60-on-artificial-analysis_01804757486.html",
+      "score": 92,
+      "source_image_source": "Artificial Analysis Changelog",
+      "source_image_url": "https://artificialanalysis.ai/opengraph-image.png?opengraph-image.1ysagso6hjaf_.png",
+      "source_urls": [
+        "https://artificialanalysis.ai/changelog#edgeai-bc25fc866a7b5f8414f8"
+      ],
+      "status": "CONFIRMED",
+      "title": "Grok 5 Scores 60 on Artificial Analysis Intelligence Index, Landing Just Behind Anthropic and OpenAI",
+      "trust": {
+        "label": "Verified",
+        "reason": "Confirmed information from a high-authority source with directly traceable source material.",
+        "score": 96,
+        "source": "Artificial Analysis Changelog"
+      }
+    },
     "artificial-analysis-intelligence-index-v5": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/artificial-analysis-intelligence-index-v5.jpg",
@@ -26189,14 +26266,13 @@
     "openrouter-rankings-dec-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-dec-2026.jpg",
-      "last_updated": "2026-12-31T11:40:28Z",
+      "last_updated": "2027-01-01T07:27:59Z",
       "post_id": "6171654404107103312",
       "post_url": "https://edgeainews.blogspot.com/2026/12/openrouter-rankings-highlight-deepseek.html",
       "score": 82,
       "source_image_source": "OpenRouter Rankings",
       "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
       "source_urls": [
-        "https://openrouter.ai/rankings#edgeai-6b7baad90a567fc974fb",
         "https://openrouter.ai/rankings#edgeai-fd7ddaf0a6226cb53fd2",
         "https://openrouter.ai/rankings#edgeai-7e8654ed1edf98baed45",
         "https://openrouter.ai/rankings#edgeai-fe390dfb768bd31f69d4",
@@ -26207,10 +26283,11 @@
         "https://openrouter.ai/rankings#edgeai-72425a7878920bea4ff7",
         "https://openrouter.ai/rankings#edgeai-0f10e49f55fb28b999c7",
         "https://openrouter.ai/rankings#edgeai-de2567fc4cfd2e25b0e1",
-        "https://openrouter.ai/rankings#edgeai-182f5adfe1bdabdc065e"
+        "https://openrouter.ai/rankings#edgeai-182f5adfe1bdabdc065e",
+        "https://openrouter.ai/rankings#edgeai-a34725aed534ac1f52d5"
       ],
       "status": "CONFIRMED",
-      "title": "OpenRouter Telemetry Data Advances to December 30: DeepSeek Dominance and Emerging Agent Volumes",
+      "title": "OpenRouter Telemetry Refreshed Through December 31: DeepSeek Maintains 40% Share as Agent Traffic Evolves",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

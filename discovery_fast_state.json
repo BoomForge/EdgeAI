@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-01T01:17:01Z",
+    "at": "2027-01-01T08:33:18Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 1,
+    "queued": 3,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 353,
+  "runs": 354,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -508,6 +508,11 @@
       "first_seen": "2026-10-21T05:49:01Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.26935"
+    },
+    "065d68d617c0441da49d0722": {
+      "first_seen": "2027-01-01T08:32:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880"
     },
     "06617ae742f7cff7ed3d455b": {
       "first_seen": "2026-11-10T13:19:12Z",
@@ -14228,6 +14233,11 @@
       "status": "queued",
       "url": "https://github.com/browser-use/browser-use/releases/tag/0.13.14"
     },
+    "a1a6ef7f33c5ce6ef20deb10": {
+      "first_seen": "2027-01-01T08:32:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879"
+    },
     "a1c4ce12170e4f18f3a7e401": {
       "first_seen": "2026-11-13T15:30:17Z",
       "status": "queued",
@@ -19811,6 +19821,11 @@
       "first_seen": "2026-12-04T16:43:16Z",
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1"
+    },
+    "e06a1ed07345fa0b85ccaa59": {
+      "first_seen": "2027-01-01T08:32:59Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877"
     },
     "e06c35c47b24413c7cd65f55": {
       "first_seen": "2026-11-02T10:42:43Z",

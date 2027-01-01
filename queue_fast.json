@@ -1878,20 +1878,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "59a3bc9939b05d6be576fd5b",
-      "discovered_at": "2026-12-18T20:23:47Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "search_score": 7,
-      "source_name": "OpenAI News",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "4fab33da78714cc20d4d123f",
       "discovered_at": "2026-12-24T02:18:12Z",
       "kind": "official",
@@ -1945,20 +1931,6 @@
       "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
       "title": "The next generation of game development",
       "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "88243b2551bd3a7bd598ae39",
-      "discovered_at": "2026-12-18T20:23:47Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "search_score": 3,
-      "source_name": "OpenAI News",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
       "bootstrap": false,
@@ -2099,34 +2071,6 @@
       "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup without a visible GPU by @jaingaurav in #20777 integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs by @jaingaurav in #20778 Fix macOS installer app launch path by @BeauDevCode in #16640 agent: add native agent runtime to Ollama by @ParthSareen in #20443 cmd: save and load chats as JSON in ollama run -x by @ParthSareen in #20819 integration: use the default temperature for Qwen 3.5 2B chat tests by @jaingaurav in #20784 cmd: improve input, rendering, and text selection in ollama run -x by @ParthSareen in #20860 cmd: handle split escape sequences and unify permission colors in ollama run -x by @ParthSareen in #20863 ci: skip standalone macOS MLX tests for isolated CLI changes by @ParthSareen in #20861 parsers: rewrite Muse Glimmer tool calling by @jmorganca in #20855 New Contributors @BeauDevCode made their first contribution in #16640 Full Changelog : v0.40.25...v0.40.26-rc0",
       "title": "v0.40.26",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "efb8eae1a318c68d6f5df4ea",
-      "discovered_at": "2026-12-18T09:16:57Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-18T06:35:52Z",
-      "search_score": 20,
-      "source_name": "Ollama Releases",
-      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by @jaingaurav in #20597 Fixed a crash when loading Qwen4 with a draft model on Apple silicon by @jaingaurav in #20592 Better memory tracking on macOS by @Lanqiao-Luca in #19897 Updated dependencies by @pdevine in #20635 New Contributors @Sampsonyu made their first contribution in #20564 @Lanqiao-Luca made their first contribution in #19897 @jayd609 made their first contribution in #20606 Full Changelog : v0.40.23...v0.40.24-rc0",
-      "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "4603ecd0bfff99931944d62c",
-      "discovered_at": "2026-12-18T02:43:54Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-18T02:19:08Z",
-      "search_score": 20,
-      "source_name": "Ollama Releases",
-      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by @jaingaurav in #20597 Fixed a crash when loading Qwen4 with a draft model on Apple silicon by @jaingaurav in #20592 Better memory tracking on macOS by @Lanqiao-Luca in #19897 Updated dependencies by @pdevine in #20635 New Contributors @Sampsonyu made their first contribution in #20564 @Lanqiao-Luca made their first contribution in #19897 @jayd609 made their first contribution in #20606 Full Changelog : v0.40.23...v0.40.24-rc0",
-      "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2"
     },
     {
       "bootstrap": false,
@@ -3292,6 +3236,48 @@
     },
     {
       "bootstrap": false,
+      "candidate_id": "065d68d617c0441da49d0722",
+      "discovered_at": "2027-01-01T08:32:59Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2027-01-01T04:22:57Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer ( #36357 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89661208 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13880",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "a1a6ef7f33c5ce6ef20deb10",
+      "discovered_at": "2027-01-01T08:32:59Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2027-01-01T03:16:01Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "llama : graph arenas per topology, with schedulers that share the compute buffers ( #31156 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89646699 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13879",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "e06a1ed07345fa0b85ccaa59",
+      "discovered_at": "2027-01-01T08:32:59Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2027-01-01T02:56:30Z",
+      "search_score": 5,
+      "source_name": "llama.cpp Releases",
+      "summary": "opencl : speed up flash attention decode for GQA 2 at head size 128 ( #36408 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89641773 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
+      "title": "b13877",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877"
+    },
+    {
+      "bootstrap": false,
       "candidate_id": "1378b067cb8ffc39130e5188",
       "discovered_at": "2026-12-31T19:43:27Z",
       "kind": "local-ai",
@@ -3432,6 +3418,6 @@
     }
   ],
   "lane": "fast",
-  "updated_at": "2027-01-01T01:17:01Z",
+  "updated_at": "2027-01-01T08:33:18Z",
   "version": 2
 }

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-01T08:33:18Z",
+    "at": "2027-01-01T16:55:32Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 3,
+    "queued": 6,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 354,
+  "runs": 355,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -765,6 +765,11 @@
       "first_seen": "2026-11-23T01:50:14Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12641"
+    },
+    "09d8bdcbe847ae0c65fce26c": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885"
     },
     "09e3cea0c582801caee061be": {
       "first_seen": "2026-11-05T05:50:06Z",
@@ -11132,6 +11137,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.30202"
     },
+    "7e88c5ac34487433bf50e1f0": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883"
+    },
     "7e9f6ea02fca1b321ce5f82a": {
       "first_seen": "2026-10-16T05:36:29Z",
       "status": "queued",
@@ -13310,6 +13320,11 @@
       "first_seen": "2026-12-16T00:31:54Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.19048"
+    },
+    "978021fe361561c02a0b7c24": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884"
     },
     "9784aac284dd1724fc5dfc86": {
       "first_seen": "2026-10-16T05:36:29Z",
@@ -16287,6 +16302,11 @@
       "first_seen": "2026-11-13T00:34:00Z",
       "status": "queued",
       "url": "https://openai.com/business/customer-stories/gondola"
+    },
+    "b986add1664ebc08da6c37e1": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3"
     },
     "b990a68596d169ce145bc80f": {
       "first_seen": "2026-12-11T21:24:10Z",
@@ -19386,6 +19406,11 @@
       "status": "queued",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta"
     },
+    "dbd8a41583c19366b733ea8f": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886"
+    },
     "dbe76cd2643cea628620f51d": {
       "first_seen": "2026-10-24T04:26:18Z",
       "status": "queued",
@@ -19856,6 +19881,11 @@
       "first_seen": "2026-11-20T17:17:29Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12584"
+    },
+    "e0ce5f5004a80acc54a33c86": {
+      "first_seen": "2027-01-01T16:55:07Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882"
     },
     "e0d4b82416426b396cc979b1": {
       "first_seen": "2026-10-29T04:59:20Z",

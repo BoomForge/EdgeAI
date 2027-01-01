@@ -1836,20 +1836,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "30bc467cf00aa22895aa281c",
-      "discovered_at": "2026-12-18T23:53:11Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "search_score": 14,
-      "source_name": "OpenAI News",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "7bcfd617ed679f324479c874",
       "discovered_at": "2026-12-21T22:13:42Z",
       "kind": "official",
@@ -2018,20 +2004,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "5bd559d3620895a8d14f1b8d",
-      "discovered_at": "2026-12-19T04:29:28Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "search_score": 1,
-      "source_name": "OpenAI News",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "8d12fe1fc95325c9ac779a82",
       "discovered_at": "2026-12-22T03:22:54Z",
       "kind": "official",
@@ -2043,34 +2015,6 @@
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "d83a856607b58afde171dc27",
-      "discovered_at": "2026-12-18T20:23:47Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "cafa28babd98a68fd2cb6f83",
-      "discovered_at": "2026-12-18T23:53:11Z",
-      "kind": "official",
-      "lane": "fast",
-      "priority": 1,
-      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
-      "search_score": 0,
-      "source_name": "OpenAI News",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo"
     },
     {
       "bootstrap": false,
@@ -2228,20 +2172,6 @@
     },
     {
       "bootstrap": false,
-      "candidate_id": "80fcf795a4d49beecca313b4",
-      "discovered_at": "2026-12-18T02:43:53Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-17T23:34:08Z",
-      "search_score": 15,
-      "source_name": "llama.cpp Releases",
-      "summary": "app: llama serve now uses service mode nits from 34328 nits: shorter msg app: llama serve waits for the unload on Ctrl+C app, server: llama serve holds its model through the log stream Proposal on top of the service mode, to discuss; revert if it does not fit. A terminal now holds its model through the log stream it follows (GET /service/logs?follow=1&lease=1). When the last stream of a model closes, whatever the reason (Ctrl+C, SIGHUP, kill -9, lost SSH session), the service unloads it, so a model is never left running without a terminal and llama serve needs no signal handling beyond closing the stream. A service started by llama serve stops when no terminal holds a model anymore, so it lives as long as the terminals that use it. A service started with llama service start keeps running as before. llama serve passes its router options (--port, --host, --api-key, --agent, --tools, CORS, UI, models list) to the service it starts, and refuses when the running service uses other values. It warns when the llama binary changed since the service started. A second llama serve of a running model attaches to it instead of failing. A model that its last terminal just released is started again once it is gone, and the service does not stop while a spawn is in flight. app: llama serve keeps preset repos on the router -hf naming a preset repo made the service spawn a child that loaded an empty model and exited. llama serve now checks the repo first, as llama-server does, and runs the router with the presets of the repo. The check costs one HF API call, only for -hf without a tag. app, server: slim down the llama serve lease proposal Ctrl+C now only prints a line and exits: closing the log stream ends the lease, so the client needs no way to stop the stream from another thread. Drop the attach to a running model and the release tracking it needed, a second llama serve of a running model fails with already running as before. Drop the warning about a llama binary changed since the service started, it belongs to the service itself and is out of the scope of this PR. The refusal of other router options fits on one line. app, server: clearer messages from llama serve llama serve prints that the model is loading, and gives the address and the Ctrl+C hint once the router reports it loaded, so a model that fails to load ends with a load error instead of a ready message. When the service cannot start because its port is taken, the bind error is read from the part of service.log written by this start and printed with a hint about --port. A model unloaded to make room is no longer reported as an error: /models now marks it evicted in its status, and llama serve exits with 0 and says that the next request starts it again. app: llama serve takes the model from env, shows downloads A model given only by env (LLAMA_ARG_HF_REPO and the like) took the legacy path. llama serve now moves these variables to its args, so the model goes through the service like one on the command line, and removes them from its env, so a service it starts does not see a model. While the model loads, llama serve prints the download progress that the router already gets from the child in /models: one updated line in a terminal, every 10% otherwise. server: route unnamed requests to the only llama serve model A client that sends no model name, or a placeholder like gpt-4o or default, got a 400 from llama serve, while llama-server single model accepts any name. When exactly one model started by llama serve is running, the router now sends such a request to it; an exact name still wins, and with two or more spawned models the strict rule stays. Update test_service.py: a request without a model or with a placeholder reaches the only spawned model, and test_llama_serve_through_service follows the new llama serve messages and the service that stops with its last terminal. server: keep the service after its last llama serve The service keeps running however it was started, as with llama service start, and is stopped with llama service stop. The lease stays: a model is still unloaded when its last terminal goes away. Drop the auto-stop of a service started by llama serve, with the LLAMA_SERVICE_AUTO marker, the auto_stop status field and the lease counters it needed. test_llama_serve_through_service expects the service to keep running after Ctrl+C again, and waits for the model to be unloaded since the service does it on its side. Revert the routing of unnamed requests to the llama serve model A request without a model name, or with a name that no model has, gets an error again, as the router answers everywhere else. A client that always sends the same name can reach the model through --alias. test_service_spawn_with_args expects the 400 again; the fix of test_llama_serve_through_service for the new llama serve messages stays. app: llama update warns about a running llama service The service keeps the binary it started with, while the models it starts after the update run the new one. After a successful update, llama update now says that a service is still running the previous version and that llama service restart picks up the new one. app, server: print the service URL as the server logs it service.json records the URL of the first TCP listener instead of the raw host, and llama serve and llama service print it as is. The scheme and the IPv6 brackets now come from the HTTP server, and so does the localhost name it prints since #34847 , so the link opens the UI on the same origin as the one printed by llama-server. app, server: fix llama serve racing with a starting service server_service_running() probes the service mutex by taking it, so two terminals probing at the same time saw each other as a running service, and a probe could make a starting service give up. Retry before telling that the mutex is held by a service. llama serve and llama service start now share one wait: the service is up when it answers with the pid of service.json, which also ignores the file left by a crashed service. app: llama serve accepts the address the service already uses llama serve -hf X --port 9931 was refused by a service running on the default port, as its args do not name it. Ask the service for its host and port when its args leave them to the defaults or to the env. app: llama serve -hf X --help does not start the service The options that print something and exit (--help, --version, --cache-list, --completion-bash, --list-devices) were sent to the service with the model, which failed to load. Leave them to the server, as llama serve does without a model. docs: update llama serve and the service server: check llama serve options against the running router settings server: document service mode and the socket API server: check API keys from the environment against the running service server: run llama serve tests on Windows and Linux CI server: wait for service.log to close on Windows before test cleanup Co-authored-by: Pascal admin@serveurperso.com",
-      "title": "b13446: app: llama serve now uses service mode (#34350)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446"
-    },
-    {
-      "bootstrap": false,
       "candidate_id": "ef6d24433fd1899acf5632c9",
       "discovered_at": "2026-12-25T01:29:05Z",
       "kind": "local-ai",
@@ -2281,20 +2211,6 @@
       "summary": "vulkan: fused MoE expert kernels (gate+up, down + expert sum) ( #33745 ) vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: MOE_GATE_UP: the gate and up MUL_MAT_IDs and their GLU (optional ADD_ID biases) for up to 2 tokens, and the same for a dense FFN with n_ff <= n_embd, such as a shared expert. Not used where the regular mat-vec uses the int8 path (MMVQ) for one token. MOE_DOWN_SUM: the down MUL_MAT_ID, optional ADD_ID bias, routing weights and expert sum for up to 8 tokens. Weight scales (ggml_mul_mat_ext) are applied per dot product. graph_optimize keeps each fused chain together. Also: dequantize4 for q2_K, q3_K, q5_K and q6_K; iq3_xxs reads its grid index from a 16-bit word. The unary ops move from unary.comp to unary_ops.glsl, so the MoE shader can use them. The overlap check before a fusion also covers graph inputs in device buffers, because the allocator can put a fused result in the memory of an input that the kernel still reads. The destination operand of SET_ROWS is skipped, because the result is a view of it. RTX 5090, llama-bench tg128 -fa 1 vs master, median of 3 rounds, geomean +5.6% over 8 MoE models: Qwen3.5-35B-A3B NVFP4 +10.1%, granite-4.0-h-tiny Q4_K_S +9.2%, Qwen3.6-35B-A3B UD-Q3_K_M +8.1%, Kimi-Linear-48B-A3B IQ1_M +6.9%, Qwen3.5-35B-A3B Q4_K_M +5.5%, Nemotron-3-Nano-30B-A3B Q4_K_M +3.0%, Qwen3-30B-A3B Q4_K_M +1.5%, gpt-oss-20b MXFP4 +1.3%. Llama-3-8B Q4_0 (dense) -0.1%. pp512 is -0.8% geomean, within run-to-run noise. test-backend-ops passes on an RTX 5090 and an RTX 4070. Assisted-by: Claude Opus 5.5 workaround Apple CI failure (hopefully) avoid colliding with metal's bias type vulkan: MoE kernels: use the native fp4 variants again The runtime shaderc change removed GGML_VULKAN_FLOAT_E2M1_GLSLC_SUPPORT and GGML_VULKAN_FLOAT_E4M3_GLSLC_SUPPORT, but ggml_vk_moe_vec_shader still checked them. So the MoE kernels never picked their mxfp4 and nvfp4 variants with native fp4 and e4m3 conversions, even on devices with ocp_fp4, and used the fallback that reads each weight byte on its own and looks it up in a shared-memory table. 5090 tg128, 4 alternating rounds (each round faster with the fix): gpt-oss-20b mxfp4 337.0 -> 352.1 t/s (+4.5%), Inkling 2 Mini (nvfp4 MoE) 122.8 -> 127.4 t/s (+3.7%). The fp4 test-backend-ops cases (802), MUL_MAT_ID, MUL_MAT_ID_FUSION and MOE_DOWN_SUM pass on the 5090 and the 4070. Assisted-by: Claude Opus 5.5 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83953304 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13522",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522"
-    },
-    {
-      "bootstrap": false,
-      "candidate_id": "fceabfe70e34b6329aeb34d0",
-      "discovered_at": "2026-12-17T23:26:09Z",
-      "kind": "local-ai",
-      "lane": "fast",
-      "priority": 2,
-      "published": "2026-12-17T22:05:01Z",
-      "search_score": 14,
-      "source_name": "Ollama Releases",
-      "summary": "What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by @pdevine in #20635 mlxrunner: leave a qwen4 head that is not 8-bit to the target by @jaingaurav in #20592 model/renderers: support MolmoWeb2 browser actions by @pdevine in #20604 New Contributors @Sampsonyu made their first contribution in #20564 @Lanqiao-Luca made their first contribution in #19897 @jayd609 made their first contribution in #20606 Full Changelog : v0.40.23...v0.40.24-rc0",
-      "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0"
     },
     {
       "bootstrap": false,
@@ -3499,9 +3415,23 @@
       "summary": "tests : use the MUL_MAT error limit in test_mul_mat_vec_strided ( #36324 ) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89055378 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.5 libraries Ubuntu arm64 (CUDA 13) - CUDA 13.5 libraries Ubuntu x64 (ROCm 10.0) DISABLED Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL) Linux arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Android: Android arm64 (CPU) Android arm64 (Snapdragon: CPU, Adreno GPU, Hexagon NPU) - setup guide Windows: Windows x64 (CPU) Windows arm64 (CPU) Windows arm64 (OpenCL Adreno) Windows x64 (CUDA 12) - CUDA 12.4 DLLs Windows x64 (CUDA 13) - CUDA 13.5 DLLs Windows arm64 (CUDA 13) - CUDA 13.5 DLLs Windows x64 (Vulkan) Windows arm64 (Vulkan + OpenCL Adreno) Windows x64 (OpenVINO) Windows x64 (SYCL) Windows x64 (ROCm 10.0) openEuler: DISABLED openEuler x86 (310p) openEuler x86 (910b, ACL Graph) openEuler aarch64 (310p) openEuler aarch64 (910b, ACL Graph) UI: UI",
       "title": "b13839",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839"
+    },
+    {
+      "bootstrap": false,
+      "candidate_id": "02e796839ce502efced659ee",
+      "discovered_at": "2027-01-01T01:16:39Z",
+      "kind": "local-ai",
+      "lane": "fast",
+      "priority": 2,
+      "published": "2026-12-31T23:15:50Z",
+      "search_score": 0,
+      "source_name": "Ollama Releases",
+      "summary": "Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.",
+      "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2"
     }
   ],
   "lane": "fast",
-  "updated_at": "2026-12-31T19:43:46Z",
+  "updated_at": "2027-01-01T01:17:01Z",
   "version": 2
 }

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-02T10:00:49Z",
+    "at": "2027-01-02T16:51:46Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 10,
+    "queued": 7,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 358,
+  "runs": 359,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1302,6 +1302,11 @@
       "first_seen": "2026-10-15T05:40:21Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2610.19264"
+    },
+    "0fd358608e9827ff9fd5c5e0": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13917"
     },
     "0fdedd8cdb320ca5b40e0d01": {
       "first_seen": "2026-12-15T04:03:30Z",
@@ -6028,6 +6033,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.22966"
     },
+    "433d8b0f94e9aad273edb882": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13909"
+    },
     "434246a93fec15537b140248": {
       "first_seen": "2026-10-19T04:18:13Z",
       "status": "queued",
@@ -7848,6 +7858,11 @@
       "first_seen": "2026-12-09T07:56:38Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2502.20167"
+    },
+    "574b5f51465a1ac844c165f1": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13915"
     },
     "574dbaf7fc8731e405753fdd": {
       "first_seen": "2026-10-30T23:31:22Z",
@@ -10448,6 +10463,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05506"
+    },
+    "75e301c8683f883660476556": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13914"
     },
     "75e5dd0c4a7c72c1196611c1": {
       "first_seen": "2026-12-04T07:47:08Z",
@@ -13996,6 +14016,11 @@
       "first_seen": "2026-11-05T05:49:59Z",
       "status": "queued",
       "url": "https://arxiv.org/abs/2611.05459"
+    },
+    "9e1fc76babf8ed9c18586302": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13908"
     },
     "9e443cb55154381cb61cd157": {
       "first_seen": "2026-11-26T12:52:14Z",
@@ -18680,6 +18705,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683"
     },
+    "d355a58449e0edebe68ddd93": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13918"
+    },
     "d35bb6a301795f82b359a0bb": {
       "first_seen": "2026-10-03T00:45:59Z",
       "status": "queued",
@@ -21050,6 +21080,11 @@
       "first_seen": "2026-11-04T18:14:30Z",
       "status": "queued",
       "url": "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.4.9"
+    },
+    "ed076572349d5cbfd06e1a41": {
+      "first_seen": "2027-01-02T16:51:26Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13916"
     },
     "ed0e38dfc7378c4e97ccf15c": {
       "first_seen": "2026-10-15T19:15:04Z",

@@ -77,9 +77,9 @@
     "candidate_id": "c6e30aab44ad97598838c4c3"
   },
   "last_run": {
-    "at": "2027-01-02T02:41:19Z",
-    "eligible": 67,
-    "evaluated": 3,
+    "at": "2027-01-02T16:39:15Z",
+    "eligible": 72,
+    "evaluated": 2,
     "mode": "live",
     "new_posts": 2,
     "publish_actions": 2,
@@ -3324,6 +3324,11 @@
       "status": "expired",
       "url": "https://openai.com/index/kuken"
     },
+    "2e350f32ab137bc1ff89bd1f": {
+      "at": "2027-01-02T16:39:02Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
+    },
     "2e38eebea7b3f1398dcaf714": {
       "at": "2026-11-13T02:48:14Z",
       "status": "expired",
@@ -5048,6 +5053,20 @@
       "status": "expired",
       "url": "https://x.com/NousResearch/status/2136175341182103756"
     },
+    "43d12d6bb49dcad9b2987420": {
+      "at": "2027-01-02T16:39:15Z",
+      "bootstrap": false,
+      "score": 88,
+      "status": "published",
+      "story_key": "openrouter-rankings-jan-2027",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-5182fc526e84581d0b0f"
+    },
     "442074384a52ee966c8cf342": {
       "at": "2026-10-03T05:49:31Z",
       "status": "expired",
@@ -5289,6 +5308,11 @@
       "at": "2026-12-26T19:45:26Z",
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13663"
+    },
+    "471fbea6a7257599397efac5": {
+      "at": "2027-01-02T16:39:02Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833"
     },
     "4729c439971f438636978224": {
       "at": "2026-12-23T12:44:52Z",
@@ -8491,6 +8515,11 @@
       "status": "expired",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12289"
     },
+    "718aac2ec6821ef46020c6ad": {
+      "at": "2027-01-02T16:39:02Z",
+      "status": "expired",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836"
+    },
     "71ea610267dd1d6faf68d153": {
       "at": "2026-10-04T05:45:07Z",
       "bootstrap": true,
@@ -8589,6 +8618,11 @@
       "at": "2026-11-14T20:58:01Z",
       "status": "expired",
       "url": "https://www.producthunt.com/products/foxpit"
+    },
+    "739fd312b28ed016a7ea283b": {
+      "at": "2027-01-02T16:39:02Z",
+      "status": "expired",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/"
     },
     "73adbc32b729a69f60721831": {
       "at": "2026-10-24T19:28:08Z",
@@ -8879,6 +8913,20 @@
       "at": "2026-11-21T00:19:41Z",
       "status": "expired",
       "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/?utm_source=futuretools.io&utm_medium=newspage"
+    },
+    "775664c91c10c5ba9f2c82e9": {
+      "at": "2027-01-02T16:39:10Z",
+      "bootstrap": false,
+      "score": 82,
+      "status": "published",
+      "story_key": "openrouter-rankings-update-january-2027",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      },
+      "url": "https://openrouter.ai/rankings#edgeai-ac583b37d4ce86ae7217"
     },
     "7758c04a629331bf96383fb7": {
       "at": "2026-11-27T04:25:34Z",
@@ -14251,6 +14299,11 @@
       "at": "2026-10-06T09:19:44Z",
       "status": "expired",
       "url": "https://arxiv.org/abs/2610.00053"
+    },
+    "bdf8eeeec973c64b39d217f6": {
+      "at": "2027-01-02T16:39:02Z",
+      "status": "expired",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
     },
     "bdfd46eaf2cae139ef0717a4": {
       "at": "2026-10-15T01:43:44Z",
@@ -26712,6 +26765,27 @@
         "source": "OpenRouter Rankings"
       }
     },
+    "openrouter-rankings-jan-2027": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/openrouter-rankings-jan-2027.png",
+      "last_updated": "2027-01-02T16:39:15Z",
+      "post_id": "7976390402288153898",
+      "post_url": "https://edgeainews.blogspot.com/2027/01/openrouter-usage-data-show-deepseek-v41.html",
+      "score": 88,
+      "source_image_source": "OpenRouter Rankings",
+      "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
+      "source_urls": [
+        "https://openrouter.ai/rankings#edgeai-5182fc526e84581d0b0f"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenRouter Usage Data Show DeepSeek V4.1 Flash Leading Token Volume as Coding Agents Drive Traffic",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      }
+    },
     "openrouter-rankings-nov-2026": {
       "image_source": "EdgeAI editorial artwork",
       "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/source-media/openrouter-rankings-nov-2026.jpg",
@@ -26827,6 +26901,27 @@
       ],
       "status": "CONFIRMED",
       "title": "OpenRouter Model Rankings Show DeepSeek V4.1 Flash Leading Token Volume as Z.ai and Anthropic Surge",
+      "trust": {
+        "label": "Strong",
+        "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",
+        "score": 83,
+        "source": "OpenRouter Rankings"
+      }
+    },
+    "openrouter-rankings-update-january-2027": {
+      "image_source": "EdgeAI editorial artwork",
+      "image_url": "https://cdn.jsdelivr.net/gh/BoomForge/EdgeAI@main/assets/story-art/openrouter-rankings-update-january-2027.png",
+      "last_updated": "2027-01-02T16:39:10Z",
+      "post_id": "4295849641551785373",
+      "post_url": "https://edgeainews.blogspot.com/2027/01/openrouter-usage-data-shows-deepseek.html",
+      "score": 82,
+      "source_image_source": "OpenRouter Rankings",
+      "source_image_url": "https://openrouter.ai/dynamic-og?pathname=rankings&title=LLM+Rankings&description=LLM+rankings+and+AI+leaderboard+by+real-world+usage%2C+ranked+by+tokens+processed+through+the+OpenRouter+API.+See+which+AI+models+developers+actually+use.&v=2",
+      "source_urls": [
+        "https://openrouter.ai/rankings#edgeai-ac583b37d4ce86ae7217"
+      ],
+      "status": "CONFIRMED",
+      "title": "OpenRouter Usage Data Shows DeepSeek Lead and New Flash Variant Adoption",
       "trust": {
         "label": "Strong",
         "reason": "The central claim is confirmed, with source authority and traceability reflected in this score.",

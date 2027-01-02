@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-02T02:55:35Z",
+    "at": "2027-01-02T10:00:49Z",
     "bootstrap_seed": false,
     "mode": "discover",
     "prefiltered": 0,
-    "queued": 0,
+    "queued": 10,
     "sources_ok": 31,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 357,
+  "runs": 358,
   "seen": {
     "0011f44db0acd064315cb02d": {
       "first_seen": "2026-10-26T05:16:26Z",
@@ -1924,6 +1924,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11676"
     },
+    "15d7ce7322431008a0067540": {
+      "first_seen": "2027-01-02T10:00:29Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897"
+    },
     "15e6d235b75159628986bcfa": {
       "first_seen": "2026-11-22T07:05:41Z",
       "status": "queued",
@@ -3795,6 +3800,11 @@
       "first_seen": "2026-12-16T20:53:45Z",
       "status": "queued",
       "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2"
+    },
+    "2ae24ef105e29c020c976083": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49295"
     },
     "2ae367c42d12035b495c1cd8": {
       "first_seen": "2026-10-09T06:41:18Z",
@@ -6424,6 +6434,11 @@
       "status": "queued",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0rc1"
     },
+    "485af53fde999bc471254416": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49216"
+    },
     "485b3725f878d0a2ea3e616c": {
       "first_seen": "2026-12-22T22:27:29Z",
       "status": "queued",
@@ -9051,6 +9066,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097"
     },
+    "6570ac13f8cb99410f8eb3cc": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49335"
+    },
     "658ce2f5726b56703b5d450f": {
       "first_seen": "2026-10-07T09:14:07Z",
       "status": "queued",
@@ -9729,6 +9749,11 @@
       "first_seen": "2026-12-29T22:36:46Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807"
+    },
+    "6cacf5ac5fdd065ad48d3238": {
+      "first_seen": "2027-01-02T10:00:29Z",
+      "status": "queued",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898"
     },
     "6cb02699615b1b4f0b9c4e44": {
       "first_seen": "2026-11-18T12:14:29Z",
@@ -12050,6 +12075,11 @@
       "status": "too_old",
       "url": "https://github.com/browser-use/browser-use/releases/tag/0.13.10"
     },
+    "88c61c1528db3b575e62ee8d": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49312"
+    },
     "88cae1e7601c6d222ed7a211": {
       "first_seen": "2026-12-22T22:27:37Z",
       "status": "queued",
@@ -14163,6 +14193,11 @@
       "status": "queued",
       "url": "https://arxiv.org/abs/2612.31511"
     },
+    "a08aeae5eb2a99c72e0d92e4": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49306"
+    },
     "a097ef0d441a7216b7cd0e23": {
       "first_seen": "2026-10-07T21:34:03Z",
       "status": "queued",
@@ -15067,6 +15102,11 @@
       "first_seen": "2026-12-16T00:32:01Z",
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13350"
+    },
+    "ab514f9576452e7ef67893ae": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49305"
     },
     "ab51e1a2b0a6831fd2927ae8": {
       "first_seen": "2026-10-09T06:41:17Z",
@@ -16056,6 +16096,11 @@
       "status": "queued",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11802"
     },
+    "b65ad9d3af34449a2afbc918": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49257"
+    },
     "b66712bf9359025c88a34966": {
       "first_seen": "2026-11-12T11:29:36Z",
       "status": "queued",
@@ -16387,6 +16432,11 @@
       "first_seen": "2026-10-16T18:40:55Z",
       "status": "queued",
       "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/"
+    },
+    "ba0a228608fda3dd98ec0ca3": {
+      "first_seen": "2027-01-02T10:00:24Z",
+      "status": "queued",
+      "url": "https://arxiv.org/abs/2612.49247"
     },
     "ba0c41f8addcc99f72317dd8": {
       "first_seen": "2026-10-27T18:16:11Z",

@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-02T10:13:17Z",
+    "at": "2027-01-02T16:59:47Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 3,
-    "queued": 8,
+    "prefiltered": 0,
+    "queued": 1,
     "sources_ok": 15,
-    "too_old": 1,
+    "too_old": 0,
     "warnings": 0
   },
-  "runs": 355,
+  "runs": 356,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -2402,6 +2402,11 @@
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/salesrep-com"
+    },
+    "1fb22e664546d70f5887d699": {
+      "first_seen": "2027-01-02T16:59:43Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-8d1ce78da9db5e1c3021"
     },
     "1fb466641ec80a8dc13c7b96": {
       "first_seen": "2026-10-03T00:46:00Z",

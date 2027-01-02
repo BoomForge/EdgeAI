@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-02T02:57:02Z",
+    "at": "2027-01-02T10:13:17Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 0,
-    "queued": 3,
+    "prefiltered": 3,
+    "queued": 8,
     "sources_ok": 15,
-    "too_old": 0,
+    "too_old": 1,
     "warnings": 0
   },
-  "runs": 354,
+  "runs": 355,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -850,6 +850,11 @@
       "first_seen": "2026-10-29T13:31:50Z",
       "status": "queued",
       "url": "https://www.producthunt.com/products/intrascope-app"
+    },
+    "0b4668b6bbd85e0072309981": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/"
     },
     "0b5f35342ecc69a52f0353df": {
       "first_seen": "2026-11-18T00:02:22Z",
@@ -2586,6 +2591,16 @@
       "first_seen": "2026-12-24T01:23:47Z",
       "status": "queued",
       "url": "https://openrouter.ai/rankings#edgeai-832aca6741dcc60d9cf1"
+    },
+    "22393210ba721b67c93c3fa9": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "too_old",
+      "url": "https://www.producthunt.com/products/agent-doctor"
+    },
+    "223e346c960dfe86830d894c": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/memo-20"
     },
     "224b6ccb2ca4a1e61e322a30": {
       "first_seen": "2026-12-28T18:02:55Z",
@@ -6014,6 +6029,12 @@
       "status": "queued",
       "url": "https://artificialanalysis.ai/changelog#edgeai-08413b3be7d86187bef7"
     },
+    "5212a0dcb18a094278016ed3": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "search_score": 1,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/typekite"
+    },
     "522012f0be89345b7d3fa0f5": {
       "first_seen": "2026-12-14T00:51:44Z",
       "status": "too_old",
@@ -6972,6 +6993,11 @@
       "first_seen": "2026-11-02T09:24:17Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/unleashx"
+    },
+    "5e741b7521ce71886761a91a": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/repertoire-2"
     },
     "5e79c8c00535511a8c21416a": {
       "first_seen": "2026-10-18T10:57:54Z",
@@ -8876,6 +8902,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/voxelo-ai"
+    },
+    "775664c91c10c5ba9f2c82e9": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-ac583b37d4ce86ae7217"
     },
     "77576f2d0fd355ba737aba68": {
       "first_seen": "2026-10-15T05:00:27Z",
@@ -12767,6 +12798,12 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/sapien-4"
     },
+    "ab6af2532d43e3b48e1b6f83": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/spotter-7"
+    },
     "ab7039cdea2b4697028265ab": {
       "first_seen": "2026-10-12T15:14:38Z",
       "status": "too_old",
@@ -13848,6 +13885,11 @@
       "status": "too_old",
       "url": "https://www.producthunt.com/products/ffmpa-kids-news"
     },
+    "bc080b16c6601f74adc49aad": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/fluid-8"
+    },
     "bc25bcb0327e0fdcd181539e": {
       "first_seen": "2026-12-18T13:27:16Z",
       "status": "too_old",
@@ -13895,6 +13937,12 @@
       "first_seen": "2026-12-14T15:34:15Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/website-conversion-audit"
+    },
+    "bce3800bc4418a00a629aa34": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "search_score": 0,
+      "status": "prefiltered",
+      "url": "https://www.producthunt.com/products/timbrel"
     },
     "bd01efe70454fb2ed6aa30bb": {
       "first_seen": "2026-12-29T22:47:17Z",
@@ -16834,6 +16882,11 @@
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/extradock"
     },
+    "e4c5ea71e1b661143726bdf7": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/iclare-mail"
+    },
     "e4cc85288fe0cd562fc6a002": {
       "first_seen": "2026-10-07T09:23:03Z",
       "status": "too_old",
@@ -17227,6 +17280,11 @@
       "search_score": 0,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/byter"
+    },
+    "eaaf47f09b96e2b7a251ac04": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/pastry-2"
     },
     "eabf53011189aa8c5560a6e1": {
       "first_seen": "2026-12-05T18:45:15Z",
@@ -17944,6 +18002,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/nexus-42"
+    },
+    "f41cfdff4a9784a861242239": {
+      "first_seen": "2027-01-02T10:13:14Z",
+      "status": "queued",
+      "url": "https://www.producthunt.com/products/lusor"
     },
     "f4478e3a350b00686753be52": {
       "first_seen": "2026-12-05T09:52:11Z",

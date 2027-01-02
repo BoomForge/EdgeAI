@@ -1,15 +1,15 @@
 {
   "last_run": {
-    "at": "2027-01-01T22:41:16Z",
+    "at": "2027-01-02T02:57:02Z",
     "bootstrap_seed": false,
     "mode": "discover",
-    "prefiltered": 1,
-    "queued": 6,
+    "prefiltered": 0,
+    "queued": 3,
     "sources_ok": 15,
     "too_old": 0,
     "warnings": 0
   },
-  "runs": 353,
+  "runs": 354,
   "seen": {
     "0029f3e2aa22f48c94765c6c": {
       "first_seen": "2026-12-09T15:35:23Z",
@@ -4957,6 +4957,11 @@
       "status": "queued",
       "url": "https://x.com/NousResearch/status/2136175341182103756"
     },
+    "43d12d6bb49dcad9b2987420": {
+      "first_seen": "2027-01-02T02:56:59Z",
+      "status": "queued",
+      "url": "https://openrouter.ai/rankings#edgeai-5182fc526e84581d0b0f"
+    },
     "440b1f4c12c3ab25bfb2d7cf": {
       "first_seen": "2026-11-20T11:34:00Z",
       "status": "too_old",
@@ -5312,6 +5317,11 @@
       "search_score": 1,
       "status": "prefiltered",
       "url": "https://www.producthunt.com/products/bee-frontier-and-bee-eclipse"
+    },
+    "48c651256a39aa02332e5237": {
+      "first_seen": "2027-01-02T02:56:58Z",
+      "status": "queued",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
     },
     "48cef287f1df3693668d704e": {
       "first_seen": "2026-10-28T20:28:26Z",
@@ -15752,6 +15762,11 @@
       "first_seen": "2026-10-04T12:47:33Z",
       "status": "too_old",
       "url": "https://www.producthunt.com/products/octri"
+    },
+    "d5aa8dba4e43ca5890deab2d": {
+      "first_seen": "2027-01-02T02:56:58Z",
+      "status": "queued",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder?utm_source=futuretools.io&utm_medium=newspage"
     },
     "d5afcbd0c50daf781662bc0d": {
       "first_seen": "2026-10-04T17:06:51Z",
